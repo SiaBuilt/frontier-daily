@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-15",
+  "generatedAt": "2026-11-15T07:42:44+08:00",
+  "headline": "同版 Claude Code 对照评测，Fable 解题成本约为 Opus 的 2.8 倍",
+  "themes": [
+    "编码评测",
+    "模型成本",
+    "开放权重"
+  ],
+  "stats": "X：1 条，中央快照含 9 位 builder 的 21 条记录，距运行约 17 小时；入选帖已核原帖和固定版本评测报告｜一手长文：1 条，Interconnects 网页工具未返回正文，改核直接 HTTP 页面及官方 RSS；Dwarkesh 已收录｜播客：0 条；搜索 OpenAI、Anthropic、Meta 及具体人物，旧访谈排除，Mark Chen 首发日未核实，Max Jaderberg、Every、All-In 未完成一手全文核验｜事实新闻：0 条，诉讼公告首发于 11 月 12 日，超出本期近讯窗口｜失败的源：18 个登记 RSS 成功，中央博客 feed 为空，Unsupervised 文字稿 feed 陈旧，少数 Substack 首页无可读正文。",
+  "sections": [
+    {
+      "id": "x",
+      "title": "Builders 在说什么",
+      "items": [
+        {
+          "id": "x1",
+          "kind": "voice",
+          "who": "Garry Tan，Y Combinator 总裁兼 CEO",
+          "tag": "编码评测",
+          "url": "https://x.com/garrytan/status/2121464508225053153",
+          "sourceLabel": "X @garrytan",
+          "title": "52 道编码题通过率接近，Fable 每个解出任务的成本约为 Opus 的 2.8 倍",
+          "summary": "Tan 在同版 Claude Code 做了 52 道题的对照测试。Fable 5.2 与 Opus 5.5 的通过率为 82.7% 和 84.6%，但解出一题的平均成本差距明显。",
+          "ctx": "Tan 用已识别 Fable 5.2 的 Claude Code 新版本重跑评测。",
+          "weight": 3,
+          "soWhat": "这组题未测出显著的通过率差异，是否值得为难题升级模型，还要看更有区分度的任务。",
+          "quote": "",
+          "quoteZh": "",
+          "sources": [
+            {
+              "label": "固定版本的评测报告与结果",
+              "url": "https://github.com/garrytan/g-harness-evals/blob/cc8619d977f126ddb6d8f03a4b6cd02c5634c1bc/docs/benchmarks/2026-11-12-fable-5-2-coding-cc322/report.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pod",
+      "title": "一手长文与播客",
+      "items": [
+        {
+          "id": "p1",
+          "kind": "article",
+          "who": "Nathan Lambert",
+          "tag": "开放模型",
+          "url": "https://www.interconnects.ai/p/open-source-ai-without-jensen",
+          "sourceLabel": "Interconnects 原文",
+          "title": "Nathan Lambert 拆解开放权重模型的两个商业变量",
+          "summary": "Lambert 认为企业可用开放权重模型做定制训练，但推理算力紧张会限制托管商的价格竞争，模型开放带来的降本仍取决于供给。",
+          "ctx": "Lambert 在 NVIDIA 管理层交接后分析开放模型生态。",
+          "weight": 2,
+          "soWhat": "衡量开放模型能否降低使用成本，可以同时看定制需求和推理供给。",
+          "quote": "",
+          "quoteZh": ""
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "典型事实",
+      "items": []
+    }
+  ],
+  "question": "当两个模型在现有测试里通过率接近，你会加入哪类题来决定是否升级？"
+}
