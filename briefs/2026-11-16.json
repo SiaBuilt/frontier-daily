@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-16",
+  "generatedAt": "2026-11-16T07:46:33+08:00",
+  "headline": "Grok Bot 团队复盘如何逐步给 Agent 放权",
+  "themes": [
+    "AI 同事",
+    "渐进授权",
+    "测试反馈"
+  ],
+  "stats": "X：0 条，已查看 13 位 builder 的 26 条快照记录，快照距运行约 17 小时；Google Wallet 原公告早于本期近讯窗口，其余候选未完成原帖或背景核验｜一手长文：0 条，Interconnects 已收录，Simon 当期为工具版本简讯｜播客：1 条，已搜索 OpenAI、Anthropic、Meta 及相关人物；Lightcone 视频网页限流后核对 YC 官方全文；Mona 单集文字稿需订阅且视频网页限流，Mark Chen 首发日待核，No Priors、Every、All-In 未完成一手全文核验｜事实新闻：0 条｜失败的源：18 个登记 RSS 成功，中央博客 feed 为空，Unsupervised 文字稿 feed 陈旧，部分 Substack 首页无可读正文。",
+  "sections": [
+    {
+      "id": "x",
+      "title": "Builders 在说什么",
+      "items": []
+    },
+    {
+      "id": "pod",
+      "title": "一手长文与播客",
+      "items": [
+        {
+          "id": "p1",
+          "kind": "podcast",
+          "who": "Lauren Tan、Roman Ugarte，Grok Bot 团队成员",
+          "program": "Lightcone",
+          "tag": "权限设计",
+          "url": "https://www.ycombinator.com/library/n0-the-rise-of-ai-coworkers",
+          "sourceLabel": "YC 官方单集与文字稿",
+          "title": "Grok Bot 从只读任务开始，让 Agent 逐步获得权限",
+          "summary": "Grok Bot 团队回顾内部部署经验。团队先用只读任务观察机器人能否按预期工作，再逐步开放工具和执行权限。",
+          "ctx": "Tan 和 Ugarte 在 Lightcone 复盘 Grok Bot 的开发与部署。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 3,
+          "soWhat": "可以把每次放权和一项可复查的工作结果绑定。",
+          "takeaways": [
+            "团队可以共享专门的机器人，把熟悉某项业务的人制定的流程传给同事。",
+            "编码 agent 能运行测试并看到失败结果，就能自行检查改动并继续迭代。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "典型事实",
+      "items": []
+    }
+  ],
+  "question": "你会给团队里的第一个只读 agent 什么任务，作为下一步授权的依据？"
+}
