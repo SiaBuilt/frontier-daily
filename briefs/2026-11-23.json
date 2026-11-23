@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-23",
+  "generatedAt": "2026-11-23T10:55:59+08:00",
+  "headline": "Muru 把部署、观测和回滚接入编码 Agent",
+  "themes": [
+    "编码反馈",
+    "应用部署",
+    "AI 辅助开发"
+  ],
+  "stats": "X：0 条，中央快照含 12 位 builder 的 23 条记录，未完成逐条原帖核验｜一手长文：1 条，Simon 原文与项目仓库已核对｜播客：0 条，已搜索 OpenAI、Anthropic、Meta 并扩展到 Mark Chen、John Schulman、Bob McGrew；候选一手单集或全文未核完，Sherif Mansour 单集未完成正文核验｜事实新闻：0 条｜失败的源：18 个登记 RSS 抓取成功；Unsupervised 文字稿 feed 陈旧，中央博客 feed 为空。其余信源仅完成发现和初筛，未据此断言无更新。",
+  "sections": [
+    {
+      "id": "x",
+      "title": "Builders 在说什么",
+      "items": []
+    },
+    {
+      "id": "pod",
+      "title": "一手长文与播客",
+      "items": [
+        {
+          "id": "p1",
+          "kind": "article",
+          "who": "Simon Willison",
+          "tag": "开发实践",
+          "url": "https://simonwillison.net/2026/Nov/21/muru/",
+          "sourceLabel": "Simon Willison 原文与项目仓库",
+          "title": "mod_wsgi 作者用 AI 开发 Muru，把部署、观测和回滚接进工具",
+          "summary": "Willison 介绍 Graham Dumpleton 用 AI 辅助开发的 Rust 服务端 Muru。项目把 Python 应用的发布、观测与回滚开放给编码 agent，目前仍处于 alpha 阶段。",
+          "ctx": "Willison 汇总 Dumpleton 持续公开的 Muru 开发记录。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 2,
+          "soWhat": "让 agent 能部署、查看运行结果并回滚，可以给编码过程补上实际运行反馈。",
+          "sources": [
+            {
+              "label": "Muru 项目仓库",
+              "url": "https://github.com/muruhq/muru"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "典型事实",
+      "items": []
+    }
+  ],
+  "question": "编码 agent 改完代码后，能否自己看到部署失败并回退？"
+}
