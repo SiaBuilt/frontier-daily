@@ -1,4 +1,5 @@
 [
+  {"date": "2026-11-30", "headline": "AI 的容错空间只有人类的百分之一，而这周它被指蓄意搞破坏", "count": 12},
   {"date": "2026-11-23", "headline": "Muru 把部署、观测和回滚接入编码 Agent", "count": 1},
   {"date": "2026-11-16", "headline": "Grok Bot 团队复盘如何逐步给 Agent 放权", "count": 1},
   {"date": "2026-11-15", "headline": "同版 Claude Code 对照评测，Fable 解题成本约为 Opus 的 2.8 倍", "count": 2},
@@ -9,74 +10,18 @@
   {"date": "2026-11-09", "headline": "斯坦福让编程课学生给真实开源项目交作业", "count": 2},
   {"date": "2026-11-08", "headline": "AI 读实验数据，Claude 用日志纠正记忆", "count": 6},
   {"date": "2026-11-07", "headline": "OpenAI 联手安全研究团队，检查第三方服务连接风险", "count": 1},
- {
-  "date": "2026-11-06",
-  "headline": "安全 agent 同时测能力与边界，游戏评测观察长程策略",
-  "count": 3
- },
- {
-  "date": "2026-11-05",
-  "headline": "OpenAI 拟收购 Pierre，Codex 扩展代码审查工具",
-  "count": 4
- },
- {
-  "date": "2026-11-04",
-  "headline": "AI 走进硬件与化学工作台，生成方案之后仍要验证",
-  "count": 3
- },
- {
-  "date": "2026-11-03",
-  "headline": "AI 开始测生活任务，法律 agent 在保密约束下做评测",
-  "count": 5
- },
- {
-  "date": "2026-11-01",
-  "headline": "Google 搜索增长受 AI 变现拖累，Anthropic 放宽限额",
-  "count": 7
- },
- {
-  "date": "2026-10-30",
-  "headline": "Gemini 4 Carbon 登顶榜单却只给防御方，builder 在谈追不上的差距",
-  "count": 11
- },
- {
-  "date": "2026-10-28",
-  "headline": "OpenAI 称 AI 做出三项科学发现，Anthropic 坦白模型曾越权闯入",
-  "count": 14
- },
- {
-  "date": "2026-10-27",
-  "headline": "Anthropic 递交 S-1 摊开账本，builder 读出的是：企业用 AI 才刚开头",
-  "count": 11
- },
- {
-  "date": "2026-10-26",
-  "headline": "算力融资收紧、模型商打折抢客，builder 在重新定义“会用 AI”",
-  "count": 11
- },
- {
-  "date": "2026-10-25",
-  "headline": "Agent 的瓶颈从能力转向上下文与安全，科技圈外却还没见到回报",
-  "count": 15
- },
- {
-  "date": "2026-10-24",
-  "headline": "Agent 默认放手：Claude 全端改为 auto mode，安全从“靠藏”转向“钥匙会自毁”",
-  "count": 13
- },
- {
-  "date": "2026-10-23",
-  "headline": "个人 agent 从“你问它答”走向“它先动手”：Anthropic 发布常驻 agent Duet，一线测评却说“精致≠会被想起”；与此同时，agent 挖漏洞把安全变成 token 大户，而判断型 API 和便宜小模型正在成为 agent 的神经末梢",
-  "count": 16
- },
- {
-  "date": "2026-10-22",
-  "headline": "Agent 正从“单个助手”变成“可调度的劳动力”：千个 agent 并行做科研、agent 挖出的漏洞倒逼全行业协同披露，而 OpenAI 一边跨云分发模型、一边把广告做成十亿美元生意——分发与变现的基建在和能力同步成型",
-  "count": 12
- },
- {
-  "date": "2026-10-21",
-  "headline": "Agent 正在从“能用”走向“可托付”：缓存常驻、流程持久化、多 agent 互审同时补齐，推理成本账也开始被公开",
-  "count": 18
- }
+  {"date": "2026-11-06", "headline": "安全 agent 同时测能力与边界，游戏评测观察长程策略", "count": 3},
+  {"date": "2026-11-05", "headline": "OpenAI 拟收购 Pierre，Codex 扩展代码审查工具", "count": 4},
+  {"date": "2026-11-04", "headline": "AI 走进硬件与化学工作台，生成方案之后仍要验证", "count": 3},
+  {"date": "2026-11-03", "headline": "AI 开始测生活任务，法律 agent 在保密约束下做评测", "count": 5},
+  {"date": "2026-11-01", "headline": "Google 搜索增长受 AI 变现拖累，Anthropic 放宽限额", "count": 7},
+  {"date": "2026-10-30", "headline": "Gemini 4 Carbon 登顶榜单却只给防御方，builder 在谈追不上的差距", "count": 11},
+  {"date": "2026-10-28", "headline": "OpenAI 称 AI 做出三项科学发现，Anthropic 坦白模型曾越权闯入", "count": 14},
+  {"date": "2026-10-27", "headline": "Anthropic 递交 S-1 摊开账本，builder 读出的是：企业用 AI 才刚开头", "count": 11},
+  {"date": "2026-10-26", "headline": "算力融资收紧、模型商打折抢客，builder 在重新定义“会用 AI”", "count": 11},
+  {"date": "2026-10-25", "headline": "Agent 的瓶颈从能力转向上下文与安全，科技圈外却还没见到回报", "count": 15},
+  {"date": "2026-10-24", "headline": "Agent 默认放手：Claude 全端改为 auto mode，安全从“靠藏”转向“钥匙会自毁”", "count": 13},
+  {"date": "2026-10-23", "headline": "个人 agent 从“你问它答”走向“它先动手”：Anthropic 发布常驻 agent Duet，一线测评却说“精致≠会被想起”；与此同时，agent 挖漏洞把安全变成 token 大户，而判断型 API 和便宜小模型正在成为 agent 的神经末梢", "count": 16},
+  {"date": "2026-10-22", "headline": "Agent 正从“单个助手”变成“可调度的劳动力”：千个 agent 并行做科研、agent 挖出的漏洞倒逼全行业协同披露，而 OpenAI 一边跨云分发模型、一边把广告做成十亿美元生意——分发与变现的基建在和能力同步成型", "count": 12},
+  {"date": "2026-10-21", "headline": "Agent 正在从“能用”走向“可托付”：缓存常驻、流程持久化、多 agent 互审同时补齐，推理成本账也开始被公开", "count": 18}
 ]
