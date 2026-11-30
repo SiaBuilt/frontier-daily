@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-11",
+ "updatedAt": "2026-11-30",
  "unit": "USD billions, annualized revenue run-rate",
  "note": "两家公司都不公开月度营收，以下是公开报道或官方披露的年化营收（run-rate）。两家的口径不完全一致，比如对云合作伙伴分成的计法不同，横向对比时只作参考。",
  "series": [
@@ -14,7 +14,7 @@
    {"date":"2026-04","value":30,"src":"Anthropic 官方博客","url":"https://explodingtopics.com/blog/anthropic-revenue"},
    {"date":"2026-05","value":47,"src":"媒体汇总","url":"https://explodingtopics.com/blog/anthropic-revenue"},
    {"date":"2026-07","value":65,"src":"投资人更新 · CNBC / Bloomberg","url":"https://www.cnbc.com/2026/08/17/anthropic-says-annualized-revenue-climbed-to-65-billion-in-july.html"},
-   {"date":"2026-10","value":81,"src":"Anthropic S-1/A（截至 10 月 31 日）","url":"https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm","addedAt":"2026-11-11"}
+   {"date":"2026-10","value":81,"src":"Anthropic 最终招股书 424B4（截至 10 月 31 日）","url":"https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm","note":"招股书原文：Run-Rate Revenue 约 810 亿美元，较 9 月 30 日增加 100 亿美元（即 9 月末约 710 亿）。","addedAt":"2026-11-11","retrievedAt":"2026-11-30"}
   ]},
   {"id":"openai","name":"OpenAI","color":"#2F55B5","points":[
    {"date":"2024-12","value":6,"src":"Reuters","url":"https://explodingtopics.com/blog/openai-revenue"},
@@ -22,7 +22,7 @@
    {"date":"2025-12","value":20,"src":"Reuters（CFO 表态）","url":"https://explodingtopics.com/blog/openai-revenue"},
    {"date":"2026-02","value":25,"src":"The Information","url":"https://explodingtopics.com/blog/openai-revenue"},
    {"date":"2026-07","value":40,"src":"Bloomberg","url":"https://explodingtopics.com/blog/openai-revenue"},
-   {"date":"2026-09","value":70,"src":"Axios","url":"https://www.axios.com/2026/09/29/scoop-openais-annual-recurring-revenue-nears-70b"}
+   {"date":"2026-09","value":50,"src":"OpenAI CFO Sarah Friar（投资人会议）","url":"https://en.infomaxai.com/news/articleView.html?idxno=147988","note":"Q3 收入 100 亿美元、环比约 +50%，年化运行率接近 500 亿美元。同期 Axios 另有 ARR 近 700 亿的报道，是不同口径，本序列统一取 run-rate。","addedAt":"2026-11-30"}
   ]}
  ]
 }

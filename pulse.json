@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-03",
+ "updatedAt": "2026-11-30",
  "metrics": [
   {
    "id": "openrouter",
@@ -89,6 +89,73 @@
      ],
      "calculation": "50.4 + 15.3 + 15.1 + 9.25 + 9.22 + 6.67 + 6.46 + 6.46 + 5.32 + 3.93 = 128.11 T tokens",
      "comparability": "沿用已有 2026-10-12 与 2026-10-18 两个历史记录及其日期；本次独立核验的是新增窗口。三点加速度为历史快照估算，非实时值。"
+    },
+    {
+     "date": "2026-11-23",
+     "value": 184.21,
+     "periodStart": "2026-11-23",
+     "periodEnd": "2026-11-29",
+     "timezone": "UTC",
+     "addedAt": "2026-11-30",
+     "note": "截至 2026-11-29 的完整 7 日；date 按既有序列记窗口起始日。官方 This Week 榜单前十项显示值求和，因原值已四舍五入，合计为近似值；不是全平台总量。11-09 与 11-16 两周此前未采集，本点与上一点相隔三周。",
+     "src": "OpenRouter Rankings · This Week",
+     "url": "https://openrouter.ai/rankings?view=week",
+     "retrievedAt": "2026-11-30",
+     "license": "CC BY 4.0",
+     "components": [
+      {
+       "model": "DeepSeek V4.1 Flash 1017",
+       "value": 100,
+       "unit": "T tokens"
+      },
+      {
+       "model": "Hy4 flash",
+       "value": 26.6,
+       "unit": "T tokens"
+      },
+      {
+       "model": "DeepSeek V4.1 Flash",
+       "value": 13.5,
+       "unit": "T tokens"
+      },
+      {
+       "model": "GLM 5.3 Flash",
+       "value": 12,
+       "unit": "T tokens"
+      },
+      {
+       "model": "GPT-6 Luna",
+       "value": 7.39,
+       "unit": "T tokens"
+      },
+      {
+       "model": "Claude Opus 5.5",
+       "value": 6.55,
+       "unit": "T tokens"
+      },
+      {
+       "model": "MiniMax M3.1 Flash",
+       "value": 4.76,
+       "unit": "T tokens"
+      },
+      {
+       "model": "Kimi K3.1 Pro",
+       "value": 4.71,
+       "unit": "T tokens"
+      },
+      {
+       "model": "GLM 5.3",
+       "value": 4.37,
+       "unit": "T tokens"
+      },
+      {
+       "model": "Nemotron 3 Ultra (free)",
+       "value": 4.33,
+       "unit": "T tokens"
+      }
+     ],
+     "calculation": "100 + 26.6 + 13.5 + 12 + 7.39 + 6.55 + 4.76 + 4.71 + 4.37 + 4.33 = 184.21 T tokens",
+     "comparability": "沿用前三个历史记录及其日期；本次独立核验的是新增窗口。加速度为三个披露点的二阶差分，非实时值；因缺 11-09、11-16 两周数据，本点跨度三周。"
     }
    ]
   },
