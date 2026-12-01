@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T15:35:00+08:00",
+  "headline": "OpenAI 提出给超级智能设能力上限，Cursor 改名 Grok Build",
+  "themes": [
+    "能力上限",
+    "品牌整合",
+    "内容供给"
+  ],
+  "stats": "X：11 位 builder 的 22 条推文（中央 feed 窗口 11-30 14:40 至 12-01 14:40）｜一手长文：0 条（博客 feed 近 72 小时为空，Simon Willison 当日只有工具更新）｜播客：1 条（Latent Space，含文字稿）｜事实新闻：3 条（Grok 公告经媒体报道、Anthropic 官方文档、OpenAI 官方公告）｜失败的源：中央博客 feed 为空；Cursor 更名未见官方博客全文，性能数字按媒体转述处理",
+  "sections": [
+    {
+      "id": "x",
+      "title": "Builders 在说什么",
+      "items": [
+        {
+          "id": "x1",
+          "kind": "voice",
+          "who": "Sam Altman，OpenAI CEO",
+          "tag": "能力上限",
+          "url": "https://x.com/sama/status/2127475421830852976",
+          "sourceLabel": "X @sama",
+          "title": "Altman：超级智能要比人聪明多少，需要一条上限",
+          "summary": "他主张给超级智能设定一条相对于人类能力的天花板，并随着安全措施的信心和人类能力一起上调，理由是必须保证人仍然掌握未来。",
+          "ctx": "ChatGPT 上线四周年当天，他连发数条谈 AI 与人的关系。",
+          "quote": "We need limits on how smart superintelligence can get relative to people; these limits can increase over time as confidence in safety measures increases and as human capabilities grow.",
+          "quoteZh": "我们需要限制超级智能相对于人可以达到多聪明；这些上限可以随时间上调——随着我们对安全措施的信心增加，也随着人类自身能力增长。",
+          "gist": "设上限的理由不是怕技术，而是控制权：远超人类理解的系统也可能超出人类控制。这条线不固定在某个能力值上，而是「相对人」的比例，随安全和人类能力一起抬高。他自己也承认这不是一个天然会让他兴奋的立场。",
+          "weight": 3,
+          "soWhat": "能力竞赛之外，「允许多聪明」正在变成一个需要社会公开定价的参数。"
+        },
+        {
+          "id": "x2",
+          "kind": "voice",
+          "who": "Peter Steinberger",
+          "tag": "品牌切换",
+          "url": "https://x.com/steipete/status/2127518604203864384",
+          "sourceLabel": "X @steipete",
+          "title": "把 Cursor 改名 Grok Build，他觉得很费解",
+          "summary": "他认为 Grok 这个品牌带着强烈的社交媒体人格，和 Cursor 面向企业工程师的定位对不上，改名会把原有信任折价。",
+          "ctx": "Grok 宣布 Cursor 更名，两家编程产品并入同一品牌。",
+          "quote": "Cursor-> Grok Build rename is a puzzling move. Grok brand to me is low-guardrails, unhinged NSFW anime Annie, not a serious enterprise product.",
+          "quoteZh": "Cursor 改成 Grok Build 这个动作让人费解。在我眼里 Grok 这个品牌意味着低门槛、没边的 NSFW 动漫 Annie，而不是一个正经的企业级产品。",
+          "gist": "改名的成本落在信任上。Cursor 用两年攒下的是「工程师认真做工具」的印象，Grok 品牌则带着很强的社交媒体人格；对企业采购来说，品牌联想直接影响能不能过审。这不是审美分歧，是市场定位问题。",
+          "weight": 2,
+          "soWhat": "收购后的品牌统一，先要算清楚原品牌在企业客户那里值多少信用。"
+        },
+        {
+          "id": "x3",
+          "kind": "voice",
+          "who": "Thibault Sottiaux，OpenAI Codex",
+          "tag": "云端开发",
+          "url": "https://x.com/thsottiaux/status/2127630384460668973",
+          "sourceLabel": "X @thsottiaux",
+          "title": "他押 2027 是 Codex 云端之年，理由只是五分钟配置",
+          "summary": "他给出的依据不是功能清单，而是团队间已经出现的产出差：花五分钟把云端环境配好的团队，交付明显快于纯本地开发。",
+          "ctx": "同一天他还预告 Codex 的用量额度将全局重置。",
+          "quote": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally.",
+          "quoteZh": "2027 会是 Codex 云端之年。花五分钟把它配好的团队，产出明显高于在本地开发的团队。",
+          "gist": "云端 agent 省掉的是本地配环境、装依赖和排队等待，换来的是把代码放到别人的机器上。他给的迁移成本只有五分钟，说明真正拦住人的不是工作量而是信任与合规。",
+          "weight": 2,
+          "soWhat": "如果配置成本真的只有五分钟，挡住云端开发的就是合规，不是工具。"
+        },
+        {
+          "id": "x4",
+          "kind": "voice",
+          "who": "Peter Yang，产品负责人",
+          "tag": "内容供给",
+          "url": "https://x.com/petergyang/status/2127542229313196080",
+          "sourceLabel": "X @petergyang",
+          "title": "内容要开始为 agent 写一版",
+          "summary": "他指出读者结构正在分叉：人只要 tl;dr，agent 会读完所有细节，而这两种好内容的写法本质不同。",
+          "ctx": "回应近期「newsletter 正在死掉、只要内容更好就行」的一类讨论。",
+          "quote": "Making your content good for agents is fundamentally different from making it good for humans.",
+          "quoteZh": "让内容对 agent 好用，和让它对人好用，本质上是两件事。",
+          "gist": "人读内容要么求快、要么求情绪，所以要结论前置、篇幅克制；agent 不在乎情绪，愿意把上百页全部解析，在意的是结构清楚、事实完整、能被引用。这两套要求并不重合，作者得同时交两份。",
+          "weight": 2,
+          "soWhat": "内容策略要开始区分「给人读」和「给 agent 读」两个版本。"
+        },
+        {
+          "id": "x5",
+          "kind": "voice",
+          "who": "Dan Shipper，Every CEO",
+          "tag": "写作质量",
+          "url": "https://x.com/danshipper/status/2127477880775164332",
+          "sourceLabel": "X @danshipper",
+          "title": "他认为前沿模型的写作已经越过可用线",
+          "summary": "他的判据是「能不能直接交给客户」，而不是「像不像人写的」；越过这条线之后，写作者的价值转向选题与判断。",
+          "ctx": "他同时发布了 Every 整理的职业写作者最佳实践合集。",
+          "quote": "frontier AI writing output has passed a critical point recently: it's actually good enough to use as a professional writer",
+          "quoteZh": "前沿模型的写作产出最近越过了一个临界点：它真的已经好到可以当职业写作者来用了。",
+          "gist": "「够用」的标准是能直接交付，而不是骗过读者。一旦过线，写作者的边际价值就从产出文字挪到选题、判断和风格，模型负责把已有判断展开成可发的稿子。",
+          "weight": 2,
+          "soWhat": "把「写出来」当成已解决的前提，把时间重新压到选题和判断上。"
+        },
+        {
+          "id": "x6",
+          "kind": "voice",
+          "who": "Matt Turck，FirstMark Capital",
+          "tag": "网络安全",
+          "url": "https://x.com/mattturck/status/2127493223421460805",
+          "sourceLabel": "X @mattturck",
+          "title": "他把 Dario 那句网络安全警告转了出来",
+          "summary": "他引用 Dario Amodei 的判断，认为 AI 暴露出的安全问题深度难以估量，短期内会是一段颠簸期。",
+          "ctx": "引述 Dario Amodei 近期关于 AI 与网络攻防的表态。",
+          "quote": "The depth of the cyber issue ahead of us is hard to fathom (from Dario).",
+          "quoteZh": "我们面前这个网络安全问题的深度，难以估量（这是 Dario 的说法）。",
+          "gist": "这句话的分量在于说话的人正在卖安全能力：厂商既是最早看到漏洞的人，也是最有意愿放大风险的人。判断真假要看随后有没有具体的能力披露，而不是表态本身。",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "pod",
+      "title": "一手长文与播客",
+      "items": [
+        {
+          "id": "p1",
+          "kind": "podcast",
+          "who": "Viren Jain，Google Research",
+          "program": "Latent Space",
+          "tag": "神经科学",
+          "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0",
+          "sourceLabel": "Latent Space 播客（含文字稿）",
+          "title": "大脑不是内存：人格写在硬件结构里",
+          "summary": "Jain 用「脑死亡几分钟后能被救回、人还是同一个人」这个反例说明，大脑保存的不只是电活动状态，而是物理结构本身。",
+          "ctx": "围绕 Google Research 发布的果蝇中枢神经连接组。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 2,
+          "takeaways": [
+            "连接组项目的数据量本身成了传播点：发布前团队并不确定要不要做宣传，结果单条内容冲到千万浏览。",
+            "若大脑像 RAM，断电就会丢状态；现实是结构承载了大部分信息，这直接决定「上传意识」这类设想的难度。"
+          ],
+          "soWhat": "把智能等同于可复制的状态，会低估载体结构的作用。"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "典型事实",
+      "items": [
+        {
+          "id": "i1",
+          "kind": "fact",
+          "who": "Grok / SpaceXSI（媒体报道）",
+          "tag": "品牌整合",
+          "url": "https://gigazine.net/gsc_news/en/20261201-grok-build/",
+          "sourceLabel": "GIGAZINE 报道",
+          "title": "Cursor 正式更名 Grok Build，并入 SpaceX 的 AI 产品线",
+          "summary": "收购三个多月后，Cursor 与 SpaceXSI 的编程产品统一到 Grok Build 品牌下：原 Cursor 成为桌面端，终端版沿用 Cursor 的 agent 框架。",
+          "ctx": "SpaceX 于 2026 年 8 月完成对 Cursor 的收购。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 3,
+          "verification": "媒体报道，引自 Grok 官方账号公告，官方博客未见全文",
+          "sources": [
+            {
+              "label": "36kr 报道",
+              "url": "https://eu.36kr.com/en/p/4092896745882120"
+            },
+            {
+              "label": "Grok Build 公告（经 GIGAZINE 引述）",
+              "url": "https://gigazine.net/gsc_news/en/20261201-grok-build/"
+            }
+          ],
+          "explanation": [
+            {
+              "label": "发生了什么",
+              "text": "Grok 官方宣布 Cursor 更名为 Grok Build，SpaceXSI 与 Cursor 的编程产品合并为一条产品线：原 Cursor 变成桌面应用，终端版沿用 Cursor 的 agent 框架，并保留接入第三方模型的能力。"
+            },
+            {
+              "label": "为什么现在做",
+              "text": "SpaceX 在 2026 年 8 月完成收购，此后几个月陆续合并产品与机器学习团队，品牌统一是整合的最后一步。官方口径强调重写后部分操作快 3 到 10 倍、内存占用下降。"
+            },
+            {
+              "label": "未确认的部分",
+              "text": "性能提升的数字来自官方与媒体转述，没有独立基准；改名后企业版定价、合规条款是否延续，公告里没有说明。"
+            }
+          ],
+          "soWhat": "收购完成后统一品牌，等于把 Cursor 攒下的企业信用押在 Grok 这个名字上。"
+        },
+        {
+          "id": "i2",
+          "kind": "fact",
+          "who": "Anthropic",
+          "tag": "并行协作",
+          "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+          "sourceLabel": "Anthropic 官方文档",
+          "title": "Claude Projects 在 Team 与 Enterprise 上线 beta，任务拆成并行线程",
+          "summary": "在一个会话里提需求，Claude 会把每件事拆成独立线程并行执行，线程共享项目说明与记忆，管理员可以决定是否对整个组织开启。",
+          "ctx": "Projects 此前已在 Pro、Max、Ultra 上灰度，这次扩展到企业套餐。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 2,
+          "verification": "官方文档",
+          "sources": [
+            {
+              "label": "Claude 帮助中心：开启新版 Projects",
+              "url": "https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization"
+            }
+          ],
+          "explanation": [
+            {
+              "label": "怎么运作",
+              "text": "用户把一件大活（比如回一份 RFP 或做代码迁移）丢进一个会话，Claude 自行判断要做哪几件事，各自开一条线程并行跑，做完回报需要人决策的部分。线程共享项目的 instructions，云端线程还会带上项目记忆，文件放在 Context 里。"
+            },
+            {
+              "label": "对企业意味着什么",
+              "text": "把「一个人对着一个对话框」改成「一个人管一个任务队列」，管理成本从写提示词转到验收。管理员开关也说明 Anthropic 把权限控制当成企业采购的前置条件。"
+            },
+            {
+              "label": "边界",
+              "text": "目前是 beta，部分组织不可用；官方未公布并行线程的数量上限与计费方式，长任务的实际成本还不能估算。"
+            }
+          ],
+          "soWhat": "agent 产品正在从「更长的上下文」转向「更多并行的手」，验收能力会成为瓶颈。"
+        },
+        {
+          "id": "i3",
+          "kind": "fact",
+          "who": "OpenAI",
+          "tag": "治理立场",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+          "sourceLabel": "OpenAI 官方公告",
+          "title": "OpenAI 发政策文：超级智能的能力要相对人设限",
+          "summary": "Altman、Brockman 与 OpenAI 联合发文，提出从商业、国家、人类三个视角看 AI 发展，并主张为超级智能建立共同标准、限制其相对人类的能力。",
+          "ctx": "与 Altman 同日在 X 上的表态配套发布。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 2,
+          "verification": "官方公告",
+          "explanation": [
+            {
+              "label": "三个视角",
+              "text": "商业视角看重竞争带来选择、防止权力集中；国家视角承认各国把最强系统视作安全与竞争力；人类视角要求保住个体能动性与人类对未来的控制权。"
+            },
+            {
+              "label": "主张什么",
+              "text": "开发者应继续在商业和国家层面竞争，同时为超级智能建立共同标准；明确写出「必须限制超级智能相对于人的能力」，并称这道限制可以随安全信心与人类能力提升而上调。"
+            },
+            {
+              "label": "读法",
+              "text": "这是一份立场文件而非技术方案：没有给出限制如何度量、由谁执行、违反如何处置。它的价值在于把「多聪明算过头」正式写进公司口径，也给监管讨论提供了抓手。"
+            }
+          ],
+          "soWhat": "当厂商自己提出要设能力上限，接下来争的就是由谁来定这条线。"
+        }
+      ]
+    }
+  ],
+  "question": "如果超级智能的能力要按「相对人」设上限，这个数该由谁定、怎么复核？"
+}
