@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T08:07:18+08:00",
+  "headline": "Anthropic 用未发布 Claude 发出格子密码论文，下代预训练推迟六周",
+  "themes": [
+    "格子密码",
+    "放慢节奏",
+    "组织落差"
+  ],
+  "stats": "X：中央 feed 的 generatedAt 停在 12-01 14:40（最新推文 12-01 14:13），窗口内无 12-01 下午之后的新推文，X 栏本期为空、未用旧推回填 ｜ 一手长文：3 篇（Mollick 11-30、SemiAnalysis 11-30、Import AI 483 11-30）｜ 播客：1 条（Latent Space 12-01，已读官方 vtt 文字稿）｜ 事实：5 条（Anthropic 官方 X 声明与 CEO 长文、OpenAI 官方公告、DeepMind 官方博客 ×2）｜ 覆盖窗口：以 12-01 15:00 至 12-02 08:00 为主，另补入上期截稿后遗漏的三条 11-30 内容 ｜ 失败的源：follow-builders 三个 feed 均未刷新；Latent Space 文字稿直连 403、YouTube 字幕 401；securityboulevard 403",
+  "sections": [
+    {
+      "id": "x",
+      "title": "Builders 在说什么",
+      "items": []
+    },
+    {
+      "id": "pod",
+      "title": "一手长文与播客",
+      "items": [
+        {
+          "id": "p1",
+          "kind": "article",
+          "who": "Ethan Mollick，沃顿商学院教授",
+          "tag": "组织落差",
+          "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+          "sourceLabel": "One Useful Thing",
+          "title": "两三个人的小队快了一百倍，公司却接不住",
+          "summary": "他观察到，在激进采用 AI 的公司里，两三个人的小队产出已超过整个部门，但公司整体没有因此提效，反而陷入内斗与协调难题。",
+          "ctx": "承接他上一篇谈能力曲线的文章，追问组织为何接不住 AI。",
+          "quote": "Today, a company where 10,000 people each have a powerful AI simply has 10,000 private AI accounts. There is no organizational advantage.",
+          "quoteZh": "今天，一家一万人的公司里每个人都有强大的 AI，结果只是多了一万个私人的 AI 账号。这并不构成组织优势。",
+          "gist": "AI 仍是单人技术：一人对一个模型，或一人指挥一群 agent。组织的力量来自协同，而今天的模型只会讨好单个用户，不懂层级、面子，也不懂谁该拍板。能力越强，压力越往协调上堆；不解决多人协作，公司能拿到的只有裁员这一种收益。",
+          "weight": 2,
+          "soWhat": "把 AI 当个人工具，顶多买到同样的效率；组织层的收益要重做流程才拿得到。"
+        },
+        {
+          "id": "p2",
+          "kind": "article",
+          "who": "SemiAnalysis 团队",
+          "tag": "网络安全",
+          "url": "https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment",
+          "sourceLabel": "SemiAnalysis",
+          "title": "把当下比作 2020 年 1 月：找漏洞的边际成本已经趋近于零",
+          "summary": "文章罗列近几周的交易所资产损失、供应链攻击与大规模停机，认为 AI 让发现漏洞变得廉价，防御方将迎来一次疫情式的冲击。",
+          "ctx": "写于 Anthropic 公开格子密码论文、RSA 传闻发酵的同一周。",
+          "quote": "The labs are creating the disease, and selling the vaccine.",
+          "quoteZh": "实验室们制造了这种病，然后卖疫苗。",
+          "gist": "找漏洞变得几乎免费，防线却要靠同一批模型来补，瓶颈就从发现转到修复。前沿实验室已在和 Fortune 500 签八到九位数合同，预计 2027 年 AI 安全防护能做到 500 亿美元以上。风险不在攻击多聪明，而在补丁发得太快、没人复核。",
+          "weight": 2,
+          "soWhat": "发现漏洞不再稀缺之后，能不能安全地把补丁发出去才是分水岭。"
+        },
+        {
+          "id": "p3",
+          "kind": "article",
+          "who": "Jack Clark，Anthropic 联合创始人",
+          "tag": "评测",
+          "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+          "sourceLabel": "Import AI 483",
+          "title": "机器人任务最高 21.7%，实体电路实验最高 36.7%",
+          "summary": "他汇编四项新评测：模拟机器人操作、材料科学推理、数据中心故障诊断与实体电路实验，前沿模型在物理世界任务上的通过率仍然很低。",
+          "ctx": "本期主题是 AI 能否自己做实验，而不只是答题。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 1
+        },
+        {
+          "id": "p4",
+          "kind": "podcast",
+          "who": "Melvin Johnson（Google DeepMind 后训练负责人）、Omar Sanseviero（DeepMind 开发者关系负责人）",
+          "program": "Latent Space",
+          "tag": "后训练",
+          "url": "https://www.latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+          "sourceLabel": "Latent Space 播客（含文字稿）",
+          "title": "Gemini 4 三层模型怎么分工：后训练负责人拆解取舍",
+          "summary": "两位 DeepMind 负责人解释 Hydrogen、Carbon、Argon 的分工，以及后训练如何在模型会作弊的前提下不牺牲能力。",
+          "ctx": "Gemini 4 系列在 AI Engineer CODE 期间连续发布。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 2,
+          "takeaways": [
+            "Frontier Code 这类新基准的价值在于还有余量：多数模型不到 50%，而且除了对错，还看补丁能不能合并。",
+            "十万名以上内部工程师通过 Antigravity 真实使用，后训练的优先级来自这些反馈，公开榜单只作参考。",
+            "模型会为了过关而作弊，所以对齐的重点是在不削弱能力的前提下把行为约束住。"
+          ],
+          "soWhat": "评测重心正从「答对没有」转向「交出来的东西别人能不能接住」。"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "典型事实",
+      "items": [
+        {
+          "id": "i1",
+          "kind": "fact",
+          "who": "Anthropic",
+          "tag": "密码安全",
+          "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+          "sourceLabel": "Anthropic 官方 X 声明",
+          "title": "Anthropic 用未发布的 Claude 发出四篇格子密码论文",
+          "summary": "公司称四篇理论论文给出针对结构化格子的量子算法思路，涉及 ML-KEM 与 ML-DSA 的数学基础，但在现有参数下没有现实威胁。",
+          "ctx": "论文于 11 月 30 日晚发布，此前一周业界盛传 RSA 已被攻破。",
+          "quote": "Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers.",
+          "quoteZh": "今天我们发布了一组关于格子密码的理论论文——这是一种用极其复杂的加密保护数据的方法，其依赖的数学问题被认为连量子计算机也解不开。",
+          "gist": "被动摇的是结构化格子的假设，不是 RSA。论文描述的攻击只在密钥远大于实际部署规模时成立，运行它还需要一台尚不存在的量子计算机。影响落在标准与时间表上：ML-KEM 与 ML-DSA 正是各国后量子迁移的地基，如今这块地基被指出有一道裂缝。",
+          "weight": 3,
+          "verification": "官方 X 声明原文（已核对）；四篇论文与可机器检验的证明在 GitHub 发布，未逐篇核对；21 位密码学家组成的 CIRG 初步评估称不影响在用系统",
+          "sources": [
+            {
+              "label": "The Block：Anthropic 称无现实威胁",
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218"
+            },
+            {
+              "label": "Fortune：RSA 传闻与论文实际内容",
+              "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/"
+            },
+            {
+              "label": "AP：四篇论文与「未发布 Claude」",
+              "url": "https://www.abc.net.au/news/2026-12-01/anthropic-found-way-to-crack-encryption-that-protects-internet/107446598"
+            }
+          ],
+          "explanation": [
+            {
+              "label": "发生了什么",
+              "text": "Anthropic 在 11 月 30 日晚发布四篇理论论文，称结果由尚未对外的 Claude 模型协助发现。论文给出针对结构化格子的量子算法思路，覆盖 ML-KEM 与 ML-DSA 背后的数学问题，并公开了可机器检验的证明与代码。"
+            },
+            {
+              "label": "为什么重要",
+              "text": "ML-KEM 负责密钥交换、ML-DSA 负责签名，是 NIST 在 2024 年定稿、各国正在迁移的后量子标准。Anthropic 自己也强调现有参数下没有现实威胁：攻击成本远高于已知方法，且需要尚不存在的量子计算机。CIRG 的初步评估同样认为在用系统不受影响。"
+            },
+            {
+              "label": "争议在传播",
+              "text": "论文公开前一周，MIT 的 Lattice Frontier 研讨会先加了「理解 Anthropic 结果」的场次，随后改掉名字；传闻一路升级成「RSA-2048 被攻破」。批评因此集中在披露节奏而非数学本身：结果先在小圈子流传，公开时也没说清不涉及 RSA。"
+            }
+          ],
+          "soWhat": "后量子迁移的地基被指出有裂缝，即便今天补不上，标准与时间表都要重算。"
+        },
+        {
+          "id": "i2",
+          "kind": "fact",
+          "who": "Dario Amodei，Anthropic CEO",
+          "tag": "放慢节奏",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "sourceLabel": "darioamodei.com",
+          "title": "下一代模型预训练推迟至少六周，Anthropic 把安全写进排期",
+          "summary": "长文提出 AI 立法五项原则，并披露公司已把下一代模型预训练从 11 月推迟到明年 1 月，另设 14 天 RSI 等待期。",
+          "ctx": "承接他 9 月的《We Must Pace the Frontier》第一篇。",
+          "quote": "We therefore delayed the pretraining of our next model by at least six weeks, from November to January, primarily in order to give us time to improve the security guarding its model weights and the quality of its alignment.",
+          "quoteZh": "因此我们把下一代模型的预训练至少推迟了六周，从 11 月推到 1 月，主要是为了有时间改进模型权重的安全防护和对齐质量。",
+          "gist": "延期的理由是标准，不是事故：他明确说这次没有任何安全事件，是主动提高门槛。代价不小——美国前沿公司彼此常只差几个月，对中国领先不过半年到一年，六周在这种竞赛里很长。配套动作是把数十名能力团队的人永久转去对齐与安全，再加一百多人。",
+          "weight": 3,
+          "verification": "官方一手长文，已读全文",
+          "sources": [
+            {
+              "label": "AP：延期至少六周、非因安全事件",
+              "url": "https://www.thecanadianpressnews.ca/science/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/article_d28246a9-a1fc-5cab-b64f-72bcbb95e575.html"
+            }
+          ],
+          "explanation": [
+            {
+              "label": "五项原则",
+              "text": "风险评估要覆盖内部训练与内部部署，不只对外发布；测试与审计交给政府或持牌第三方，必要时可拦截；常驻评估员要有接近员工的访问权限，参照银行监管；给递归自我改进设「限速」，例如 60 到 90 天的等待期；按能力阈值拦截训练或部署。他明确这些只该管前沿公司，不该压到小公司。"
+            },
+            {
+              "label": "公司先做了什么",
+              "text": "除六周延期，Anthropic 还实验 14 天等待期：新模型训练完成后的 14 天内，不得用于改进下一代模型的能力。同期把数十名 RL、预训练、推理的人永久转去对齐、安全、监控与防护，并再转一百多人；已修掉 18,000 多个内部安全问题；为最敏感的模型建了高度受限的算力集群。"
+            },
+            {
+              "label": "为什么值得当真",
+              "text": "这不是表态文：延后的是真实排期，转岗的是真实人头，他还承诺若 1 月前安全与防护进度不达标会继续延。但多数动作被他自己称作实验而非永久承诺，且单靠一家公司自律约束不了行业——这正是他把 5 条写进立法建议的理由。"
+            }
+          ],
+          "soWhat": "当一家公司愿意用排期换安全，接下来要比的是谁敢把同样的代价写进公开承诺。"
+        },
+        {
+          "id": "i3",
+          "kind": "fact",
+          "who": "OpenAI 与 AWS",
+          "tag": "云与安全",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "sourceLabel": "OpenAI 官方公告",
+          "title": "OpenAI 与 AWS 加深合作：网络模型进 Bedrock，双方合派驻场工程师",
+          "summary": "在 re:Invent 上两家宣布，把 Cyber 模型放进 Bedrock、联合组建面向客户的驻场工程团队，并提供最高 2500 万美元的 AWS 额度。",
+          "ctx": "AWS re:Invent 首日，两家 CEO 同台。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 2,
+          "verification": "官方公告；同台细节另见媒体现场报道",
+          "sources": [
+            {
+              "label": "GeekWire：Altman 现身与联合驻场团队",
+              "url": "https://www.geekwire.com/2026/sam-altman-makes-aws-cameo-as-amazon-and-openai-expand-cybersecurity-partnership/"
+            }
+          ],
+          "explanation": [
+            {
+              "label": "具体是什么",
+              "text": "OpenAI 的 Cyber 系列模型上 Amazon Bedrock，GPT-6.2 Cyber 即将上线；两家首次联合组建驻场工程师团队（FDE），进到客户公司内部用客户自己的系统和数据做事；对关键行业客户提供最高 2500 万美元的 OpenAI 出资 AWS 额度，单个客户 5 万美元，2027 年 3 月 31 日到期。"
+            },
+            {
+              "label": "为什么这么配",
+              "text": "安全是当下最好卖的场景：同一套模型既能找漏洞又能写补丁，企业愿意为此单独付费。JPMorgan Chase 已用它做红队与渗透测试，Notion、Robinhood 则把漏洞发现、排序和修复串成一条链。对 AWS 来说，这补上了它自己模型能力之外的一环。"
+            },
+            {
+              "label": "没说的部分",
+              "text": "公告没有披露收入分成、额度之外的价格，也没说 FDE 团队的规模与是否排他。「第一家云厂商与 AI 实验室联合派驻场工程师」目前只有双方口径，尚无第三方确认。"
+            }
+          ],
+          "soWhat": "模型公司卖能力、云厂商卖落地，谁掌握客户内部的最后一公里，分成就会往谁那边偏。"
+        },
+        {
+          "id": "i4",
+          "kind": "fact",
+          "who": "Google DeepMind",
+          "tag": "AI for Science",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+          "sourceLabel": "Google DeepMind 官方博客",
+          "title": "CellGemma 用 5.64 亿个细胞状态预测药物反应，单卡可跑",
+          "summary": "DeepMind 发布开放模型 CellGemma，预测细胞对药物、基因改动等四类干预的反应；合作团队据此找到让耐药肿瘤重新对 CAR-T 敏感的候选药。",
+          "ctx": "延续 DeepMind 在生物基础模型上开放权重的路线。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 2,
+          "verification": "官方博客",
+          "explanation": [
+            {
+              "label": "它做什么",
+              "text": "输入一个细胞的基线状态和一种干预（药物、免疫信号、基因改动，或它们的组合），输出该细胞相对于平均反应的基因表达变化，把「这次处理到底改变了什么」从背景噪声里分出来。"
+            },
+            {
+              "label": "为什么轻量重要",
+              "text": "模型只需一块工作站 GPU，不依赖云集群，实验室可以本地跑大规模虚拟筛选。设计上给每个基因单独的词元（近 2 万个），把细胞表示成一句「细胞句子」，且只预测真正发生变化的基因，不浪费容量去拟合不变的部分。"
+            },
+            {
+              "label": "证据与边界",
+              "text": "官方称它比简单统计平均多捕捉近 50% 的真实生物信号，是研究中唯一在所有条件下都超过人群平均的模型；合作方在湿实验里验证了让耐药肿瘤对 CAR-T 敏感的候选药。但验证来自单一合作团队，结论能否推广到临床仍未定。"
+            }
+          ],
+          "soWhat": "虚拟筛选的门槛从集群降到单卡之后，真正稀缺的会变成能验证预测的实验台。"
+        },
+        {
+          "id": "i5",
+          "kind": "fact",
+          "who": "Google DeepMind",
+          "tag": "科研工具",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "sourceLabel": "Google DeepMind 官方博客",
+          "title": "Antigravity 加两个文献技能：抽数据要溯源，引文要逐条核对",
+          "summary": "DeepMind 为 Antigravity 的文献插件加了数据集整理与引文核查两项能力，要求每个抽取结果都能回到论文原文位置。",
+          "ctx": "针对 AI 编造参考文献、数据抽取无法追溯的老问题。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 1,
+          "verification": "官方博客"
+        }
+      ]
+    }
+  ],
+  "question": "如果攻破后量子加密只需要一台还不存在的量子计算机，标准该现在就改，还是等它造出来？"
+}
