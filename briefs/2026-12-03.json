@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T08:06:19+08:00",
+  "headline": "亚马逊开源 1.1 万亿参数 Ergo，美国开放模型重回第一梯队",
+  "themes": [
+    "开放权重",
+    "许可证",
+    "内部模型"
+  ],
+  "stats": "X：4 位 builder · 4 条（feed 的 generatedAt 停在 12-02 14:39，最新推文 12-02 13:37，此后无新推）｜ 一手长文：1 篇（Dwarkesh 12-02）｜ 播客：2 条（Interconnects #21 12-02、Every AI&I 12-02）｜ 事实：4 条（Amazon 官方、AWS+Anthropic 官方、OpenAI 研究、OpenAI 产品）；其中 Ergo 发布于 12-01 美东，上期窗口未收｜ 失败的源：follow-builders 的 blogs feed 为空、podcasts feed 只有 1 条上期已用的旧单集；Every 的节目文字稿需订阅，只读到简介与章节，未据简介扩写结论；anthropic.com/news 与 anthropic.com/engineering 当日无新公告；deepmind.google/blog 当日无新文",
+  "sections": [
+    {
+      "id": "x",
+      "title": "Builders 在说什么",
+      "items": [
+        {
+          "id": "x1",
+          "kind": "voice",
+          "who": "Amjad Masad，Replit CEO",
+          "tag": "开源策略",
+          "url": "https://x.com/amasad/status/2127942418897191188",
+          "sourceLabel": "X @amasad",
+          "title": "「最像中国公司的美国大厂」：亚马逊做开源模型正合它的打法",
+          "summary": "Replit 的 Masad 认为亚马逊靠铺量、压成本、卖基础设施赚钱，所以它切入开放权重模型是顺理成章，不是临时起意。",
+          "ctx": "亚马逊 12 月 1 日发布开放权重模型 Ergo，他转发时写下这段。",
+          "quote": "Amazon is the most China-coded US tech company. Diffusion above all else, relentless cost optimization, and monetization through infrastructure.",
+          "quoteZh": "亚马逊是最有中国味儿的美国科技公司：一切以铺开为先，把成本压到极致，再靠基础设施收钱。",
+          "gist": "开放权重对亚马逊不是立场，是渠道：模型免费铺开，钱从 Trainium 和 Bedrock 的账单里收。这也解释了许可证为什么要卡住按 API 转售的托管商——它要把流量留在自家前门。敢开源的前提是，真正的利润本来就不在权重里。",
+          "weight": 2,
+          "soWhat": "当开源成为云厂商的获客手段，衡量「开放」就不能只看权重，还要看许可证给托管商留了多少空间。"
+        },
+        {
+          "id": "x2",
+          "kind": "voice",
+          "who": "Thariq，OpenAI 工程师，前 Claude Code 团队成员",
+          "tag": "Agent 协作",
+          "url": "https://x.com/trq212/status/2127804892097994848",
+          "sourceLabel": "X @trq212",
+          "title": "他往 AGENTS.md 里写的不再是指令，而是这个产品的理念",
+          "summary": "Thariq 说与其给 agent 一堆具体规则，不如写清核心想法，让它在替你做设计决定时知道目标是什么。",
+          "ctx": "他补充在自己那条「想法要拆开才成立」的推文下面。",
+          "quote": "what I put in my Agents.MD now is not like specific instructions anymore, but the philosophy and core ideas of what I'm building, so that when agents do need to make design decisions on my behalf, they understand the goal.",
+          "quoteZh": "我现在写进 AGENTS.md 的不再是具体指令，而是我在做的东西的理念和核心想法，这样当 agent 需要替我做出设计决定时，它明白目标是什么。",
+          "gist": "指令清单只能覆盖已经想到的情况，碰上没写过的就失效。写理念是把判断标准交出去，代价是 agent 要自己推断边界。同一个动作在人和人之间也成立：产品好不好，取决于作者能不能把模糊想法拆到可以讨论。",
+          "weight": 2,
+          "soWhat": "把「怎么做」换成「为什么」，是让 agent 从执行者变成同事的分界线。"
+        },
+        {
+          "id": "x3",
+          "kind": "voice",
+          "who": "Swyx，Latent Space 主理人、AI Engineer",
+          "tag": "编码能力",
+          "url": "https://x.com/swyx/status/2127851987467444559",
+          "sourceLabel": "X @swyx",
+          "title": "两个 prompt：找性能问题、修性能问题，他把 Neon 称作最好的性能工程师",
+          "summary": "Swyx 说 Gemini Neon 在前端性能上又快又全，每月 200 美元的额度几乎用不完；唯一短板是电脑操作仍不如 Codex。",
+          "ctx": "Gemini 4 Neon 发布两周后，他把一个全栈应用的性能优化整段交给它。",
+          "quote": "gemini neon is the best performance engineer i've ever seen. fast, knowledgeable, comprehensive.",
+          "quoteZh": "Neon 是我见过的最好的性能工程师：快、懂行、考虑周全。",
+          "gist": "性能优化难在要同时读代码、猜瓶颈、验证收益，它两个 prompt 就走完了。真正的信号是价格：一个月 200 美元能干完过去要请人做的事。决定采用速度的往往不是榜单分数，而是这条成本曲线。",
+          "weight": 2,
+          "soWhat": "当一项工作的成本掉到订阅价，瓶颈就从「请不请得起人」变成「谁来验收」。"
+        },
+        {
+          "id": "x4",
+          "kind": "voice",
+          "who": "Peter Yang，AI 产品作者",
+          "tag": "浏览器操作",
+          "url": "https://x.com/petergyang/status/2127991805526634948",
+          "sourceLabel": "X @petergyang",
+          "title": "浏览器操作仍是 OpenAI 的强项，订酒店这种脏活最明显",
+          "summary": "Peter Yang 说老旧网站上的表单和杂活占了多数人的日常，这次订酒店、订餐厅，Codex 代填网页最省事。",
+          "ctx": "他为即将到来的日本行程订酒店和餐厅，全程交给 Codex 在网页上操作。",
+          "quote": "Trying to book some hotels and restaurants for an upcoming Japan trip and Codex has been a lifesaver.",
+          "quoteZh": "为了即将到来的日本行程订酒店和餐厅，Codex 真是救了我一命。",
+          "gist": "难的不是点按钮，是那些年久失修的订票页：验证码、奇怪的下拉框、只在某个浏览器里生效的脚本。这类任务没有干净 API，只能靠模型看屏幕动手，也正好是评测里最难标准化的部分。",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "pod",
+      "title": "一手长文与播客",
+      "items": [
+        {
+          "id": "p1",
+          "kind": "podcast",
+          "who": "Nathan Lambert（Interconnects 作者、后训练研究者）、Florian Brand（Interconnects 主播，追踪中美开源模型）",
+          "program": "Interconnects",
+          "tag": "许可证",
+          "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+          "sourceLabel": "Interconnects Podcast #21（含文字稿）",
+          "title": "亚马逊开源模型的许可证是道闸门，不是开放理想",
+          "summary": "两人逐条拆 Ergo 的许可证与基准，认为按营收分成的条款是把托管商挡在门外、把用户赶回 AWS 的防御手段。",
+          "ctx": "Ergo 发布次日，两人把改版后月度对谈的第一期给了它。",
+          "quote": "if it’s an in-AWS funnel, the revenue share thing could be a defensive gate to try to make it so users of the open model come through the Amazon front door rather than potentially being undercut by Baseten, Fireworks",
+          "quoteZh": "如果它的目的是把用户导进 AWS，那按营收分成就是把门的一道闸：让用这个开源模型的人从亚马逊前门进来，而不是被 Baseten、Fireworks 这些托管商抢走。",
+          "gist": "许可证按营收划线，说明亚马逊要的不是生态，是漏斗。NVIDIA 与 Thinking Machines 用接近 MIT 的条款换生态位，亚马逊用营收门槛换托管收入，同一个「开源」标签下是两种生意。开放的成色，要看谁被挡在门外。",
+          "takeaways": [
+            "条款只卡「把模型当 API 转售」的生意：公司加关联方年营收超 2000 万美元须另签协议，自用和嵌进自家产品不受限。",
+            "两人估的差距：闭源前沿领先最强美国开源约六个月，最好的中国开源可能只落后一两个月。",
+            "他们顺带质疑 PostTrainBench：Fable 只被要求在一个能力上追平「做完全套后训练流程」的人类基线，两者不是一回事。"
+          ],
+          "weight": 2,
+          "soWhat": "开源模型的竞争已经从「谁的权重更开放」，转到「谁把转售权攥在手里」。"
+        },
+        {
+          "id": "p2",
+          "kind": "article",
+          "who": "Dwarkesh Patel，播客主理人",
+          "tag": "递归自我改进",
+          "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+          "sourceLabel": "Dwarkesh.com（文章，附音频版）",
+          "title": "他给 Dario 的等待期加了条件：模型先公开部署 90 天，才能用来造下一代",
+          "summary": "Dwarkesh 提议把「等待期」改成「公开部署期」：不能对公众开放的模型，也不该被拿来运行递归自我改进。",
+          "ctx": "回应 Dario 11 月 30 日提出的 60 至 90 天等待期。",
+          "quote": "It’s like saying your pit bull is too dangerous to bring along to the park, so you’re leaving it home alone with your baby.",
+          "quoteZh": "这就像说你的比特犬太危险不能带去公园，于是你把它单独留在家里和婴儿待在一起。",
+          "gist": "对齐到什么程度只能靠真实用户来测，把模型关在机房里做 RSI，等于把最危险的部署放在监督最少的地方。所以规则该反过来：想用它造下一代，先让它在外头跑满 90 天。代价是可能有人撞上未对齐的行为，收益是公众和监管终于看得见。",
+          "weight": 3,
+          "soWhat": "如果对齐只能靠部署来验证，「不发布」本身就是一种高风险选择。",
+          "sources": [
+            {
+              "label": "Dario Amodei：We Must Pace the Frontier, Part 2",
+              "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "podcast",
+          "who": "Andrew Ambrosino，OpenAI Codex 应用负责人",
+          "program": "The Every Podcast（AI & I）",
+          "tag": "产品取舍",
+          "url": "https://every.to/podcast/transcript-how-openai-decides-what-to-ship",
+          "sourceLabel": "Every · AI & I（文字稿需订阅）",
+          "title": "下一个模型会让今天的功能作废，OpenAI 怎么决定发什么",
+          "summary": "Codex 团队的 Andrew Ambrosino 与 Dan Shipper 谈：别把产品绑在某个功能上，以及 agent 像同事为什么更好用。",
+          "ctx": "Thesis: 2027 大会现场对谈，主题是模型迭代快过产品周期时怎么取舍。",
+          "takeaways": [
+            "为什么 dot 直接做进 ChatGPT，而不是再开一个独立 app。",
+            "「像同事一样」的 agent 为什么更容易被接受；Codex 团队自己用一个 dot 跑桌面版发布。",
+            "应用越堆越乱之后，OpenAI 怎么把界面收回到简单快速。"
+          ],
+          "weight": 2,
+          "soWhat": "功能注定作废，能被继承的是工作流和交互习惯——产品决策该押在后者上。"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "典型事实",
+      "items": [
+        {
+          "id": "i1",
+          "kind": "fact",
+          "who": "Amazon Frontier Model Research",
+          "tag": "开放权重",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "sourceLabel": "Amazon 官方公告",
+          "title": "亚马逊开源 1.1 万亿参数 Ergo，DeepSWE 74.2% 高于 Opus 5.5",
+          "summary": "亚马逊发布首个开放权重模型 Ergo：1.1 万亿总参数、每 token 激活 550 亿，主打编码与 agent，官方称七项编码基准在美国开源模型中均第一。",
+          "ctx": "re:Invent 第四天，此前无人预期的亚马逊发布自研模型。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 3,
+          "verification": "官方公告与 Hugging Face 模型卡、许可证原文（均已核对）；Artificial Analysis 的独立评分来自其榜单解读，未逐项复跑官方基准",
+          "sources": [
+            {
+              "label": "The Register：Ergo 是 Nova 系列的继任者",
+              "url": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/"
+            },
+            {
+              "label": "Latent Space AINews：独立榜单、定价与许可证解读",
+              "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky"
+            },
+            {
+              "label": "Ergo 许可证原文",
+              "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md"
+            }
+          ],
+          "explanation": [
+            {
+              "label": "发布了什么",
+              "text": "Ergo 是混合专家模型：总参数 1.1 万亿，每个 token 只激活 550 亿，上下文 100 万 token，最长输出 12.8 万。权重按 BF16、MXFP8、MXFP4 三档放在 Hugging Face，SGLang 与 vLLM 首日支持；Bedrock 上每百万 token 输入 1 美元、输出 3 美元，速度 400 token/秒以上。"
+            },
+            {
+              "label": "为什么能这么便宜",
+              "text": "官方把账算在协同设计上：基座在代码上比 Kimi K2 Base 省 19.6 倍算力，预训练全程 96% 的有效算力占比。Turbo 模式把 decode 阶段交给新增的 SRAM 芯片 Trainium3SR，速度到 2,200 token/秒，目前仍是限量预览。模型、芯片、推理栈一起调，是它能同时压价格和压延迟的原因。"
+            },
+            {
+              "label": "许可证的钩子",
+              "text": "权重免费，可商用、微调、再分发，但有一条：把模型当 API 转售、且公司加关联方年营收超过 2000 万美元，必须先和亚马逊另签协议。自用、嵌进自家产品不受限——这道条款正好卡住靠托管开源模型赚钱的那批公司。"
+            },
+            {
+              "label": "差距还在",
+              "text": "Artificial Analysis 的独立评测给 38 分：开放权重里排第二，落后 Kimi K3.1 Pro 9 分，离 Claude Fable 5.2 还差二十多分。长程任务上差距更明显，FMR-Bench 的 Ultra Long Horizon 只有 20.5%，Claude Opus 5.5 是 60.1%。"
+            }
+          ],
+          "soWhat": "开放权重成了云厂商锁定推理需求的工具：模型免费，账单落在自家芯片上。"
+        },
+        {
+          "id": "i2",
+          "kind": "fact",
+          "who": "AWS 与 Anthropic",
+          "tag": "本地部署",
+          "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+          "sourceLabel": "Amazon 官方公告",
+          "title": "Claude 首次进客户机房：AWS AI Factories 承托，另推托管 Agent",
+          "summary": "两家宣布 Claude 可在客户自己的数据中心内推理，由 AWS AI Factories 承托；Claude Managed Agents 同期开放预览。",
+          "ctx": "面向金融、法律、能源等受数据主权约束的客户，在 re:Invent 第二天发布。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 2,
+          "verification": "官方公告（已核对）；Akbank、Forlex 表示将采用，Petrobras 表述为「正在评估」",
+          "explanation": [
+            {
+              "label": "是什么",
+              "text": "AWS AI Factories 是部署在客户机房里、由 AWS 运营的专属算力，客户出场地和电，AWS 管基础设施并按 SLA 交付。现在 Claude 的 Opus、Sonnet、Haiku、Fable 能通过同一套 Bedrock 接口在客户数据中心内推理；同时推出 Claude Managed Agents for Amazon Bedrock 预览，把 Anthropic 的 agent 框架放到 AWS 的托管层上。"
+            },
+            {
+              "label": "为什么要这么做",
+              "text": "金融、法律、能源和公共部门有一批数据不能出境、甚至不能出机房。过去这类客户只能用能力弱一档的自建模型，或者干脆放弃。把前沿模型搬进他们的安全边界，等于把「不能用」变成「能买」。"
+            },
+            {
+              "label": "边界在哪",
+              "text": "安全靠 Nitro v7 的 Zero Operator Access：AWS 运维也读不到客户内容，模型提供方拿不到数据。但公告没给价格、没给单机房能装多少卡，也没说它与 Anthropic 自家云产品的边界在哪。"
+            }
+          ],
+          "soWhat": "前沿模型的交付正从 API 调用变成装进客户机房的机柜，卖法也跟着变成基础设施生意。"
+        },
+        {
+          "id": "i3",
+          "kind": "fact",
+          "who": "OpenAI Economic Research",
+          "tag": "需求曲线",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+          "sourceLabel": "OpenAI 研究报告",
+          "title": "企业用户对前沿推理模型的请求，七个月涨了 3.5 倍",
+          "summary": "OpenAI 统计 4 月 20 日至 11 月 22 日的企业用量：人均前沿模型请求增 3.5 倍，总请求只增 1.4 倍；工程与 IT 等技术岗位用得最密。",
+          "ctx": "GPT-5.5、5.6、GPT-6 三次发布之间，企业用量结构的变化。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 2,
+          "verification": "OpenAI 官方研究报告（已读全文）",
+          "explanation": [
+            {
+              "label": "数据说了什么",
+              "text": "报告比较 4 月 20 日到 11 月 22 日：每个活跃企业用户每周发往前沿推理模型的请求涨了 3.5 倍，而总请求只涨 1.4 倍。工程、IT、研究等部门用得最密，研究部门人均发往前沿模型的消息占比是平均企业用户的 1.18 倍。"
+            },
+            {
+              "label": "方法有边界",
+              "text": "样本只覆盖 ChatGPT Business 与 Enterprise，不是整个市场；「前沿」指大型推理模型，Instant 或 Luna 这类不算。作者自己也说，GDPval 基准提升与用量增长在 19 个部门间的相关系数只有 0.34，能解释一部分，解释不了全部。"
+            },
+            {
+              "label": "为什么值得看",
+              "text": "这是模型公司少见的、把「能力提升如何转成用量」拆到部门粒度的公开数据。对买方，它画出预算迁移的路径；对卖方，它说明基准分数能拿来预测收入，但只能预测一小半。"
+            }
+          ],
+          "soWhat": "能力提升只解释了用量增长的三分之一，其余是流程、信任和习惯——这些不会随新模型自动到账。"
+        },
+        {
+          "id": "i4",
+          "kind": "fact",
+          "who": "OpenAI",
+          "tag": "消费级 agent",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "sourceLabel": "OpenAI 官方公告",
+          "title": "dots 全球上线 ChatGPT Plus，企业版默认开启",
+          "summary": "OpenAI 把能主动盯账单、比价、找房的 dots 推到全球 Plus、Pro、Business，并进入 EEA、英国与瑞士；企业版默认启用。",
+          "ctx": "dots 此前只在部分市场和部分套餐灰度，这次是一次性铺开。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 1,
+          "verification": "官方公告（已核对）"
+        }
+      ]
+    }
+  ],
+  "question": "如果一份许可证允许你免费用权重、却在你靠它赚钱时要求另签协议，这算开源吗？"
+}
