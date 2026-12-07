@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30",
+ "updatedAt": "2026-12-07",
  "metrics": [
   {
    "id": "openrouter",
@@ -156,6 +156,73 @@
      ],
      "calculation": "100 + 26.6 + 13.5 + 12 + 7.39 + 6.55 + 4.76 + 4.71 + 4.37 + 4.33 = 184.21 T tokens",
      "comparability": "沿用前三个历史记录及其日期；本次独立核验的是新增窗口。加速度为三个披露点的二阶差分，非实时值；因缺 11-09、11-16 两周数据，本点跨度三周。"
+    },
+    {
+     "date": "2026-11-30",
+     "value": 156.69,
+     "periodStart": "2026-11-30",
+     "periodEnd": "2026-12-06",
+     "timezone": "UTC",
+     "addedAt": "2026-12-07",
+     "note": "截至 2026-12-06 的滚动 7 日；date 记窗口起始日。官方 Top 10 显示值求和，因原值已四舍五入为近似值，不是全平台总量；上游可能修订该窗口。11-30 至 12-06 期间因代理与连接故障，周任务未运行，本期由人工补录。",
+     "src": "OpenRouter Rankings · This Week",
+     "url": "https://openrouter.ai/rankings?view=week",
+     "retrievedAt": "2026-12-07",
+     "license": "CC BY 4.0",
+     "components": [
+      {
+       "model": "DeepSeek V4.1 Flash 1017",
+       "value": 85.9,
+       "unit": "T tokens"
+      },
+      {
+       "model": "DeepSeek V4.1 Flash",
+       "value": 13.3,
+       "unit": "T tokens"
+      },
+      {
+       "model": "GLM 5.3 Flash",
+       "value": 12.0,
+       "unit": "T tokens"
+      },
+      {
+       "model": "Hy4 flash",
+       "value": 10.7,
+       "unit": "T tokens"
+      },
+      {
+       "model": "Claude Opus 5.5",
+       "value": 9.21,
+       "unit": "T tokens"
+      },
+      {
+       "model": "GPT-6 Luna",
+       "value": 7.42,
+       "unit": "T tokens"
+      },
+      {
+       "model": "Kimi K3.1 Pro",
+       "value": 4.78,
+       "unit": "T tokens"
+      },
+      {
+       "model": "MiniMax M3.1 Flash",
+       "value": 4.76,
+       "unit": "T tokens"
+      },
+      {
+       "model": "Nemotron 3 Ultra (free)",
+       "value": 4.63,
+       "unit": "T tokens"
+      },
+      {
+       "model": "GLM 5.3",
+       "value": 3.99,
+       "unit": "T tokens"
+      }
+     ],
+     "calculation": "85.9 + 13.3 + 12.0 + 10.7 + 9.21 + 7.42 + 4.78 + 4.76 + 4.63 + 3.99 = 156.69 T tokens",
+     "comparability": "沿用前三个历史记录及其日期；加速度为三个披露点的二阶差分，非实时值。"
     }
    ]
   },
