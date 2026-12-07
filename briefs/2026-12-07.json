@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T12:05:00+08:00",
+  "headline": "两家称在未发布模型里发现加密弱点，Gemini 把 6.4 万行砍到 6 千行",
+  "themes": [
+    "密码学风险",
+    "验证闭环",
+    "产品边界"
+  ],
+  "stats": "X：11 位 builder 的 22 条推文（中央 feed 最新窗口为 12-05 14:28 至 12-06 14:28，比本期晚一天，已如实标注）｜一手长文：0 条（博客 feed 近 72 小时为空）｜播客：1 条（AI & I，含文字稿）｜事实新闻：2 条（Anthropic 官方联合声明、OpenAI 官方公告）｜失败的源：12-04 至 12-06 三期因连接与超时中断未出刊，本期只覆盖最近窗口；素材偏少，未凑数",
+  "sections": [
+    {
+      "id": "x",
+      "title": "Builders 在说什么",
+      "items": [
+        {
+          "id": "x1",
+          "kind": "voice",
+          "who": "Josh Woodward，Google Gemini 负责人",
+          "tag": "代码重写",
+          "url": "https://x.com/joshwoodward/status/2129386299610267982",
+          "sourceLabel": "X @joshwoodward",
+          "title": "Gemini iOS 聊天界面 6.4 万行重写成 6 千行",
+          "summary": "他说一位工程师把膨胀到 6.4 万行的聊天视图控制器重写到 6 千行，代码少九成、各项指标都上升，App 里还有多个同类重写在进行。",
+          "ctx": "他把重写归功于 Gemini 4 模型，称这类重写正在 App 内多处同时进行。",
+          "quote": "Over time, our Gemini iOS chat view controller had ballooned to 64k lines of architectural debt and paper cuts. One of our engineers rewrote it to 6k lines. 90% less code. Metrics are up across the board.",
+          "quoteZh": "Gemini iOS 的聊天视图控制器随着时间膨胀到了 6.4 万行，全是架构债和零碎问题。我们一位工程师把它重写成 6 千行，代码少了 90%，各项指标全面上升。",
+          "gist": "能把一个十年老界面砍掉九成代码还不掉功能，前提是有足够的测试兜底：没有测试，重写就是赌博。真正值得记的不是行数，而是一个工程师现在敢独自重写别人多年的核心模块。",
+          "weight": 2,
+          "soWhat": "老代码最大的成本不是维护，是没人敢动；测试覆盖率决定谁敢于动。"
+        },
+        {
+          "id": "x2",
+          "kind": "voice",
+          "who": "Guillermo Rauch，Vercel CEO",
+          "tag": "验证闭环",
+          "url": "https://x.com/rauchg/status/2129406860239520128",
+          "sourceLabel": "X @rauchg",
+          "title": "2 万个核心测试，是他敢让 agent 落 PR 的前提",
+          "summary": "他提到某个项目每次发版要跑约 3 万项验证，其中 2 万个是核心测试，并把这套验证闭环当成复利投资：验证越强，agent 落 PR 越快，质量越高。",
+          "ctx": "他在转发自己项目的测试数量，并解释为什么敢把改动交给 agent。",
+          "quote": "It's a compounding investment… the stronger the verification loop, the faster agents can land PRs, the higher the quality of the product…",
+          "quoteZh": "这是一笔复利投资：验证闭环越强，agent 能落地 PR 的速度就越快，产品质量也越高。",
+          "gist": "agent 写代码的成本已经接近零，瓶颈整个挪到了「怎么相信它改对了」。测试写得越厚，可交给 agent 的范围越大，两者的比例决定了团队的自动化上限。这也是这轮把 CI 从成本中心变成杠杆的原因。",
+          "weight": 2,
+          "soWhat": "想让 agent 多干活的团队，先把可自动验证的范围做大。"
+        },
+        {
+          "id": "x3",
+          "kind": "voice",
+          "who": "Peter Steinberger",
+          "tag": "工具退场",
+          "url": "https://x.com/steipete/status/2129344796506657146",
+          "sourceLabel": "X @steipete",
+          "title": "新一代模型不再需要他的 CLI，直接开 SQLite",
+          "summary": "他发现自己写的命令行工具正在被模型绕过：最新模型能直接读数据库文件、自己搞定，不需要中间那层封装。",
+          "ctx": "他长期给自己的 agent 工作流写配套 CLI，这条是关于工具是否还必要的自我修正。",
+          "quote": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues.",
+          "quoteZh": "苦涩教训又应验了。最新一代模型不再需要我的 CLI 了，它们直接打开 SQLite 也没问题。",
+          "gist": "每次模型变强，最容易被吃掉的都是「为了让模型好用」而加的那层壳。壳的价值来自模型做不到，而这条边界每年都在往下退。写工具的人得接受：今天的护城河，可能就是明年的冗余。",
+          "weight": 2,
+          "soWhat": "为模型做的封装要押在它长期学不会的能力上，否则只是一层会被跳过的中间件。"
+        },
+        {
+          "id": "x4",
+          "kind": "voice",
+          "who": "Matt Turck，FirstMark Capital",
+          "tag": "模型蒸馏",
+          "url": "https://x.com/mattturck/status/2129334177736904812",
+          "sourceLabel": "X @mattturck",
+          "title": "他转了一篇「谁在蒸馏谁」的文章",
+          "summary": "他引用 Nathan Lambert 的分析，把中美开源模型之间互相蒸馏的争论摆上台面：美国模型有中国根，中国模型也有美国根。",
+          "ctx": "近几个月美国开放权重模型重回榜单前列，训练数据来源成了争论焦点。",
+          "quote": "American AI, Chinese Roots? Who is distilling whom - @natolambert",
+          "quoteZh": "美国 AI，中国根？到底是谁在蒸馏谁 —— 转自 @natolambert。",
+          "gist": "蒸馏指控通常只朝一个方向说，但开源生态里合流是双向的。真要判断，得看权重来源、许可条款和训练数据披露，而不是看模型名字挂在哪国的旗子上。",
+          "weight": 1
+        },
+        {
+          "id": "x5",
+          "kind": "voice",
+          "who": "Amjad Masad，Replit CEO",
+          "tag": "数字人",
+          "url": "https://x.com/amasad/status/2129380162903130561",
+          "sourceLabel": "X @amasad",
+          "title": "Nuance Labs 的新头像刚跨过恐怖谷",
+          "summary": "他认为这批数字人头像刚好越过了恐怖谷，并说这带来了「新一轮 AI 精神不适」。",
+          "ctx": "Nuance Labs 近期发布一批真人级数字人头像。",
+          "quote": "These new avatars from Nuance Labs seems to have barely crossed the uncanny valley and it’s unlocking a new level of AI psychosis",
+          "quoteZh": "Nuance Labs 这批新头像好像刚刚越过了恐怖谷，正在解锁一种新层级的 AI 精神不适。",
+          "gist": "恐怖谷的可怕之处在于「差一点」：完全假的东西人不介意，太像人又差一点的东西会触发本能警觉。一旦跨过去，视频、客服、社交里真假难辨的成本会先于监管到来。",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "pod",
+      "title": "一手长文与播客",
+      "items": [
+        {
+          "id": "p1",
+          "kind": "podcast",
+          "who": "Jason Fried，Basecamp CEO",
+          "program": "AI & I（Every）",
+          "tag": "软件生意",
+          "url": "https://www.youtube.com/watch?v=8EVMh017XPk",
+          "sourceLabel": "AI & I 播客（含文字稿）",
+          "title": "Basecamp 在 agent 时代还卖什么",
+          "summary": "Fried 谈 agent 能一夜做出简化版 Basecamp 之后，产品靠什么留住人：不是功能数量，而是想法完整、边界清楚。",
+          "ctx": "节目开头提到 Basecamp 有 8400 万账号，而过去一年他们才开始真正用 AI。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 2,
+          "takeaways": [
+            "他的判断是「谁都能往产品里丢东西」之后，最大的风险是功能蔓延，产品会像郊区一样摊开。",
+            "所以他把重心放在把产品收成一个完整的想法：有愿景、有边界，而不是靠加功能防守。"
+          ],
+          "soWhat": "当实现成本趋零，产品的稀缺性从「能做什么」转到「决定不做什么」。"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "典型事实",
+      "items": [
+        {
+          "id": "i1",
+          "kind": "fact",
+          "who": "Anthropic 与 OpenAI",
+          "tag": "密码学",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "sourceLabel": "Anthropic 官方联合声明",
+          "title": "两家称在未发布模型测试中，发现互联网加密的数学弱点",
+          "summary": "Anthropic 与 OpenAI 联合声明：测试未发布模型时各自独立发现部分互联网加密的底层数学弱点，已上报美国政府，并支持加快向后量子密码迁移。",
+          "ctx": "美国政府在 12 月 2 日的公告中提到了这些发现。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 3,
+          "verification": "两家官方联合声明",
+          "sources": [
+            {
+              "label": "OpenAI 侧报道（SBS）",
+              "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008879662"
+            }
+          ],
+          "explanation": [
+            {
+              "label": "发现了什么",
+              "text": "两家说，在测试尚未发布的模型时，各自独立发现部分保护互联网的加密算法存在弱点，弱点在底层数学里、一直存在；不影响 NIST 的后量子标准，也不是对公众的即时威胁。他们已上报美国政府，并就披露范围与时机与政府协商。"
+            },
+            {
+              "label": "为什么罕见",
+              "text": "这是两家直接竞争对手的联合声明，且与政府公告相互呼应：政府 12 月 2 日提到这些发现，两家在 5 日确认并公开支持加速向后量子密码迁移。"
+            },
+            {
+              "label": "未确认的部分",
+              "text": "声明没有给出具体算法、攻击复杂度或复现方法，外界无法独立验证「弱点」的实际可利用程度；也没有说明多久之后会公开技术细节。"
+            }
+          ],
+          "soWhat": "当模型能对密码学做前沿研究，披露节奏就成了国家安全议题，而不只是论文发表。"
+        },
+        {
+          "id": "i2",
+          "kind": "fact",
+          "who": "OpenAI",
+          "tag": "对齐度量",
+          "url": "https://openai.com/index/how-we-measure-alignment/",
+          "sourceLabel": "OpenAI 官方公告",
+          "title": "OpenAI 公开它怎么衡量「对齐」",
+          "summary": "官方发文说明三条度量路径：用静态评测衡量已知风险、在生产环境中监测行为、以及用 agent 对抗性审计去逼出未发现的失配。",
+          "ctx": "发布在公司安全与对齐专栏，属于方法论披露而非新模型公告。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 2,
+          "verification": "官方公告",
+          "explanation": [
+            {
+              "label": "三条路径",
+              "text": "一是静态评测覆盖已知风险，但要讨论外部效度和「评测意识」——模型可能知道自己正在被考；二是在训练与部署中做行为监测，包括内部部署和部署模拟；三是用 AI agent 做对抗性审计，主动诱发失配行为。"
+            },
+            {
+              "label": "为什么重要",
+              "text": "官方自己写了前提：无法度量就无法声称在对齐上取得进展。而穷举所有环境不可能，只能靠代理指标，核心研究问题就是这些指标能不能外推到没见过的场景。"
+            },
+            {
+              "label": "边界",
+              "text": "文章讲的是方法论框架，没有给出具体通过率或阈值，也没有第三方复核。它更像对监管与同行的一次「我们怎么证明」的交代。"
+            }
+          ],
+          "soWhat": "安全声明开始从「我们很重视」变成「我们怎么测量」，后者才可能被外部审计。"
+        }
+      ]
+    }
+  ],
+  "question": "如果加密的弱点是被模型先发现的，披露的主动权该在谁手上？"
+}
