@@ -2,8 +2,8 @@ name: 早报出刊检查
 
 on:
   schedule:
-    # 每天 07:00 UTC = 15:00 Asia/Shanghai，晚于 08:00 出刊和 13:30 补跑
-    - cron: "0 7 * * *"
+    # 每天 08:00 UTC = 16:00 Asia/Shanghai，晚于 08:00 出刊与 10:00 / 13:00 两次补跑
+    - cron: "0 8 * * *"
   workflow_dispatch:
 
 jobs:
