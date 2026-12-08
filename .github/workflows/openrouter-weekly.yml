@@ -1,0 +1,50 @@
+name: OpenRouter 周榜数据
+
+on:
+  schedule:
+    # 每天 06:00 Asia/Shanghai（UTC 22:00）
+    - cron: "0 22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: openrouter-weekly
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 抓取并追加数据点
+        run: python3 scripts/openrouter_weekly.py
+
+      - name: 校验 JSON
+        run: |
+          python3 - <<'PY'
+          import json
+          pulse = json.load(open("pulse.json", encoding="utf-8"))
+          metric = next(m for m in pulse["metrics"] if m["id"] == "openrouter")
+          last = metric["points"][-1]
+          print("last point:", last["periodEnd"], last["value"])
+          assert last.get("periodEnd"), "missing periodEnd"
+          PY
+
+      - name: 提交并推送
+        run: |
+          if git diff --quiet -- pulse.json; then
+            echo "没有新窗口，跳过提交"
+            exit 0
+          fi
+          git config user.name "Charleyxx1209"
+          git config user.email "chengxi1209@gmail.com"
+          git add pulse.json
+          git commit -m "更新 OpenRouter 周榜（自动）"
+          git push
