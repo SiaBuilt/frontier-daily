@@ -1,0 +1,20 @@
+name: 早报出刊检查
+
+on:
+  schedule:
+    # 每天 07:00 UTC = 15:00 Asia/Shanghai，晚于 08:00 出刊和 13:30 补跑
+    - cron: "0 7 * * *"
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 检查今日早报是否上线
+        run: python3 scripts/check_brief_published.py
