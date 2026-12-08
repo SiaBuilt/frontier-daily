@@ -737,19 +737,30 @@ html{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
 }
 
 /* Inline header signals; narrow screens keep them above the footer. */
-.market-hero{padding:14px clamp(16px,3vw,32px) 16px;min-width:0;border-bottom:1px solid var(--line)}
-.market-hero .ticker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0;border:0;border-radius:0;background:none}
-.market-hero .tk{display:grid;grid-template-columns:minmax(0,1fr) 44%;align-items:center;column-gap:12px;
-  padding:12px 14px;border:0;border-radius:12px;background:var(--paper);box-shadow:0 1px 0 rgba(0,0,0,.04);min-width:0}
+.market-hero{padding:0;min-width:0}
+.bar .market-hero{margin:0 auto;flex:1 1 auto;max-width:720px}
+.market-hero .ticker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:0;border:0;border-radius:0;background:none}
+.market-hero .tk{display:grid;grid-template-columns:minmax(0,1fr) 54px;align-items:center;column-gap:8px;
+  padding:0 clamp(8px,1.4vw,16px);border:0;border-left:1px solid var(--line);border-radius:0;
+  background:none;box-shadow:none;min-width:0}
 .market-hero .tk:first-child{border-left:0}
-@media (max-width:900px){.market-hero .ticker{grid-template-columns:minmax(0,1fr)}}
-.market-hero .tk .l{color:var(--metric-color);font-weight:600}
+.market-hero .tk .l{color:var(--metric-color);font-weight:600;font-size:9px;letter-spacing:.04em}
+.market-hero .tk .v{font-size:17px;line-height:1.2;margin-top:1px;letter-spacing:-.02em}
+.market-hero .tk .v small{font-size:8.5px}
+.market-hero .tk .c{font-size:9px;margin-top:0}
+.market-hero .tk .acc{font-size:8.5px;margin-top:0}
+.market-hero .tk .acc small{font-size:8px}
+.market-hero .tk .plot{grid-column:2;grid-row:1;height:30px}
 .market-loading{font-size:10px;color:var(--mute);margin:0}
 .metrics-footer:empty{display:none}
 .metrics-footer{padding:20px clamp(16px,3vw,32px);border-top:1px solid var(--line)}
 .metrics-footer .ticker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.metrics-footer .tk{padding:0 12px;background:none;box-shadow:none}
-.metrics-footer .tk:first-child{padding-left:0}.metrics-footer .tk:last-child{padding-right:0}
+.metrics-footer .tk{display:grid;grid-template-columns:minmax(0,1fr) 44%;align-items:center;column-gap:12px;
+  padding:12px 14px;border:0;border-radius:12px;background:var(--paper);box-shadow:0 1px 0 rgba(0,0,0,.04);min-width:0}
+.metrics-footer .tk:first-child{border-left:0}
+.metrics-footer .tk .v{font-size:22px;margin-top:2px}
+.metrics-footer .tk .plot{grid-column:2;grid-row:1;height:46px}
+@media (max-width:1050px){.metrics-footer .ticker{grid-template-columns:minmax(0,1fr)}}
 @media(min-width:1051px){.bar{gap:10px}.bar .brand{flex-shrink:0}.bar #sig{flex-shrink:0}}
 </style>
 
@@ -949,7 +960,7 @@ var index=[],dates={},view=null,cur=null,full=false,data=null;
 (function(){
   var box=document.getElementById('ticker');if(!box)return;
   var module=box.closest('.market-hero'),header=document.querySelector('.bar'),footer=document.getElementById('metrics-footer'),layout=matchMedia('(max-width:1050px)');
-  function positionMetrics(){var bar=document.querySelector('.bar');if(bar&&bar.nextSibling!==module)bar.parentNode.insertBefore(module,bar.nextSibling)}
+  function positionMetrics(){if(layout.matches){footer.append(module)}else{header.insertBefore(module,document.getElementById('sig'))}}
   positionMetrics();layout.addEventListener('change',positionMetrics);
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
   var NS='http://www.w3.org/2000/svg';
