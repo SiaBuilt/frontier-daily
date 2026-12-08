@@ -1,0 +1,272 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T10:06:00+08:00",
+  "headline": "Gemini 4 证明 42 年数论猜想，四巨头想让 Agent 上下文可携带",
+  "themes": ["AI 攻数学", "上下文互操作", "算力安全"],
+  "stats": "X：2 位 builder · 2 条（follow-builders 的 X feed 停在 12-07T06:39Z，本期无当日新推文，两条均经媒体二次核实）｜一手长文：2 条（Anthropic、simonwillison.net）｜播客：1 条（Latent Space，含文字稿）｜事实新闻：6 条（36氪、韩联社、华尔街见闻、IT之家、韩联社、每日经济新闻）｜失败的源：follow-builders 三份 feed 经 raw.githubusercontent 抓取失败（连接重置），改用 GitHub API 取到但已过期；arXiv 未检到 Gemini 4 论文页；GitHub HTTPS 拉取超时，已用 API 核对本地与远端同一 commit",
+  "sections": [
+    {
+      "id": "x",
+      "title": "Builders 在说什么",
+      "items": [
+        {
+          "id": "x1",
+          "kind": "voice",
+          "who": "Dario Amodei，Anthropic CEO",
+          "tag": "暂停之争",
+          "url": "https://www.zawya.com/en/special-coverage/anthropic-ceo-says-us-should-only-pause-ai-developmentif-china-does-too-2833527",
+          "sourceLabel": "路透社（Zawya 转载）",
+          "title": "「中国加入的概率非常低，但我们应该试一试」",
+          "summary": "Amodei 在 X 上回应斯科特·亚历山大：他不支持美国单方面停研，只有包含中国、且各方能互相核实的全球暂停才值得试；他同时认为这种安排很难达成、更难维持。",
+          "ctx": "作家斯科特·亚历山大 12 月 6 日提出一个逻辑追问：既然你反对单方面暂停，那各国一起暂停你支持吗。",
+          "quote": "very low... but we should try",
+          "quoteZh": "非常低……但我们应该试一试。",
+          "gist": "全球暂停的门槛不在意愿而在核查：训练项目比导弹发射井更容易藏，谁先违约谁就领先，没有可信验证的协议等于没有。所以更现实的路是民主国家用监管、芯片管制和出口措施放慢对手，同时给自己留出一两年补安全与对齐的时间。",
+          "weight": 2,
+          "soWhat": "当「暂停」被翻译成「带核查的军控」，讨论焦点就从道德姿态转向验证技术——而这恰恰是 AI 行业目前最缺的一环。"
+        },
+        {
+          "id": "x2",
+          "kind": "voice",
+          "who": "Ivan Zhao（赵伊凡），Notion CEO",
+          "tag": "上下文互通",
+          "url": "https://m.jrj.com.cn/madapter/finance/2026/12/08080859401424.shtml",
+          "sourceLabel": "彭博社（IT之家 转述）",
+          "title": "上个月 Notion 里 agent 生成的数据量，超过了人写的",
+          "summary": "赵伊凡说 Notion 上 agent 产出的数据已超过人工产出，但技能、记忆、插件这些内容目前没有互操作办法，这正是四家公司联合发起 Interoperable Context 的直接动因。",
+          "ctx": "12 月 7 日 OpenAI、英伟达、微软与 Notion 联合发布 Interoperable Context 公开信。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "pod",
+      "title": "一手长文与播客",
+      "items": [
+        {
+          "id": "p1",
+          "kind": "podcast",
+          "who": "Rehan、Lino、Daniel，alphaXiv 团队",
+          "program": "Latent Space",
+          "tag": "年度论文",
+          "url": "https://www.youtube.com/watch?v=w-qJVSKI0zk",
+          "sourceLabel": "Latent Space",
+          "title": "alphaXiv 盘点年度百篇论文：预训练在回归，agent 会写 kernel 了",
+          "summary": "alphaXiv 团队按阅读与讨论数据选出 2026 年百篇论文，判断研究重心正从纯 RL 摆回预训练，并指出 agent 写 GPU kernel 已从去年的不可能变成常态。",
+          "ctx": "NeurIPS 2026 于 12 月 7 日在悉尼开幕，Latent Space 在会前请 alphaXiv 团队做年度论文预读。",
+          "quote": "Everyone was focusing on RL basically. And I'm seeing actually a big comeback on the pre-training side. Agents can really write great kernels. That was not the case last year.",
+          "quoteZh": "大家基本都在盯 RL。但我看到预训练这边其实有明显回潮。agent 现在真的能写出很好的 kernel，去年还不是这样。",
+          "gist": "过去一年研究注意力过度集中在 RL，而真正的变化发生在底座：预训练重新成为拉开差距的地方，因为 agent 已经能替人写出高质量 GPU kernel，把训练与推理的工程瓶颈往前推了一层。榜单里值得读的论文，多半是在这个方向上把工程细节做实的。",
+          "takeaways": [
+            "年度百篇里预训练与系统优化类占比回升，RL 相关论文的边际新意下降",
+            "agent 自动写 kernel 被认为是今年最被低估的能力变化",
+            "团队提醒榜单反映的是阅读与讨论热度，不等于引用或复现价值"
+          ],
+          "weight": 2,
+          "soWhat": "如果写 kernel 这种硬工程能被 agent 接管，模型公司之间的差距会更快收敛到数据、算力和评测体系上。"
+        },
+        {
+          "id": "p2",
+          "kind": "article",
+          "who": "Anthropic 前向部署工程师团队",
+          "tag": "落地方法",
+          "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+          "sourceLabel": "Claude 官方博客",
+          "title": "把 agent 送进生产：Anthropic 拆成 5 个阶段、13 个步骤",
+          "summary": "Anthropic 的 Notes from the Field 公开了前向部署工程师带企业客户落地的流程：从用例筛选、设计、评测到签核上线，共 5 个阶段 13 步。",
+          "ctx": "这是 Anthropic 面向企业客户的部署方法论系列，此前几篇讲的是单个客户的失败与返工。",
+          "quote": "In our experience, getting that prototype into production takes much longer, especially in regulated industries, and most of that time goes to the work around the agent rather than the agent itself.",
+          "quoteZh": "按我们的经验，把原型推上生产要久得多，受监管行业尤其如此，而大部分时间花在 agent 周边的工作上，而不是 agent 本身。",
+          "gist": "原型几天就能做出来，卡点全在周边：拿系统权限、约业务专家评审输出、过风险与合规签核。这个流程的价值在于把「演示很惊艳、上线遥遥无期」拆成可逐项推进的清单，让企业自己也能照着跑。",
+          "weight": 2,
+          "soWhat": "agent 项目的工期主要不由模型能力决定，而由权限、评审和签核决定——这也是 FDE 岗位突然抢手的原因。"
+        },
+        {
+          "id": "p3",
+          "kind": "article",
+          "who": "Simon Willison",
+          "tag": "语音模型",
+          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+          "sourceLabel": "simonwillison.net",
+          "title": "Cohere 开源 Transcribe 2，他用 Claude 搭了个实时转写网页",
+          "summary": "Cohere 发布 Transcribe 2 系列语音转文字模型，大小两款都采用 Apache 2.0 许可；Willison 当天用 Claude Opus 5.5 做了个网页，把模型改造成可实时转写的演示。",
+          "ctx": "Cohere 12 月 7 日发布该系列，Willison 的习惯是当天就给新模型配一个可动手试的前端。",
+          "quote": "Cohere released their new Transcribe 2 family of speech-to-text models this morning—two models, one full-sized and one “nano” variant, both under the Apache 2.0 license.",
+          "quoteZh": "Cohere 今早发布了新的 Transcribe 2 语音转文字模型系列——一款全尺寸、一款“nano”，都采用 Apache 2.0 许可。",
+          "gist": "开源许可加双尺寸，意味着转写可以按成本和延迟自由切档：nano 跑在边缘做实时字幕，全尺寸做离线精修。真正降低门槛的不是模型本身，而是有人当天就把「怎么用」做成了可点的页面。",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "典型事实",
+      "items": [
+        {
+          "id": "i1",
+          "kind": "fact",
+          "who": "Google DeepMind（据新智元/36氪报道）",
+          "tag": "AI 攻数学",
+          "url": "https://eu.36kr.com/zh/p/4099030874768647",
+          "sourceLabel": "36氪·新智元",
+          "title": "内部版 Gemini 4 证明悬置 42 年的 Cohen–Lenstra 5-挠猜想，261 页论文过 Lean 检查",
+          "summary": "12 月 5 日 DeepMind 上传两篇共 261 页论文，证明虚二次域 5-挠子群平均大小精确等于 2；主定理由内部版 Gemini 4 上的多 agent 框架写成 Lean 4 代码并通过检查。",
+          "ctx": "Cohen–Lenstra 猜想 1984 年提出，ℓ=3 的情形 1971 年已由人类证出，ℓ=5 此后 55 年没有进展。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 3,
+          "verification": "媒体报道（新智元/36氪中英版、智源社区转述），未找到论文 arXiv 页或 Google DeepMind 官方公告；论文标题、作者与 Lean 检查结论均据此转述，未独立复核证明",
+          "sources": [
+            {
+              "label": "36氪英文版同一报道",
+              "url": "https://eu.36kr.com/en/p/4099030874768647"
+            },
+            {
+              "label": "智源社区转述",
+              "url": "https://link.baai.ac.cn/@AI_era/117738386801734234"
+            }
+          ],
+          "explanation": [
+            {
+              "label": "证明了什么",
+              "text": "在二次域里整数的唯一分解不再成立，衡量「乱到什么程度」的是理想类群的 ℓ-挠子群。Cohen 与 Lenstra 1984 年预测：对每个奇素数 ℓ，虚二次域 ℓ-挠子群的平均大小应精确为 2。ℓ=3 在 1971 年被证出，ℓ=5 卡了 55 年——连「平均值是否有上界」都证不出来。这次 191 页主论文给出的正是精确值 2。"
+            },
+            {
+              "label": "怎么做的",
+              "text": "主力是跑在未公开的内部版 Gemini 4 上的两套多 agent 框架，Cogentic 与 Aletheia2，人类合作者只有康考迪亚大学助理教授、DeepMind 访问研究员 Carlo Pagano 一人。主定理由 Cogentic 端到端写成 Lean 4 形式化代码并通过检查，全程零自定义公理；同日放出的 70 页姊妹篇还给出二次域 3-挠的新上界。"
+            },
+            {
+              "label": "要打折扣的地方",
+              "text": "此前最好的结果是 Soundararajan 2000 年的上界 X^(5/4+ε)，距目标线性规模差四分之一个幂次，所以这次是实质性推进而非微调。但论文尚未见同行评审，也未在 arXiv 检索到条目，「内部版 Gemini 4」的能力无从独立验证；Lean 通过只证明形式化代码与陈述一致，不证明陈述本身是数学家想要的命题。"
+            }
+          ],
+          "soWhat": "当证明能被机器写成可机检的形式化代码，数学界的验收标准会从「同行读懂」部分转向「机器验过」，这比再刷一个 benchmark 影响更深远。"
+        },
+        {
+          "id": "i2",
+          "kind": "fact",
+          "who": "OpenAI、英伟达、微软、Notion",
+          "tag": "互操作",
+          "url": "https://interoperable-context.org/letter",
+          "sourceLabel": "Interoperable Context 公开信",
+          "title": "四巨头联名：让 Agent 的知识库、技能和产出跨平台带走",
+          "summary": "OpenAI、英伟达、微软与 Notion 12 月 7 日上线公开信并成立开放工作组，承诺共同采用并扩展现有标准，让 agent 的上下文不再锁死在单一平台。",
+          "ctx": "agent 已能连续运行数天到数月，沉淀下大量指令、文档与技能，但换一个工具就要从头配置。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 3,
+          "verification": "官方公开信页面与华尔街见闻、机器之心、Anadolu 报道相互印证；具体技术规格、时间表与治理机制尚未公布，目前是方向性承诺",
+          "sources": [
+            {
+              "label": "华尔街见闻：三类互通场景与现有标准",
+              "url": "https://wallstreetcn.com/articles/3787547"
+            },
+            {
+              "label": "机器之心：公开信原文要点",
+              "url": "https://m.x-techcon.com/article/215890.html"
+            }
+          ],
+          "explanation": [
+            {
+              "label": "承诺了什么",
+              "text": "公开信把「上下文」定义为用户的习惯偏好、信任的信息来源、工作方式和对输出的要求，并列出三类互通：多个 agent 共享同一套知识库；Skills、Plugins 与指令在一处维护、多处复用；一个 agent 的产出可直接交给另一个 agent 接着处理。路径不是另起炉灶，而是采用并扩展 MCP、AGENTS.md、Agent Skills、Agent Plugins 等已有标准，覆盖不到的地方再联合制定。"
+            },
+            {
+              "label": "为什么是这四家",
+              "text": "Notion 最先推动并牵线微软，因为它同时是上下文的生产者和被锁定的对象；微软要把上下文接进 Copilot 与办公场景；英伟达卖的是承载这些上下文的算力，同时与微软在做开放模型风险框架；OpenAI 则是模型与 agent 的供给方。四家各占一段链路，才有条件谈「可携带」。"
+            },
+            {
+              "label": "还没落地的部分",
+              "text": "公开信只给了方向：没有技术规格、没有时间表、没有治理与争议解决机制，也没有说明商业机密与客户数据如何划界。微软的 Charles Lamanna 提到 agent 生成的大量职场数据「并不总容易被客户察觉」，这句话本身就是待解的隐私难题。"
+            }
+          ],
+          "soWhat": "标准之争真正决定的是迁移成本：谁能定义「上下文」的边界，谁就决定了用户换平台的代价。"
+        },
+        {
+          "id": "i3",
+          "kind": "fact",
+          "who": "NHN Cloud",
+          "tag": "算力安全",
+          "url": "https://www.yna.co.kr/view/AKR20261207016800017",
+          "sourceLabel": "韩联社",
+          "title": "黑客借英伟达 GPU 驱动漏洞打进 NHN Cloud 光州数据中心",
+          "summary": "NHN Cloud 12 月 6 日公告遭入侵：11 月 29 日凌晨攻击者利用英伟达 GPU 驱动漏洞进入光州数据中心容器环境，并触及虚拟机监控程序，部分客户实例出现对外通信痕迹；公司称未确认个人信息泄露。",
+          "ctx": "光州数据中心 2023 年 10 月启用，是 NHN Cloud 承接 AI 负载的关键设施，芯片大部分采购自英伟达。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 2,
+          "verification": "NHN Cloud 官方公告与韩联社、KBS、央视财经报道一致；英伟达未公开回应，漏洞编号与受影响驱动版本未公布，是否已修补不明",
+          "sources": [
+            {
+              "label": "科创板日报：攻击链与应急措施",
+              "url": "https://www.eet-china.com/mp/a544646.html"
+            }
+          ],
+          "explanation": [
+            {
+              "label": "攻击怎么走通的",
+              "text": "入口是容器：攻击者用特定版本的英伟达 GPU 驱动漏洞取得容器内执行权限，再越过隔离触及宿主机上的虚拟机监控程序。hypervisor 一旦被攻破，同一台物理机上切出来的所有客户虚拟机都处在风险中，这也是事件性质从「容器逃逸」升级为「基础设施失守」的原因。"
+            },
+            {
+              "label": "目前确认与未确认",
+              "text": "已确认的是入侵发生、部分客户实例与两个外部 IP（84.32.70.155、66.165.226.43）有通信记录；公司已封禁 IP、下线涉事运维 API、隔离中转节点并撤销疑似泄露的凭证，同时上报韩国互联网振兴院。未确认的是数据是否外泄——「未确认」不等于「没有」。"
+            },
+            {
+              "label": "为什么值得记一笔",
+              "text": "AI 数据中心的攻击面正在从模型和 API 下沉到驱动与虚拟化层。GPU 驱动是算力供应链里更新最慢、权限却最高的一环；云商若不能证明驱动补丁与租户隔离可审计，AI 基础设施的安全承诺就很难被客户接受。"
+            }
+          ],
+          "soWhat": "算力租赁的信任基础不只是 SLA 和价格，还包括驱动版本、隔离强度这些客户看不见的底层细节。"
+        },
+        {
+          "id": "i4",
+          "kind": "fact",
+          "who": "NVIDIA",
+          "tag": "开放模型",
+          "url": "https://m.ithome.com/html/1038313.htm",
+          "sourceLabel": "IT之家",
+          "title": "英伟达在 NeurIPS 开源 80 亿参数 Sigma，Nemotron-Cascade 拿下最佳论文",
+          "summary": "NeurIPS 2026 12 月 7 日至 12 日在悉尼举行，英伟达参与 150 余篇论文与演讲，首次演示 Nemotron-Labs-Sigma 分段式文本生成模型并开源 80 亿参数版本，Nemotron-Cascade 获最佳论文奖。",
+          "ctx": "NeurIPS 是机器学习三大顶会之一，今年英伟达把开放模型与推理效率作为主场。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 1,
+          "verification": "媒体报道（IT之家），未核对英伟达官方博客与论文原文；下载量与榜单成绩为报道转述"
+        },
+        {
+          "id": "i5",
+          "kind": "fact",
+          "who": "OpenAI",
+          "tag": "产品推广",
+          "url": "https://en.yna.co.kr/view/AEN20261207004300320",
+          "sourceLabel": "韩联社",
+          "title": "OpenAI 在首尔开首个快闪店，专门演示 agent 功能 Dots",
+          "summary": "OpenAI 12 月 7 日宣布，12 月 17 日起在韩国开四天快闪店推广 Dots——ChatGPT 内置、可跨会话续办任务的 agent 功能，本月初已向 Plus 等高推理档开放。",
+          "ctx": "Dots 12 月初扩大开放，OpenAI 需要让普通用户理解「agent 能连着做事」这件事。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 1,
+          "verification": "韩联社报道，未见到 OpenAI 官方新闻稿；合作方数量与门店细节来自报道"
+        },
+        {
+          "id": "i6",
+          "kind": "fact",
+          "who": "地瓜机器人",
+          "tag": "机器人芯片",
+          "url": "https://www.sfccn.com/2026/12-8/yNMDE0MDdfMjMzMDYyNw.html",
+          "sourceLabel": "每日经济新闻",
+          "title": "地瓜机器人计划 2027 上半年连发三款自研芯片，累计出货已超 1000 万片",
+          "summary": "12 月 7 日 DDC2026 开发者大会上，CEO 王丛称 2027 年上半年将推三款自研芯片，采用同一代 NPU 架构覆盖三档算力；公司累计芯片出货超 1000 万片，2026 年营收与出货同比翻倍以上。",
+          "ctx": "机器人芯片正从单点供货转向按算力分档的平台化竞争。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 1,
+          "verification": "媒体报道（每日经济新闻），数据来自创始人在发布会现场的口径，未核对公司财报"
+        }
+      ]
+    }
+  ],
+  "question": "如果一个悬了 42 年的猜想由未公开的模型在几周内证完，我们该信论文、信 Lean，还是信做出它的那家公司？"
+}
