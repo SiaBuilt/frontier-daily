@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07",
+ "updatedAt": "2026-12-08",
  "metrics": [
   {
    "id": "openrouter",
@@ -223,6 +223,73 @@
      ],
      "calculation": "85.9 + 13.3 + 12.0 + 10.7 + 9.21 + 7.42 + 4.78 + 4.76 + 4.63 + 3.99 = 156.69 T tokens",
      "comparability": "沿用前三个历史记录及其日期；加速度为三个披露点的二阶差分，非实时值。"
+    },
+    {
+     "date": "2026-12-01",
+     "value": 147.11,
+     "periodStart": "2026-12-01",
+     "periodEnd": "2026-12-07",
+     "timezone": "UTC",
+     "addedAt": "2026-12-08",
+     "src": "OpenRouter Rankings · This Week",
+     "url": "https://openrouter.ai/rankings?view=week",
+     "retrievedAt": "2026-12-08",
+     "license": "CC BY 4.0",
+     "components": [
+      {
+       "model": "DeepSeek V4.1 Flash 1017",
+       "value": 77.8,
+       "unit": "T tokens"
+      },
+      {
+       "model": "DeepSeek V4.1 Flash",
+       "value": 13.0,
+       "unit": "T tokens"
+      },
+      {
+       "model": "GLM 5.3 Flash",
+       "value": 12.6,
+       "unit": "T tokens"
+      },
+      {
+       "model": "Claude Opus 5.5",
+       "value": 9.82,
+       "unit": "T tokens"
+      },
+      {
+       "model": "Hy4 flash",
+       "value": 8.55,
+       "unit": "T tokens"
+      },
+      {
+       "model": "GPT-6 Luna",
+       "value": 7.44,
+       "unit": "T tokens"
+      },
+      {
+       "model": "Kimi K3.1 Pro",
+       "value": 4.98,
+       "unit": "T tokens"
+      },
+      {
+       "model": "MiniMax M3.1 Flash",
+       "value": 4.64,
+       "unit": "T tokens"
+      },
+      {
+       "model": "Nemotron 3 Ultra (free)",
+       "value": 4.56,
+       "unit": "T tokens"
+      },
+      {
+       "model": "GLM 5.3",
+       "value": 3.72,
+       "unit": "T tokens"
+      }
+     ],
+     "calculation": "77.8 + 13.0 + 12.6 + 9.82 + 8.55 + 7.44 + 4.98 + 4.64 + 4.56 + 3.72 = 147.11 T tokens",
+     "note": "截至 2026-12-07 的滚动 7 日；date 记窗口起始日。官方 Top 10 显示值求和，因原值已四舍五入为近似值，不是全平台总量；上游可能修订该窗口。",
+     "comparability": "加速度为三个披露点的二阶差分，非实时值。"
     }
    ]
   },
