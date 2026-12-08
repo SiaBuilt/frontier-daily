@@ -893,16 +893,16 @@ var index=[],dates={},view=null,cur=null,full=false,data=null;
     var area=document.createElementNS(NS,'path');area.setAttribute('d',d+' L254 86 L6 86 Z');area.setAttribute('fill',col);area.setAttribute('opacity','.07');s.append(area);
     var a=document.createElementNS(NS,'path');a.setAttribute('d',d);a.setAttribute('fill','none');a.setAttribute('stroke',col);a.setAttribute('stroke-width','2');a.setAttribute('stroke-linejoin','round');s.append(a);return s}
   // Three-point second derivative on unequal intervals. Monthly disclosures use
-  // calendar months; daily observations use weeks. This is not % growth change.
+  // calendar months; dated observations use days. This is not % growth change.
   function acceleration(pts){
     if(pts.length<3)return null;
     var p=pts.slice(-3),monthly=p.every(function(q){return /^\d{4}-\d{2}$/.test(q.date)});
     if(!monthly&&!p.every(function(q){return /^\d{4}-\d{2}-\d{2}$/.test(q.date)}))return null;
-    var t=p.map(function(q){var d=q.date.split('-').map(Number);return monthly?d[0]*12+d[1]-1:Date.UTC(d[0],d[1]-1,d[2])/6048e5});
+    var t=p.map(function(q){var d=q.date.split('-').map(Number);return monthly?d[0]*12+d[1]-1:Date.UTC(d[0],d[1]-1,d[2])/864e5});
     var h1=t[1]-t[0],h2=t[2]-t[1];
     if(h1<=0||h2<=0||!p.every(function(q){return Number.isFinite(q.value)}))return null;
     var value=2*((p[2].value-p[1].value)/h2-(p[1].value-p[0].value)/h1)/(h1+h2);
-    return {value:value,period:monthly?'月':'周',dates:p.map(function(q){return q.date}).join(' → ')};
+    return {value:value,period:monthly?'月':'日',dates:p.map(function(q){return q.date}).join(' → ')};
   }
   function tile(label,pts,pre,unit,col){var a=el('a','tk'),n=pts.length,l=pts[n-1];a.style.setProperty('--metric-color',col);a.append(el('span','l',label));
     if(!l){a.append(el('span','v','—'),el('span','c na','待更新'),spark([],col));return a}
