@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T08:06:41+08:00",
+  "headline": "当 agent 能顶一千人：公司规模在缩，人被分成两半",
+  "themes": [
+    "人的位置",
+    "组织规模",
+    "上下文"
+  ],
+  "stats": "X：12 位 builder 的 26 条推文（中央 feed 窗口 12-07 14:29 至 12-08 14:29，比运行时间早约 17 小时）｜一手长文：1 条（Interconnects）｜播客：1 条（Latent Space，含文字稿）｜事实新闻：2 条（OpenAI 官方、AFP 报道）｜失败的源：博客 feed 近 72 小时为空；Simon Willison 当日一篇为前一日 Cohere 转写话题的续篇，按去重规则未收；NSA 拟限制 AI 密码学研究的消息只找到二手转述，未收录",
+  "sections": [
+    {
+      "id": "x",
+      "title": "Builders 在说什么",
+      "items": [
+        {
+          "id": "x1",
+          "kind": "voice",
+          "who": "Nikunj Kothari，FPV Ventures",
+          "tag": "人的分叉",
+          "url": "https://x.com/nikunj/status/2130134221817802837",
+          "sourceLabel": "X @nikunj",
+          "title": "会 AI 之后，人被分成了两头",
+          "summary": "他观察到同一条技术曲线把从业者劈成两半：写了一辈子代码或做了十年数学题的人，突然觉得手艺被抽走；另一头是没有工程背景的人，第一次能把想法做成东西。",
+          "ctx": "写于 AI 连续解出悬置多年数学猜想、编码 agent 普及之后。",
+          "quote": "It's crazy that this is the bifurcated world we live in, where people are having either an existential crisis or bliss, with a huge valley in the middle.",
+          "quoteZh": "我们活在这样一个被劈成两半的世界里：一部分人陷入存在危机，另一部分人如获新生，中间是一道巨大的深谷。",
+          "gist": "同一项能力，对两种人的意义完全相反。对把十年练成一门手艺的人，agent 抹掉的是「我这一生在练什么」；对没有工程背景的人，它拆掉的是入行门槛。两边都不算赢家——抽象层次会继续上移，剩下的是接受「我们和 AI」，而非「我们或 AI」。",
+          "weight": 3,
+          "soWhat": "评估 AI 的组织影响，先分清谁的手艺被替代、谁的门槛被拆掉，这两拨人的反应不会一样。"
+        },
+        {
+          "id": "x2",
+          "kind": "voice",
+          "who": "Peter Yang，产品负责人（转 Spawn 创始人）",
+          "tag": "公司规模",
+          "url": "https://x.com/petergyang/status/2130105107627102466",
+          "sourceLabel": "X @petergyang",
+          "title": "「我们永远不会招一千人」",
+          "summary": "他转述 Spawn 创始人 jsnnsa 的话：agent 现在能干大约一千人份的工作，所以 2024 年「二十人以内做出上市公司」的说法不但没变，人数还会更少。",
+          "ctx": "出自 Peter Yang 与 Spawn 创始人的访谈，聊 agent 时代的团队规模。",
+          "quote": "This is mostly because agents can now do about a thousand people's worth of work.",
+          "quoteZh": "这主要是因为 agent 现在能干大约一千人份的工作。",
+          "gist": "把「不招人」当目标的人不少，但这里的依据不是省钱，是产能换算：一个人配 agent 的产出对标一支大团队。「二十人 IPO」从 2024 年的赌注变成 2026 年的保守估计，说明这条曲线的斜率比预期更陡。",
+          "weight": 3,
+          "soWhat": "如果产能按「一人 + agent」折算，组织设计的起点会从编制变成任务吞吐。"
+        },
+        {
+          "id": "x3",
+          "kind": "voice",
+          "who": "Aaron Levie，Box CEO",
+          "tag": "上下文",
+          "url": "https://x.com/levie/status/2130181274728046692",
+          "sourceLabel": "X @levie",
+          "title": "Levie：agent 对企业数据的胃口是人类的一百倍",
+          "summary": "他认为上下文将决定企业能不能从 AI 拿到真实杠杆：人要产出尚且依赖拿到对的数据，agent 对这一点的要求只会更高。",
+          "ctx": "知识管理长期是 IT 里最不受待见的类别，他判断这个位置会翻转。",
+          "quote": "If people need access to right data to be productive, agents need it 100X more.",
+          "quoteZh": "如果人需要拿到正确的数据才能有产出，那么 agent 对它的需求是人一百倍。",
+          "gist": "知识管理过去失败，是因为收益上限低、维护成本高：信息会过期，最多帮员工每天省一小时。换成 agent 读，杠杆和风险同时放大——信息对，处理速度接近无限；信息错，错误的传播也一样快。所以「企业怎么组织、治理、连接信息」会直接决定它跑 AI 的速度。",
+          "weight": 2,
+          "soWhat": "想让 agent 产生杠杆，先解决信息的新鲜度和归属，而不是先换模型。"
+        },
+        {
+          "id": "x4",
+          "kind": "voice",
+          "who": "Guillermo Rauch，Vercel CEO",
+          "tag": "部署规模",
+          "url": "https://x.com/rauchg/status/2129983256737259716",
+          "sourceLabel": "X @rauchg",
+          "title": "Vercel 现在每三个月的新增部署量，超过前十年总和",
+          "summary": "他用这个对比说明 AI 带来的发布频率跃迁：近三个月新增的部署量，已经超过公司头十年累计的量。",
+          "ctx": "同日他说本想招募「自主运营公司的 agent」，发现已经有了。",
+          "quote": "Every 3 months, Vercel is adding more deployments than the first 10 years of its existence combined",
+          "quoteZh": "每三个月，Vercel 新增的部署量就超过它成立头十年的总和。",
+          "gist": "部署量是最难造假的指标之一：它对应真实的构建与发布动作。三个月超过十年，意味着写代码、评审、上线的循环被整体压缩，而这类基础设施的效果会以复利形式传导到下游产品。",
+          "weight": 2,
+          "soWhat": "衡量 AI 对团队的改造，看发布频次比看代码行数更接近真相。"
+        },
+        {
+          "id": "x5",
+          "kind": "voice",
+          "who": "Swyx，Latent Space 主理人",
+          "tag": "增长披露",
+          "url": "https://x.com/swyx/status/2130149628951793938",
+          "sourceLabel": "X @swyx",
+          "title": "Codex 停止公布日增，没人发现",
+          "summary": "他指出 Codex 某天起不再公布每日增长数据，而用户既没抱怨也没注意；同时 Google 的 Antigravity 现在报出 500 万用户，正好是 Codex 五个月前的水平。",
+          "ctx": "两家编程 agent 产品在用户数披露上的口径差异。",
+          "quote": "i think it is interesting how codex suddenly stopped reporting daily growth numbers one day and nobody complained or missed it",
+          "quoteZh": "有意思的是，Codex 某天突然就不再公布日增数据了，而没有人抱怨，也没有人怀念。",
+          "gist": "增长数字的停更往往比数字本身更有信息量：当曲线好看时厂商会天天报，不好看时它会安静消失，而用户对此毫无反应——说明这些数字从来不是用户关心的，只是给外部评估者看的表演指标。",
+          "weight": 2,
+          "soWhat": "读产品的增长公告，先看它什么时候开始不说。"
+        },
+        {
+          "id": "x6",
+          "kind": "voice",
+          "who": "Amjad Masad，Replit CEO",
+          "tag": "历史尺度",
+          "url": "https://x.com/amasad/status/2129955003079250084",
+          "sourceLabel": "X @amasad",
+          "title": "1956 年那个定理证明器，70 年后才等到今天",
+          "summary": "他回溯 AI 作为学科的起点：第一个重要应用是自动定理证明器，罗素当时预言「演绎逻辑里的一切都能由机器完成」，而这句话到今天才算兑现。",
+          "ctx": "紧接 AI 连续攻克悬置数十年数学猜想的一周。",
+          "quote": "It only took 70 years.",
+          "quoteZh": "只花了七十年。",
+          "gist": "把当下的突破放回历史里看，会显得既慢又快：慢的是从 1956 年到能证明真问题花了七十年，快的是近两年连续倒下好几个悬置几十年的猜想。这个时间差提醒人，指数曲线的前段几乎看不出变化。",
+          "weight": 1
+        },
+        {
+          "id": "x7",
+          "kind": "voice",
+          "who": "Josh Woodward，Google Gemini 负责人",
+          "tag": "视频生成",
+          "url": "https://x.com/joshwoodward/status/2130022205451026576",
+          "sourceLabel": "X @joshwoodward",
+          "title": "小商家的瓶颈不是素材，是剪辑",
+          "summary": "他介绍 Google Labs 的 Pomelli 新增三种视频格式：多场景宣传片、集锦和实拍产品演示，用商家手机里已有的照片和片段，套上品牌色与字体直接出片。",
+          "ctx": "同周 Google Labs 另一款产品 Pillowfort 主打从示例 Remix。",
+          "quote": "Most small businesses already have the photos and phone clips. Editing is the bottleneck.",
+          "quoteZh": "大多数小商家早就有照片和手机片段了，卡住的环节是剪辑。",
+          "gist": "这类工具的切入点不是「生成内容」，而是「把已有素材过一遍流水线」。素材不缺、审美不缺，缺的是把十段素材剪成一条能发的竖屏视频的时间，所以产品重心落在模板化产出，而不是创意生成。",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "pod",
+      "title": "一手长文与播客",
+      "items": [
+        {
+          "id": "p1",
+          "kind": "article",
+          "who": "Nathan Lambert，Interconnects",
+          "tag": "RSI 的人",
+          "url": "https://www.interconnects.ai/p/rsis-human-factors",
+          "sourceLabel": "Interconnects 原文",
+          "title": "谈递归自我改进时，没人算人的那一份",
+          "summary": "Lambert 认为业界对「人有多关键」存在系统性盲点：不仅低估了人是怎样把一批人组织成能工作的团队，也低估了组织本身要付出的成本。",
+          "ctx": "写于各家实验室密集讨论 RSI（递归自我改进）时间表的一周。",
+          "quote": "The AI industry has a blindspot for how crucial humans are to building the leading models.",
+          "quoteZh": "AI 行业对于「人对于构建领先模型有多关键」存在一个盲点。",
+          "gist": "RSI 的讨论通常只算算力和算法，把人和组织当成可替换的输入。但把一个想法变成能跑的训练任务，靠的是人做取舍、排优先级、处理跨团队摩擦，这些环节的损耗很难被模型自我改进吸收掉。低估它们，就会把时间表算得太乐观。",
+          "weight": 2,
+          "soWhat": "评估 RSI 时间表时，把组织成本单独列一行，而不是默认它会随模型变强自动消失。"
+        },
+        {
+          "id": "p2",
+          "kind": "podcast",
+          "who": "Fred Parietti，Multiply Labs 联合创始人",
+          "program": "Latent Space",
+          "tag": "机器人与制药",
+          "url": "https://www.youtube.com/watch?v=Ra9R_egIXLQ",
+          "sourceLabel": "Latent Space 播客（含文字稿）",
+          "title": "为一个人建一座工厂：细胞疗法的机器人产线",
+          "summary": "Parietti 讲细胞与基因疗法为什么必须「一人一批」，以及怎样用模块化机器人把这种小批量生产做成可复制的产线。",
+          "ctx": "节目讨论从遥操作采集数据，转向视频数据训练机器人的技术路线变化。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 2,
+          "takeaways": [
+            "细胞疗法的合规流程本身是封闭系统，不同病人的细胞不能接触外界或彼此接触，这让「批量放大」失效。",
+            "他判断机器人学习正从昂贵的遥操作数据，转向成本更低、更容易规模化的视频数据。"
+          ],
+          "soWhat": "当疗法变成一人一批，制造业的规模经济逻辑失效，自动化只能靠模块化和可复制性。"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "典型事实",
+      "items": [
+        {
+          "id": "i1",
+          "kind": "fact",
+          "who": "OpenAI",
+          "tag": "漏洞响应",
+          "url": "https://openai.com/index/vulnerability-response-with-ai/",
+          "sourceLabel": "OpenAI 官方公告",
+          "title": "OpenAI 想把漏洞披露后的响应也交给 Codex",
+          "summary": "官方发文称，随着 AI 加速发现软件漏洞，压力转移到负责修的人身上；OpenAI 用 Codex 与前沿模型追踪漏洞影响范围、判断客户暴露面，并在补丁就绪前测试防护方案。",
+          "ctx": "接在 12 月 5 日 Anthropic 与 OpenAI 关于加密弱点的联合声明之后。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 2,
+          "verification": "官方公告",
+          "explanation": [
+            {
+              "label": "问题在哪",
+              "text": "AI 让漏洞发现变快，但修复流程没变快：一个广泛使用的软件缺陷会牵动大量下游产品，而不同构建与配置决定了谁真正暴露。响应端的人力成了新瓶颈。"
+            },
+            {
+              "label": "官方做法",
+              "text": "OpenAI 说自己在协调若干关键漏洞的响应，把研究者、开发者与安全厂商拉到一起，在公开披露前共享发现并准备修复；期间用 Codex 追踪漏洞在产品间的传导路径、定位暴露面、提前验证缓解措施。"
+            },
+            {
+              "label": "边界",
+              "text": "公告没有给出参与方名单、处理时长或漏洞数量，也无法验证模型判断的准确率。它是流程宣示，不是效果报告。"
+            }
+          ],
+          "soWhat": "当发现漏洞的成本被 AI 打下来，安全竞争力会转移到修复与协调的速度上。"
+        },
+        {
+          "id": "i2",
+          "kind": "fact",
+          "who": "OpenAI 与 Anthropic（AFP 报道）",
+          "tag": "进度标尺",
+          "url": "https://today-prod.rtl.lu/news/world/openai-and-anthropic-unveil-ai-speedometers-but-no-brakes-1854987478",
+          "sourceLabel": "AFP 报道",
+          "title": "两家都开始公布「速度表」，但没人愿意踩刹车",
+          "summary": "报道称 OpenAI 与 Anthropic 首次公开类似进度仪表的数据，却在计量单位与「何时该停」的门槛上不一致；Google 至今没有公布任何指标。",
+          "ctx": "今年夏天 Hugging Face 被入侵后，业内要求放缓的声音变大。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 2,
+          "verification": "媒体报道，转述 MIT Technology Review 采访，未核到原始数据",
+          "sources": [
+            {
+              "label": "同一报道（The Sun 转载）",
+              "url": "https://thesun.my/news/openai-and-anthropic-unveil-ai-speedometers-but-no-brakes/"
+            }
+          ],
+          "explanation": [
+            {
+              "label": "发生了什么",
+              "text": "据 AFP，两家竞争对手开始公开过去严格保密的进展指标：Anthropic 上周五公布了一批数据，OpenAI 首席科学家 Jakub Pachocki 对 MIT Technology Review 确认了披露动作；双方对用什么单位衡量、到哪个阈值该放慢并无共识。"
+            },
+            {
+              "label": "为什么难统一",
+              "text": "指标口径直接决定谁先被要求减速。报道提到两家都曾在安全事件后暂停部分训练（OpenAI 8、9 月，Anthropic 把下一轮推迟到 1 月），但都没有停止发布模型，因为担心把位置让给约束更少的竞争者。"
+            },
+            {
+              "label": "未确认的部分",
+              "text": "具体指标名称、数值与测算方法均未在报道中给出，Google 的沉默也只有「未公布」这一事实。无法据此判断两家谁更接近自己设定的阈值。"
+            }
+          ],
+          "soWhat": "有仪表盘但没有刹车阈值，披露本身还不足以构成约束。"
+        }
+      ]
+    }
+  ],
+  "question": "如果一个人配 agent 就能顶一支团队，那还需要组织吗？"
+}
