@@ -18,9 +18,12 @@ INDEX = "https://frontier.siabuilt.com/briefs/index.json"
 
 
 def main() -> int:
-    date = os.environ.get("CHECK_DATE") or dt.datetime.now(
-        dt.timezone(dt.timedelta(hours=8))
-    ).strftime("%Y-%m-%d")
+    tz = dt.timezone(dt.timedelta(hours=8))
+    now = dt.datetime.now(tz)
+    # GitHub 的 cron 经常延迟，可能拖到次日凌晨才跑。当地 09:00 前当天那期还没到期，
+    # 此时应比对昨天，否则会把「还没到出刊时间」误判成漏刊。
+    expected_date = now.date() if now.hour >= 9 else now.date() - dt.timedelta(days=1)
+    date = os.environ.get("CHECK_DATE") or expected_date.isoformat()
 
     req = urllib.request.Request(
         INDEX, headers={"User-Agent": "frontier-healthcheck/1.0", "Accept-Encoding": "identity"}
@@ -36,12 +39,12 @@ def main() -> int:
         print("::error::briefs/index.json is empty")
         return 1
 
-    latest = index[0].get("date")
-    print(f"expected {date}, latest published {latest} ({index[0].get('headline', '')})")
-    if latest != date:
-        print(f"::error::今日（{date}）早报未上线，最新一期是 {latest}")
+    latest = index[0].get("date") or "" 
+    print(f"now {now:%Y-%m-%d %H:%M} +08:00 | expected >= {date} | latest {latest} ({index[0].get('headline', '')})")
+    if latest < date:
+        print(f"::error::早报未更新：期望不早于 {date}，最新一期是 {latest}")
         return 1
-    print("ok: today's brief is live")
+    print("ok: brief is up to date")
     return 0
 
 
