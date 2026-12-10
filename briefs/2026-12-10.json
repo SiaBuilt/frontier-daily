@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T08:03:25+08:00",
+  "headline": "Anthropic 禁掉密码破解研究，开放权重模型追平顶级攻击能力",
+  "themes": [
+    "密码学边界",
+    "开放权重",
+    "软件做减法"
+  ],
+  "stats": "X：11 位 builder 的 27 条推文（中央 feed 窗口 12-08 14:36 至 12-09 14:36，比运行时间早约 17 小时）｜一手长文：0 条（Interconnects 最新一篇为昨日已收的 RSI 话题；Simon Willison 当日为项目发版记录）｜播客：1 条（Latent Space，含文字稿）｜事实新闻：3 条（Anthropic 官方、OpenAI 官方、AISI 经媒体报道）｜失败的源：博客 feed 近 72 小时为空；AISI 原始博文未找到链接，仅按媒体转述处理",
+  "sections": [
+    {
+      "id": "x",
+      "title": "Builders 在说什么",
+      "items": [
+        {
+          "id": "x1",
+          "kind": "voice",
+          "who": "Nan Yu，Linear 产品负责人",
+          "tag": "软件形态",
+          "url": "https://x.com/thenanyu/status/2130479161462673828",
+          "sourceLabel": "X @thenanyu",
+          "title": "「agent 越聪明，软件就该越笨」",
+          "summary": "他提出一个反直觉的判断：随着 agent 变强，软件本身应该做减法，而老牌厂商最难的一关是敢不敢砍掉被老用户喜欢的旧功能。",
+          "ctx": "写于各家把 agent 塞进现有产品、功能列表越堆越长的阶段。",
+          "quote": "as agents get smarter, software should get dumber. the biggest test of incumbents is whether they are willing to drop features that were loved by legacy users",
+          "quoteZh": "agent 越聪明，软件就该越笨。对在位者最大的考验，是它愿不愿意砍掉那些被老用户喜爱的功能。",
+          "gist": "过去软件靠堆功能覆盖更多场景，因为执行的是人；agent 接管操作后，多余的界面和开关反而变成干扰项。真正难的不是加，是减——被砍掉的功能往往有一群忠实的旧用户在维护，砍它等于承认那部分积累不再值钱。",
+          "weight": 3,
+          "soWhat": "做 agent 产品的团队，先把「能删什么」写进路线图，而不是只列「要加什么」。"
+        },
+        {
+          "id": "x2",
+          "kind": "voice",
+          "who": "Amjad Masad，Replit CEO",
+          "tag": "纠错成本",
+          "url": "https://x.com/amasad/status/2130330124990222784",
+          "sourceLabel": "X @amasad",
+          "title": "Knuth 的 2.56 美元悬赏，被 AI 报告淹到停发",
+          "summary": "他转述一段记述：Knuth 为书中每个错误支付 2.56 美元，本是荣誉象征；今年五月起错误报告从涓涓细流变成洪水，一封附 17 个、91 个、两百多个，他只好暂停悬赏。",
+          "ctx": "这段记述来自一本关于编程与 AI 的新书，讲的是模型批量读代码后纠错成本的变化。",
+          "quote": "From about May of this year, instead of the usual trickle, Knuth started receiving more and more emails. One had 17 errors attached, another 91 errors. Then over two hundred. He’s had to suspend his bounty, so he can actually work on anything but errors in his own past.",
+          "quoteZh": "大约从今年五月起，Knuth 收到的邮件不再是零星几封，而是越来越多。一封附了 17 个错误，另一封 91 个，再后来超过两百个。他不得不暂停悬赏，好让自己能去做别的事，而不是一直处理自己过去的错误。",
+          "gist": "一个延续几十年的荣誉机制，被「发现成本趋零」直接击穿。悬赏的设计前提是错误稀少、发现昂贵，当模型能通读全部文本并批量报错时，奖励就从稀缺的荣誉变成廉价的噪声，机制本身失效。",
+          "weight": 2,
+          "soWhat": "凡是靠「稀缺发现」定价的机制，都要重新估算 AI 把成本打下来之后的样子。"
+        },
+        {
+          "id": "x3",
+          "kind": "voice",
+          "who": "Peter Yang，产品负责人",
+          "tag": "交付盲区",
+          "url": "https://x.com/petergyang/status/2130426069107019928",
+          "sourceLabel": "X @petergyang",
+          "title": "AI 之后，领导不知道什么东西正在被交付",
+          "summary": "他对比前后：AI 之前是会议太多、文档太多、出货太少；AI 之后是 agent 和团队不停出货，而很多管理者根本不清楚出去的是什么。",
+          "ctx": "写于 agent 接管日常提交、团队节奏明显加快的时期。",
+          "quote": "After AI: Agents and teams shipping nonstop, and many leaders have no idea what's going out the door.",
+          "quoteZh": "AI 之后：agent 和团队不停地交付，而很多管理者根本不知道到底有什么正在被送出门。",
+          "gist": "产出速度上来之后，管理瓶颈从「催进度」变成「看清楚」。以前一周发一次版，评审自然嵌在节奏里；现在每天几十个变更，如果没人负责核对出口，速度本身就成了风险。",
+          "weight": 2,
+          "soWhat": "交付变快之后，管理层要补的不是产能工具，是出口的可观测性。"
+        },
+        {
+          "id": "x4",
+          "kind": "voice",
+          "who": "Garry Tan，YC CEO",
+          "tag": "上下文学习",
+          "url": "https://x.com/garrytan/status/2130360804856004849",
+          "sourceLabel": "X @garrytan",
+          "title": "他对 agent 说的一个词：skillify",
+          "summary": "他分享自己的用法：想让 agent 把某件事做得更好时，就让 agent 把它写进自己的技能文件，从此按那个方式做。",
+          "ctx": "指向 agent 的持久化技能与记忆机制，而不是每次重新写提示词。",
+          "quote": "In-context learning is the most underrated thing any plain user of AI can use 1000x more",
+          "quoteZh": "上下文学习是任何普通 AI 用户最被低估的能力，能多用一千倍。",
+          "gist": "大多数人把提示词当成一次性输入，用完就丢；真正的杠杆是让 agent 把有效做法沉淀成可复用的技能文件，下次直接调用。这等于把「调教」从对话里搬到文件里，收益随使用次数累积。",
+          "weight": 2,
+          "soWhat": "别每次重写提示词，把有效的做法固化成技能文件。"
+        },
+        {
+          "id": "x5",
+          "kind": "voice",
+          "who": "Josh Woodward，Google Gemini 负责人",
+          "tag": "图像模型",
+          "url": "https://x.com/joshwoodward/status/2130413153288876277",
+          "sourceLabel": "X @joshwoodward",
+          "title": "Nano Banana 3 进了 Flow：透明、分割、拖动改图",
+          "summary": "他列出新版本的关键能力：支持透明背景（呼声最高的需求）、物体分割、字体颜色与样式控制、拖动移动、标注即改，以及视觉理解。",
+          "ctx": "Nano Banana 是 Google 的图像生成模型，Flow 是其创作工具。",
+          "quote": "Nano Banana 3 x Flow = raw power for creatives",
+          "quoteZh": "Nano Banana 3 加 Flow，等于给创作者一台纯马力机器。",
+          "gist": "这批功能的共同点是把「改」变成直接操作：拖动、标注、分割，而不是重新描述一遍提示词。透明背景和字体控制解决的是落地素材的硬需求，说明图像模型竞争已经从「生成得像」转向「改得动」。",
+          "weight": 2,
+          "soWhat": "判断图像模型是否好用，看它支持多少种精确修改，而不是看样张多漂亮。"
+        },
+        {
+          "id": "x6",
+          "kind": "voice",
+          "who": "Zara Zhang，follow-builders 作者",
+          "tag": "素材管理",
+          "url": "https://x.com/zarazhangrui/status/2130522797474779252",
+          "sourceLabel": "X @zarazhangrui",
+          "title": "灵感存了一堆，真要做东西时一个都找不到",
+          "summary": "她描述一种普遍状态：灵感散落在 Pinterest、推文收藏、截图文件夹、相册和随手记的备忘录里，等到真要动手时既找不到，也没法匹配到具体任务。",
+          "ctx": "她同时在征集重度 Pinterest 用户做访谈，方向是提升视觉产出。",
+          "quote": "And when it comes time to actually make something, you can't find any of it/can't match them to the right task!",
+          "quoteZh": "可真到了要动手做东西的时候，你一个都找不到，也没法把它们对到具体任务上。",
+          "gist": "收藏行为的成本接近零，检索和匹配的成本却一直没降。素材库的价值不在存了多少，而在「做这件事时能不能把它翻出来」，这正好是向量检索与 agent 能补的一环。",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "pod",
+      "title": "一手长文与播客",
+      "items": [
+        {
+          "id": "p1",
+          "kind": "podcast",
+          "who": "Jan Čurn，Apify CEO",
+          "program": "Latent Space",
+          "tag": "Agent 支付",
+          "url": "https://www.youtube.com/watch?v=RgKcyG61-3Y",
+          "sourceLabel": "Latent Space 播客（含文字稿）",
+          "title": "agent 要干更长的活，就得让它自己花钱",
+          "summary": "Čurn 认为 agent 想完成更长、更复杂的任务，迟早要拿到「经济自主权」：Apify 现在每月付给创作者约 200 万美元，是去年的四倍。",
+          "ctx": "节目开场就在争论 agent 支付是否成立，主持人称这是 2027 年最有分歧的赌注。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 2,
+          "takeaways": [
+            "Apify 的模型是：一个 API key 接入十万个服务，agent 按需调用并结算，创作者按使用量分成。",
+            "他认为瓶颈不是技术，而是「敢不敢让 agent 自主花钱」这件事本身没有共识。"
+          ],
+          "soWhat": "agent 的商业化卡点可能不在能力，而在授权它花钱的信任机制。"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "典型事实",
+      "items": [
+        {
+          "id": "i1",
+          "kind": "fact",
+          "who": "Anthropic",
+          "tag": "使用政策",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+          "sourceLabel": "Anthropic 官方公告",
+          "title": "Anthropic 禁止用 Claude 开发新的密码破解方法",
+          "summary": "官方更新使用政策：禁止用 Claude 开发新的或改进的破解广泛使用密码学的方法，也禁止求解其安全性所依赖的数学问题。",
+          "ctx": "接在 12 月 5 日两家联合声明「发现加密弱点」之后。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 3,
+          "verification": "官方公告",
+          "explanation": [
+            {
+              "label": "禁了什么",
+              "text": "使用政策禁止用 Claude 研发新的或改进的破解广泛部署密码学的方法，也禁止求解这类密码学安全性所依赖的数学问题。限制覆盖 Claude.ai、Claude Code、API、云渠道、转售商与集成产品，适用于全部用户，包括 Cyber Verification Program 的合作方。"
+            },
+            {
+              "label": "为什么现在",
+              "text": "官方给出的理由是模型「数学能力加速提升」。几天前两家刚承认在测试未发布模型时发现了密码学弱点，紧接着美国 NSA 也在催促机构迁移到更安全的加密协议。厂商一边披露能力，一边给自己的模型上锁，这两件事同时发生。"
+            },
+            {
+              "label": "边界与代价",
+              "text": "官方称预计影响不到 0.006% 的 Opus 会话，并明确仍允许已发表研究、密码学教育、实现工作、新的防御设计与无关数学。但公司也承认新过滤「可能误拦一些并不违规的工作」——安全与研究的边界由厂商单方面划定，这正是争议所在。"
+            }
+          ],
+          "soWhat": "当模型具备密码学攻击能力，厂商的使用政策就成了事实上的研究准入许可。"
+        },
+        {
+          "id": "i2",
+          "kind": "fact",
+          "who": "英国 AI 安全研究所（媒体报道）",
+          "tag": "开放权重",
+          "url": "https://dataist.ai/news/a-chinese-open-weight-model-matches-mythos-in-cyberattacks/",
+          "sourceLabel": "Dataist 报道",
+          "title": "开放权重模型首次追平顶级攻击能力：Kimi K3.1 Pro 与 Mythos 5 相当",
+          "summary": "报道称英国 AISI 在三个网络靶场测试月之暗面的 Kimi K3.1 Pro，其攻击表现与 Claude Mythos 5 相当，是首个达到该水平的开放权重模型。",
+          "ctx": "测试内容包括按研究者要求入侵模拟企业网络，以及自主攻击基础防护的小型网络。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 2,
+          "verification": "媒体报道转述 AISI 博文，未找到 AISI 原文链接",
+          "sources": [
+            {
+              "label": "同一事件的另一篇报道",
+              "url": "https://cybernoz.com/chinese-open-weight-ai-model-reaches-mythos-level-cyber-capabilities-researchers-find/"
+            }
+          ],
+          "explanation": [
+            {
+              "label": "测了什么",
+              "text": "AISI 在三个网络靶场里评估 Kimi K3.1 Pro：一是按研究者指令入侵模拟的企业网络，二是自主攻击安防较基础的小型网络。报道称它完成了全部破解请求，并能绕过实时杀毒软件。"
+            },
+            {
+              "label": "为什么重要",
+              "text": "Mythos 5 这类模型有访问限制、安全措施由厂商控制；开放权重模型可以被下载、修改、自行部署，护栏也能被移除。同样的攻击能力，闭源模型是受控风险，开放权重就是扩散风险。"
+            },
+            {
+              "label": "未确认的部分",
+              "text": "没有找到 AISI 原始博文，测试方法、靶场配置与评分标准均来自媒体转述；「与 Mythos 5 相当」的具体差距也无法核实。"
+            }
+          ],
+          "soWhat": "能力追平不是终点，可获取性才是风险放大器——同一水平，开放权重的外部性大得多。"
+        },
+        {
+          "id": "i3",
+          "kind": "fact",
+          "who": "OpenAI",
+          "tag": "安全干预",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+          "sourceLabel": "OpenAI 官方公告",
+          "title": "ChatGPT 开始在对话中更早打断暴力风险",
+          "summary": "官方介绍新的干预措施：在对话内给出警告、主动结束有风险的对话，必要时临时暂停账号访问；并与反暴力机构 Moonshot 合作打磨识别与响应。",
+          "ctx": "延续其「社区安全」更新中关于识别暴力迹象的承诺。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 2,
+          "verification": "官方公告",
+          "explanation": [
+            {
+              "label": "做了什么",
+              "text": "新增三类干预：对话内警告、结束令人担忧的对话、在部分情形下临时暂停账号访问。官方称目标是更早打断可能造成伤害的交互，而不是等到事后处理。"
+            },
+            {
+              "label": "和谁合作",
+              "text": "OpenAI 与反暴力机构 Moonshot 合作（同名但并非月之暗面）：后者做线上安全与暴力预防十余年，通过其 AI Safety Lab 组织临床医生、威胁评估专家与一线从业者参与测试与打磨。"
+            },
+            {
+              "label": "边界",
+              "text": "公告未给出干预的触发阈值、误报率与申诉路径。这类系统一旦误判，代价直接落在用户账号上，而官方只描述了「分层方法」，没有公布可核查的指标。"
+            }
+          ],
+          "soWhat": "安全干预从「拒答」升级到「中断对话、停账号」，误判成本也随之转移到用户身上。"
+        }
+      ]
+    }
+  ],
+  "question": "如果开放权重模型的能力追平闭源，护栏还拦得住吗？"
+}
