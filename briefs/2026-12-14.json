@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T12:05:08+08:00",
+  "headline": "GPT-6.3 Astra 让模型能连续工作一天，讨论转向怎么验收",
+  "themes": [
+    "长时任务",
+    "代码外溢",
+    "开放与闭源"
+  ],
+  "stats": "X：16 位 builder 的 28 条推文（中央 feed 窗口 12-12 14:32 至 12-13 14:32，比运行时间早约 18 小时）｜一手长文：0 条（三个长文源窗口内无新文）｜播客：1 条（No Priors，含文字稿）｜事实新闻：2 条（OpenAI 官方、Anthropic 官方标题级）｜失败的源：博客 feed 近 72 小时为空；Anthropic 公告正文未逐段核读；12-11 至 12-13 三期因本地会话未运行而缺刊，本期为 12-10 之后首期",
+  "sections": [
+    {
+      "id": "x",
+      "title": "Builders 在说什么",
+      "items": [
+        {
+          "id": "x1",
+          "kind": "voice",
+          "who": "Sam Altman，OpenAI CEO",
+          "tag": "能力清单",
+          "url": "https://x.com/sama/status/2131870791688175710",
+          "sourceLabel": "X @sama",
+          "title": "Altman 给 Astra 列了一张能力清单",
+          "summary": "他用一句话概括新模型能做的事：写复杂软件、发现新数学、自动化大段枯燥工作、控制机器人，甚至帮你点一份龙虾沙拉。",
+          "ctx": "GPT-6.3 Astra 上线次日，他发推造势。",
+          "quote": "6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots, and it can even order you a lobster salad",
+          "quoteZh": "6.3 Astra 能写复杂软件系统、发现新的数学、自动化掉大段枯燥工作、控制机器人，甚至还能帮你点一份龙虾沙拉。",
+          "gist": "把机器人控制和点沙拉放同一句里，是刻意的修辞：能力清单已经长到无法归类，只能靠跨度本身说明进步。真正值得看的是清单前两项——写软件与做数学，这是过去两年每次跃升的固定标尺。",
+          "weight": 3,
+          "soWhat": "当能力清单开始跨到物理世界，评估框架也得跟着跨领域。"
+        },
+        {
+          "id": "x2",
+          "kind": "voice",
+          "who": "Aaron Levie，Box CEO",
+          "tag": "代码外溢",
+          "url": "https://x.com/levie/status/2131805294619676965",
+          "sourceLabel": "X @levie",
+          "title": "Levie：凡是「纯代码或贴着代码」的领域都要加速",
+          "summary": "他认为模型进步的最大影响不在软件工程本身，而在设计、网络安全、制造、生命科学这些与代码直接相邻的领域。",
+          "ctx": "写于 GPT-6.3 Astra 上线当天。",
+          "quote": "The models are definitely getting insane. Anything that is pure code or code adjacent will see a massive boost of acceleration due to AI.",
+          "quoteZh": "模型确实强得离谱。凡是纯代码、或者紧挨着代码的领域，都会因为 AI 迎来一轮巨大的加速。",
+          "gist": "人们习惯把「会写代码」当成一项技能，但它其实是很多领域的底层动作：设计要写前端，制造要写控制，生命科学要写分析管线。agent 一旦能写代码，就等于同时拿到了这些领域的入场券。",
+          "weight": 2,
+          "soWhat": "判断 AI 的行业影响，先看这个行业的交付物里有多少是代码。"
+        },
+        {
+          "id": "x3",
+          "kind": "voice",
+          "who": "Dan Shipper，Every CEO",
+          "tag": "长时任务",
+          "url": "https://x.com/danshipper/status/2131880392089075846",
+          "sourceLabel": "X @danshipper",
+          "title": "他把 Astra 的 persistent 模式画成了对比图",
+          "summary": "同一个任务（重写一个 vibe coding 出来的烂代码库），分别用 high、xhigh 和 persistent 三档跑，产出差异被可视化出来。",
+          "ctx": "persistent 模式是 Astra 新增的，允许模型在单个请求上持续工作数小时。",
+          "quote": "GPT-6.3 Astra's Persistent mode visualized: This is Astra 6.3 doing the same task (a rewrite of a vibe-coded slop codebase) on high vs. xhigh vs. persistent",
+          "quoteZh": "GPT-6.3 Astra 的 persistent 模式可视化：同一个任务（重写一个 vibe coding 出来的烂代码库），分别在 high、xhigh、persistent 三档下跑。",
+          "gist": "以前的差异体现在「一次答得好不好」，现在体现在「愿意在一件事上耗多久」。persistent 模式把时间本身变成可调参数，这更接近人类工程师的工作方式：先做一版，再自查，再改。",
+          "weight": 2,
+          "soWhat": "模型选型要开始看「能连续工作多久」，而不只是单次回答质量。"
+        },
+        {
+          "id": "x4",
+          "kind": "voice",
+          "who": "Thibault Sottiaux，OpenAI Codex",
+          "tag": "增长手段",
+          "url": "https://x.com/thsottiaux/status/2131982894872789205",
+          "sourceLabel": "X @thsottiaux",
+          "title": "自掏 500 个 Pro 月卡送人试用",
+          "summary": "他公开说，如果用户因为 FOMO 觉得自己订错了档，私信他就送一个月 Pro 100 的体验名额，一共 500 个码。",
+          "ctx": "Astra 上线后，各档订阅之间的能力差异引发讨论。",
+          "quote": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra. I have 500 codes to hand out.",
+          "quoteZh": "如果你有 FOMO、觉得自己订错了档，私信我，我送你一个月 Pro 100 试用 GPT-6.3 Astra。我有 500 个码可以发。",
+          "gist": "用人工发放体验码来对冲「订阅焦虑」，说明模型迭代速度已经快过套餐设计的速度。这招短期有效，但它同时暴露一个问题：用户已经搞不清哪档对应哪种能力。",
+          "weight": 2,
+          "soWhat": "模型更新快于套餐更新时，定价结构本身会变成增长阻力。"
+        },
+        {
+          "id": "x5",
+          "kind": "voice",
+          "who": "Thariq，Anthropic",
+          "tag": "游戏形态",
+          "url": "https://x.com/trq212/status/2131839966821163019",
+          "sourceLabel": "X @trq212",
+          "title": "他想要更多「短游戏」：半小时，五美元",
+          "summary": "他提出一个被生成式工具忽略的需求：不要动辄几十小时的 3A，而是能玩 30 分钟到 1 小时、愿意付 5 美元的高质量短篇作品。",
+          "ctx": "写于社交平台上大量「AI 一键生成游戏」演示涌现时。",
+          "quote": "I would love more high quality “short form” games- like I’d play for 30 min to 1 hour and pay $5",
+          "quoteZh": "我想要更多高质量的「短篇」游戏——玩 30 分钟到 1 小时，我愿意付 5 美元。",
+          "gist": "生成成本下降后，最缺的不是产能，是尺度匹配。把 3A 的野心套在 20 秒演示上，只能得到 demo；真正可行的商业形态是介于两者之间的短篇，制作周期短、单价低、可批量试。",
+          "weight": 2,
+          "soWhat": "AI 降低制作成本后，先被填满的往往是中等长度的内容。"
+        },
+        {
+          "id": "x6",
+          "kind": "voice",
+          "who": "Aditya Agarwal，South Park Commons",
+          "tag": "开源与闭源",
+          "url": "https://x.com/adityaag/status/2131796031075680326",
+          "sourceLabel": "X @adityaag",
+          "title": "「开放模型被用，闭源模型被付费」",
+          "summary": "他分享一份报告时提炼出一句判断：开放权重模型占据了实际使用量，闭源模型占据收入。",
+          "ctx": "针对近期开放权重模型与闭源模型能力、份额的多份评估。",
+          "quote": "One takeaway: Open Models get used, Closed Models get paid.",
+          "quoteZh": "一个结论：开放模型被使用，闭源模型被付费。",
+          "gist": "使用量和收入可以是两张不同的地图。开放权重模型靠零成本和可改造性铺开调用量，闭源模型靠稳定性与合规把调用转成合同。真正的问题是哪一天这两张图会合上。",
+          "weight": 2,
+          "soWhat": "看模型份额要分「调用量」和「收入」两条线，混在一起会得出相反结论。"
+        },
+        {
+          "id": "x7",
+          "kind": "voice",
+          "who": "Madhu Guru，产品负责人",
+          "tag": "AI 写文档",
+          "url": "https://x.com/realmadhuguru/status/2131799173200855454",
+          "sourceLabel": "X @realmadhuguru",
+          "title": "用 50 版 agent 产出，最后自己写完",
+          "summary": "他调侃 2026 年写文档的两种姿势：一种是丢给并行的 agent、提越来越苛刻的意见，三天五十版后放弃自己写；另一种是直接坐下来一天写完，但会被叫老古董。",
+          "ctx": "针对「什么事都该交给 agent」的普遍氛围。",
+          "quote": "I got sick of my toddler's illogical arguments so I formalized all her statements from the last 1 week into Lean and presented her with mathematically verifiable proofs.",
+          "quoteZh": "我受够了我家幼儿那些不合逻辑的论证，于是把她过去一周说的话全部形式化进 Lean，然后拿着可被数学验证的证明去找她。",
+          "gist": "这是个段子，但指向真实成本：当工具的上手成本高于任务本身，用 agent 反而更慢。判断标准不是「能不能交给 AI」，而是「这件事的规格是否已经清楚到可以直接委派」。",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "pod",
+      "title": "一手长文与播客",
+      "items": [
+        {
+          "id": "p1",
+          "kind": "podcast",
+          "who": "Scott Wu，Cognition CEO",
+          "program": "No Priors",
+          "tag": "Agent 公司",
+          "url": "https://www.youtube.com/watch?v=K-7ml6dpVJo",
+          "sourceLabel": "No Priors 播客（含文字稿）",
+          "title": "Devin 两年做到 13 亿美元：Scott Wu 谈 agent 公司怎么长",
+          "summary": "Cognition 创始人复盘 Devin 从演示到商业化的两年，包括客户怎么用、哪些任务真正被替代、以及 agent 产品的定价逻辑。",
+          "ctx": "No Priors 与 Cognition CEO 的对谈，发布于 12 月 10 日。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 2,
+          "takeaways": [
+            "节目主题是「两年做到 13 亿美元」的增长路径，重点在真实客户场景而非基准分数。",
+            "讨论覆盖 agent 产品的定价与交付边界。"
+          ],
+          "soWhat": "agent 公司的规模曲线取决于它敢接多长的任务，而不是模型分数。"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "典型事实",
+      "items": [
+        {
+          "id": "i1",
+          "kind": "fact",
+          "who": "OpenAI",
+          "tag": "模型发布",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "sourceLabel": "OpenAI 官方公告",
+          "title": "GPT-6.3 Astra 发布：新增 persistent 模式，能连续工作一天以上",
+          "summary": "OpenAI 发布新旗舰模型，称在编码、视觉设计与专业工作上创下新水平；新增 persistent 模式，让模型在单个请求上持续工作数小时甚至超过一天，API 价格与前代持平。",
+          "ctx": "上线当天恰逢 OpenAI 成立 11 周年。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 3,
+          "verification": "官方公告",
+          "explanation": [
+            {
+              "label": "发布了什么",
+              "text": "GPT-6.3 Astra 面向 ChatGPT 与 Codex 的 Plus、Pro、Business、Edu、Enterprise 用户推出，API 名称 gpt-6.3-astra，价格与 6.2 持平（输入 8 美元、缓存输入 0.4 美元、输出 40 美元每百万 token）。同时上线音频与视频理解。"
+            },
+            {
+              "label": "persistent 模式",
+              "text": "这是本次最实质的新增：模型可以在单个请求上花远超以往的时间，独立工作数小时、有时超过一天，反复质疑自己的假设并用每次尝试的结果改进下一次。官方举例：做动画时自建渲染器调光，做游戏时模拟上千次。"
+            },
+            {
+              "label": "基准与安全",
+              "text": "官方称在 Terminal-Bench 4.1 上超过 Gemini 4 Neon 与 Claude Fable 5.2，且单任务成本约为 Fable 的十分之一；在 Preparedness Framework 下与 6.2 同档（网络安全为 Critical）。这些数字均为厂商自评，未经第三方复现。"
+            }
+          ],
+          "soWhat": "「能连续工作一天」比任何基准分都更接近真实工程，但也让任务验收变得更难。"
+        },
+        {
+          "id": "i2",
+          "kind": "fact",
+          "who": "Anthropic",
+          "tag": "风险评估",
+          "url": "https://www.anthropic.com/news",
+          "sourceLabel": "Anthropic 官方公告",
+          "title": "Anthropic 更新 8 月风险报告里的两项评估",
+          "summary": "官方称正在发布对 8 月风险报告的两处更新，涉及「错位导致的灾难性风险」与「自动化 AI 研发」两项评估。",
+          "ctx": "原文链接指向 Anthropic 新闻列表页，具体条目未逐字核读。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 2,
+          "verification": "官方公告标题级信息，正文未逐段核实",
+          "explanation": [
+            {
+              "label": "更新了什么",
+              "text": "据公告标题，这次更新针对 8 月风险报告中的两项评估：模型错位带来的灾难性风险，以及自动化 AI 研发（模型参与自身研发）的风险。"
+            },
+            {
+              "label": "为什么值得注意",
+              "text": "这两项正好对应本周 GPT-6.3 Astra 的 persistent 模式与连续工作能力——模型能自主推进的研发环节越多，自动化 R&D 的风险评估就越需要重算。"
+            },
+            {
+              "label": "未确认的部分",
+              "text": "本次只核到公告标题与发布日（12 月 10 日），评估结论、数值变化与是否上调风险等级均未读到原文，不作推断。"
+            }
+          ],
+          "soWhat": "模型能力上一个台阶后，风险报告的更新节奏本身就是一种信号。"
+        }
+      ]
+    }
+  ],
+  "question": "当模型能连续工作一天，你要验收的到底是结果还是过程？"
+}
