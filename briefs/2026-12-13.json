@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-14T16:00:08+08:00",
+  "headline": "补录：Astra 之后的一天，builder 在修自己的东西",
+  "themes": [
+    "补录",
+    "自用场景",
+    "速度与配额"
+  ],
+  "stats": "【补录·窄版】取材窗口 12-12 14:32 至 12-13 14:32（中央 feed），实际生成于 12-14；该窗口的主要事件（Astra 发布、OpenAI 重置）已在 12-14 期覆盖，按去重规则本期只收未被覆盖的 builder 观察，因此条目少于常规、无长文与事实条目｜X：16 位 builder 的 28 条推文｜一手长文：0 条｜播客：0 条（该窗口唯一单集已在 12-14 期采用）｜事实新闻：0 条｜失败的源：官方源在该窗口无新公告",
+  "sections": [
+    {
+      "id": "x",
+      "title": "Builders 在说什么",
+      "items": [
+        {
+          "id": "x1",
+          "kind": "voice",
+          "who": "Nikunj Kothari，FPV Ventures",
+          "tag": "家用场景",
+          "url": "https://x.com/nikunj/status/2131728344714772732",
+          "sourceLabel": "X @nikunj",
+          "title": "回家 18 个月，第一次把模型用在父母家",
+          "summary": "他把最新模型带进父母家，一小时内找出一根拖慢网速的坏网线、把网速提到三倍，清理了两台电视的臃肿界面，还自建了一个比外包更好的监控摄像头应用。",
+          "ctx": "长期住在旧金山的投资人回印度探亲。",
+          "quote": "I came home after 18 months, and this was the first time I could unleash all the latest models at my parent's house.",
+          "quoteZh": "我 18 个月没回家，这是我第一次能把最新的模型全都用在父母家里。",
+          "gist": "家庭场景是最诚实的评测：没有基准、没有演示脚本，只有一堆互相牵扯的老设备和没人维护的设置。能在这里解决问题，说明 agent 的价值不在跑分，而在「愿意接手别人不想碰的杂活」。",
+          "weight": 3,
+          "soWhat": "判断 agent 是否真的有用，看它在没人整理过的环境里能不能干活。"
+        },
+        {
+          "id": "x2",
+          "kind": "voice",
+          "who": "Garry Tan，YC CEO",
+          "tag": "系统与模型",
+          "url": "https://x.com/garrytan/status/2131862450823905352",
+          "sourceLabel": "X @garrytan",
+          "title": "模型只是引擎，魔法在周围的机械上",
+          "summary": "他认为模型本身只是超级智能的核心引擎，真正还有 magic 的部分，是把周围那套机制接起来。",
+          "ctx": "写于各家开始围绕模型搭建工作流与工具链的阶段。",
+          "quote": "The model itself is just the core engine of superintelligence. There is still magic in wiring up the mechanisms around it",
+          "quoteZh": "模型本身只是超级智能的核心引擎。真正还有魔力的地方，是把围绕它的那套机制接起来。",
+          "gist": "同一颗引擎，装在不同底盘上跑出的结果差几个量级。工具、权限、数据管道、验收环节，这些「模型之外」的工程决定了能力能不能落地，也决定了产品之间真正的差距在哪。",
+          "weight": 2,
+          "soWhat": "模型趋同之后，差异化的位置在模型外面那层。"
+        },
+        {
+          "id": "x3",
+          "kind": "voice",
+          "who": "Thibault Sottiaux，OpenAI Codex",
+          "tag": "容量恢复",
+          "url": "https://x.com/thsottiaux/status/2131869234397696476",
+          "sourceLabel": "X @thsottiaux",
+          "title": "「速度已回到目标区间」",
+          "summary": "Astra 上线后服务承压，他在 12 日深夜表示速度已恢复到目标水平，并鼓励用户随便用。",
+          "ctx": "Astra 发布带来 3 倍用量，重置与限流都受到影响。",
+          "quote": "Speeds are back within target. Go wild.",
+          "quoteZh": "速度已经回到目标区间。放开用吧。",
+          "gist": "模型发布的瓶颈常常不是模型，而是推理容量：一次性涌入的用量会把速度打下来，恢复时间取决于扩容速度。对依赖它的团队来说，发布日附近要有降级预案。",
+          "weight": 2,
+          "soWhat": "模型发布日要按「容量事件」准备，而不是按「功能上线」准备。"
+        },
+        {
+          "id": "x4",
+          "kind": "voice",
+          "who": "Thibault Sottiaux，OpenAI Codex",
+          "tag": "委派示范",
+          "url": "https://x.com/thsottiaux/status/2131944016975696273",
+          "sourceLabel": "X @thsottiaux",
+          "title": "他让 Astra 自己去挑例子、剪视频",
+          "summary": "他把一个完整的委托交给模型：翻那条长 thread，挑 10 个有代表性且不重复的例子，配上音乐做成视频，还特意要求别再用游戏和动画当例子。",
+          "ctx": "Astra 上线后，社交平台上挤满了同类演示。",
+          "quote": "Asked Astra to pick 10 things from the thread and make an edit.",
+          "quoteZh": "我让 Astra 去翻那条 thread，挑 10 个例子剪成一支片子。",
+          "gist": "这个任务的关键不在生成视频，而在「筛选」：从上百条同类演示里挑出既有代表性又不重复的十个，是判断力活。把筛选交给模型，等于测试它有没有观点，而不只是有没有工具。",
+          "weight": 2,
+          "soWhat": "测 agent 的能力，给它一个有观点要求的任务，而不是一个执行任务。"
+        },
+        {
+          "id": "x5",
+          "kind": "voice",
+          "who": "Peter Yang，产品负责人",
+          "tag": "长内容",
+          "url": "https://x.com/petergyang/status/2131891791440019772",
+          "sourceLabel": "X @petergyang",
+          "title": "70 小时通关 GTA6 之后，他写的是角色",
+          "summary": "他的评测重点不在画面，而在两位主角的关系与动机：一起行动时的对话是整部游戏的核心，犯罪之外的动机逼着玩家在家庭储蓄和新车之间做取舍。",
+          "ctx": "GTA6 发售不久，他在通宵通关后写下评测。",
+          "quote": "Jason and Lucia's banter is the heart of the game.",
+          "quoteZh": "Jason 和 Lucia 之间的斗嘴，才是这部游戏的核心。",
+          "gist": "同一段时间里，一边是 20 秒生成一段场景的演示，一边是五千人做十年的作品。玩家真正记住的是角色关系与选择成本，这两样恰好是最难被生成的东西。",
+          "weight": 2,
+          "soWhat": "内容产品的护城河在「被记住的关系」，不在画面精度。"
+        },
+        {
+          "id": "x6",
+          "kind": "voice",
+          "who": "Josh Woodward，Google Gemini 负责人",
+          "tag": "产品趣味",
+          "url": "https://x.com/joshwoodward/status/2131796260906803644",
+          "sourceLabel": "X @joshwoodward",
+          "title": "有人在首页上生成了五亿个香蕉",
+          "summary": "他分享一个数据：有用户已经在 Gemini 首页上生成了 5 亿个香蕉，但至今没人发布过「怎么把它们清理掉」的视频。",
+          "ctx": "指向 Nano Banana 的交互彩蛋。",
+          "quote": "Fun fact: some eager clickers/tappers out there have spawned 500M bananas on the home screen as of yesterday!",
+          "quoteZh": "说个有意思的：有些手快的用户到昨天为止，已经在首页上点出了 5 亿个香蕉！",
+          "gist": "彩蛋类功能的价值不在功能本身，而在它制造的可分享时刻。5 亿这个数字说明用户愿意为「无意义但好玩」付出点击，这类互动是冷启动阶段最便宜的传播素材。",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "pod",
+      "title": "一手长文与播客",
+      "items": []
+    },
+    {
+      "id": "industry",
+      "title": "典型事实",
+      "items": []
+    }
+  ],
+  "question": "模型只是引擎，那你缺的是哪一块机械？"
+}

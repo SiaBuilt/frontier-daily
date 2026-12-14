@@ -15,7 +15,11 @@ def validate(day):
     assert data['date'] == day, 'date differs from filename'
     stamp = datetime.fromisoformat(data['generatedAt'])
     assert stamp.utcoffset() and stamp.utcoffset().total_seconds() == 28800, 'generatedAt must use +08:00'
-    assert stamp.date().isoformat() == day, 'generatedAt date mismatch'
+    backfilled = "补录" in data.get("stats", "")
+    if backfilled:
+        assert stamp.date().isoformat() >= day, 'backfilled brief must not predate its date'
+    else:
+        assert stamp.date().isoformat() == day, 'generatedAt date mismatch (mark 补录 in stats when backfilling)'
     for key in ('headline', 'stats', 'question'):
         assert isinstance(data.get(key), str) and data[key].strip(), f'missing {key}'
     assert isinstance(data['themes'], list) and all(isinstance(t, str) and t.strip() for t in data['themes']), 'invalid themes'
