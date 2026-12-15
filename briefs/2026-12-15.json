@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T08:33:08+08:00",
+  "headline": "OpenAI 桌面操作提速 10 倍，Linear CEO 问「今天做成了什么」",
+  "themes": [
+    "产出失真",
+    "内容成本",
+    "桌面代理"
+  ],
+  "stats": "X：12 位 builder 的 28 条推文（中央 feed 窗口 12-13 14:46 至 12-14 14:46，比运行时间早约 17 小时）｜一手长文：0 条（三个长文源窗口内无新文）｜播客：0 条（feed 唯一单集为已收过的 Basecamp 访谈）｜事实新闻：2 条（OpenAI 官方、媒体数据经转述）｜失败的源：博客 feed 近 72 小时为空；Anthropic 官方列表无窗口内新公告",
+  "sections": [
+    {
+      "id": "x",
+      "title": "Builders 在说什么",
+      "items": [
+        {
+          "id": "x1",
+          "kind": "voice",
+          "who": "Karri Saarinen，Linear CEO（Peter Yang 转述）",
+          "tag": "产出失真",
+          "url": "https://x.com/petergyang/status/2132279447936254228",
+          "sourceLabel": "X @petergyang 引述",
+          "title": "「跑了一堆 agent，晚上却说不清做成了什么」",
+          "summary": "Peter Yang 引述 Linear CEO 的话：人们同时在跑很多 agent，但到一天结束时反而困惑——到底完成了什么。他给的办法是把当前项目挂到自己的 workbench 上。",
+          "ctx": "写于 agent 接管日常任务、产出量激增但验收感下降的阶段。",
+          "quote": "People are running a lot of agents, but at the end of the day they feel confused and wonder, “What did I actually accomplish?”",
+          "quoteZh": "人们同时在跑很多 agent，但到一天结束时却很困惑，忍不住想：「我今天到底做成了什么？」",
+          "gist": "agent 把「执行」变便宜之后，人的满足感来自「清单上划掉了几项」，而并行 agent 恰恰拆掉了这个锚点：任务在后台发生，成果散在十几个分支里。缺的不是产能，是一份能让人看懂今天做了什么的账。",
+          "weight": 3,
+          "soWhat": "agent 时代的产品机会之一，是把「我今天做成了什么」重新变得可见。"
+        },
+        {
+          "id": "x2",
+          "kind": "voice",
+          "who": "Aaron Levie，Box CEO",
+          "tag": "内容工业",
+          "url": "https://x.com/levie/status/2132346105824502059",
+          "sourceLabel": "X @levie",
+          "title": "游戏、动画、电影、建筑、产品设计都要被重做一遍",
+          "summary": "他认为 agent 现在能做的事，会让一批创意产业经历剧烈转型：同样的质量可以在极短时间内、以极低成本产出。",
+          "ctx": "写于 Astra 上线后，多段「一小时复刻片头」的演示流传时。",
+          "quote": "Gaming, animation, film, architecture, physical product design, marketing, and many other creative industries are about to undergo massive transformation because of what agents can now do.",
+          "quoteZh": "游戏、动画、电影、建筑、实体产品设计、营销，以及许多其他创意产业，都将因为 agent 现在能做的事而经历剧烈转型。",
+          "gist": "和软件不同，这些行业的产出总量有上限——人一天只能消费那么多内容。成本塌下来之后，竞争会从「做得出来」转向「被选择」，而分发与品味的位置会因此变得更贵。",
+          "weight": 3,
+          "soWhat": "内容成本趋零的行业，稀缺性会往「谁来决定做什么」那边移动。"
+        },
+        {
+          "id": "x3",
+          "kind": "voice",
+          "who": "Nikunj Kothari，FPV Ventures",
+          "tag": "重写与补丁",
+          "url": "https://x.com/nikunj/status/2132287124024303811",
+          "sourceLabel": "X @nikunj",
+          "title": "2027：一边用 token 重写地基，一边用 token 打补丁",
+          "summary": "他预测 2027 年会是人类开始用 token 重写每一个底层技术架构的年份，同时还要花大量 token 去修补被攻击的漏洞；他认为市场理解了这个逻辑，但还没定价。",
+          "ctx": "写于多起安全事件与模型能力跃升之后。",
+          "quote": "2027 is going to be the year where mankind will start using tokens to rewrite every single fundamental building block of technical architecture written by humans",
+          "quoteZh": "2027 年会是人类开始用 token 重写每一块由人写下的底层技术架构的年份。",
+          "gist": "两笔 token 支出是同一件事的两面：旧系统因为欠债太多必须重写，而重写的窗口期又要靠大量模型去堵漏。把这两笔账加起来看，算力需求的门槛会比单看「重写」高得多。",
+          "weight": 2,
+          "soWhat": "评估算力需求时，把「修复」和「重写」两笔 token 账一起算。"
+        },
+        {
+          "id": "x4",
+          "kind": "voice",
+          "who": "Garry Tan，YC CEO",
+          "tag": "护城河",
+          "url": "https://x.com/garrytan/status/2132175412239483178",
+          "sourceLabel": "X @garrytan",
+          "title": "模型之外还剩什么：品味、能动性、技能文件、确定性测试",
+          "summary": "他列举在模型能力追上之后仍然属于你的东西：品味、能动性、个人与公司的「大脑」、自己的技能文件，以及针对 agent 输出的确定性测试。",
+          "ctx": "写于其开源项目 gstack/gbrain 发布时。",
+          "quote": "And also... you still have moats. Your taste. Your agency. Your personal and company brain. Your own skill files. Your own deterministic tests for agent output.",
+          "quoteZh": "而且……你依然有护城河：你的品味、你的能动性、你个人和公司的「大脑」、你自己的技能文件，以及你自己为 agent 输出准备的确定性测试。",
+          "gist": "模型能力越通用，剩下的差异越是「别人拿不走的东西」：判断做不做的品味、愿意推进的能动性、积累的上下文与验收标准。这些恰好都是不能用提示词临时借来的。",
+          "weight": 2,
+          "soWhat": "把资源投在品味、上下文和验收标准上，而不是投在「比别人多会一点模型」。"
+        },
+        {
+          "id": "x5",
+          "kind": "voice",
+          "who": "Amjad Masad，Replit CEO",
+          "tag": "自愈软件",
+          "url": "https://x.com/amasad/status/2132195021084610570",
+          "sourceLabel": "X @amasad",
+          "title": "关键基础设施跑在老软件上，因为改造太贵",
+          "summary": "他指出世界上大量关键系统仍在跑老旧软件，原因不是不想改，而是现代化在经济上不划算；AI 正在改变这个成本结构，把力量天平推向防守方。",
+          "ctx": "他在 Semafor 撰文谈「自愈软件」时代。",
+          "quote": "AI is changing software economics, ultimately tilting the balance of power toward cyber defenders.",
+          "quoteZh": "AI 正在改变软件的经济学，最终会把力量的天平推向网络防御方。",
+          "gist": "老系统不是被忘记，而是「修不起」：改造窗口长、风险高、收益不可见。当模型把重写成本压到可承受区间，长期欠债的基础设施第一次有了偿还路径——这也是「自愈软件」这个说法成立的前提。",
+          "weight": 2,
+          "soWhat": "安全预算的下一波增量，可能在「终于改得起的老系统」上。"
+        },
+        {
+          "id": "x6",
+          "kind": "voice",
+          "who": "Thariq，Anthropic",
+          "tag": "直播写码",
+          "url": "https://x.com/trq212/status/2132281813284602212",
+          "sourceLabel": "X @trq212",
+          "title": "直播写码需要「主播模式」",
+          "summary": "他边直播边用 Codex 写代码，半开玩笑半认真地表示：Codex 得加一个主播模式，把不该出现在镜头里的东西挡住。",
+          "ctx": "同期他还在推「反 vibe coding 的 vibecoding 俱乐部」这个梗。",
+          "quote": "gonna need to build streamer mode into Codex",
+          "quoteZh": "得给 Codex 做个主播模式了。",
+          "gist": "当编码过程被搬上直播，工具就多了一类用户需求：把密钥、内部链接、客户名从屏幕上摘掉。这类需求过去属于 IDE 的分享模式，现在轮到 agent 的终端输出。",
+          "weight": 1
+        },
+        {
+          "id": "x7",
+          "kind": "voice",
+          "who": "Peter Yang，产品负责人",
+          "tag": "长时任务",
+          "url": "https://x.com/petergyang/status/2132254033054498842",
+          "sourceLabel": "X @petergyang",
+          "title": "用 Astra Ultra 的 persistent 模式重做片头，只花了 3% 额度",
+          "summary": "他这次换成 GPT-6.3 Astra Ultra 的 persistent 模式重做 GTA6 预告片的四个镜头，自评「这次好多了」：车里的人还有点僵，但一小时的产出相当不错，而且只用了 Pro 额度的 3%。",
+          "ctx": "延续他 12 月 12 日第一次复刻片头的实验。",
+          "quote": "Also it used only 3% of my Pro limit.",
+          "quoteZh": "而且只用掉了我 Pro 额度的 3%。",
+          "gist": "「一小时 + 3% 额度」是比画质更重要的指标：它说明高质量产出已经落进个人可承担的区间，创意工作者可以拿它做草稿与迭代，而不是只能当玩具。",
+          "weight": 2,
+          "soWhat": "创意工作者的第一个用法，是把长时任务当草稿机，而不是当成品。"
+        },
+        {
+          "id": "x8",
+          "kind": "voice",
+          "who": "Swyx，Latent Space 主理人",
+          "tag": "写作与判断",
+          "url": "https://x.com/swyx/status/2132179190464340183",
+          "sourceLabel": "X @swyx",
+          "title": "六年前写的书，在「编码被解决」的假设下更成立了",
+          "summary": "他说六年前写《Coding Career》时没想到：这本书恰好成了「编码已经被解决之后还剩下什么」的完美注脚；书与有声书全部免费，印刷版按成本价卖。",
+          "ctx": "写于大量「编码已解决」的讨论与演示之后。",
+          "quote": "I accidentally wrote the perfect book about what still remains if you assume that coding is solved.",
+          "quoteZh": "我意外写成了一本恰到好处的书——它讲的是：如果假设编码已经被解决，还剩下什么。",
+          "gist": "「编码被解决」不是终点句，而是把注意力从打字挪到判断：该做什么、怎么验证、什么算好。六年前写职业路径的人发现，同一套东西在模型更强之后反而更值钱。",
+          "weight": 2,
+          "soWhat": "把「编码已解决」当假设，先回答「还剩下什么」。"
+        }
+      ]
+    },
+    {
+      "id": "pod",
+      "title": "一手长文与播客",
+      "items": []
+    },
+    {
+      "id": "industry",
+      "title": "典型事实",
+      "items": [
+        {
+          "id": "i1",
+          "kind": "fact",
+          "who": "OpenAI",
+          "tag": "桌面操作",
+          "url": "https://openai.com/index/meet-skydive/",
+          "sourceLabel": "OpenAI 官方公告",
+          "title": "OpenAI 发布 Skydive：说一句话，让电脑自己动起来",
+          "summary": "官方发布新的电脑操作界面 Skydive，可通过 macOS 版 ChatGPT 桌面端使用：用语音或文字下达指令，实时看它点击、输入、在应用间跳转，速度称比现有 computer use 快 10 倍以上。",
+          "ctx": "12 月 14 日发布，是 Astra 之后 OpenAI 的第一个产品级动作。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 2,
+          "verification": "官方公告",
+          "explanation": [
+            {
+              "label": "是什么",
+              "text": "Skydive 是嵌在 macOS 版 ChatGPT 桌面应用里的电脑操作界面：你可以看到屏幕、它替你点击、输入、在应用间导航，边看边纠正方向；用语音时，说话即可完成任务。官方称速度是 ChatGPT 现有 computer use 能力的 10 倍以上。"
+            },
+            {
+              "label": "为什么重要",
+              "text": "这是把「agent 操作电脑」从演示推进到产品形态：不再是无人值守的后台任务，而是人在旁边看着、随时介入的协作。速度与可见性是两个关键卖点。"
+            },
+            {
+              "label": "边界",
+              "text": "公告未给出可用地区与具体限制细节，只提到 limitations 与 availability 两节；第三方尚未复现「10 倍」这一数字，且桌面操作涉及高敏感权限，其安全栈的实际效果有待验证。"
+            }
+          ],
+          "soWhat": "电脑操作类 agent 的竞争点，从「能不能做」转向「多快、多可纠正」。"
+        },
+        {
+          "id": "i2",
+          "kind": "fact",
+          "who": "Harvard Magazine（经 Zara Zhang 转述）",
+          "tag": "专业选择",
+          "url": "https://x.com/zarazhangrui/status/2132319249083588905",
+          "sourceLabel": "X @zarazhangrui 引述",
+          "title": "哈佛计算机专业人数一年下降 25%",
+          "summary": "Zara Zhang 引述《Harvard Magazine》的数据：2025 到 2026 学年，哈佛计算机科学专业人数下降 25%，而哲学专业人数在增长。",
+          "ctx": "写于计算机就业市场因 AI 承压的讨论中。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 1,
+          "verification": "媒体数据经个人转述，未核《Harvard Magazine》原文",
+          "sources": [
+            {
+              "label": "原帖",
+              "url": "https://x.com/zarazhangrui/status/2132319249083588905"
+            }
+          ],
+          "explanation": [
+            {
+              "label": "数字",
+              "text": "据引述的《Harvard Magazine》：哈佛计算机科学专业人数在 2025 至 2026 学年下降 25%，同期哲学专业人数上升。这里说的是专业申报人数，不是就业数据。"
+            },
+            {
+              "label": "读法",
+              "text": "单一年份的变动不足以证明趋势，但它和「编码被解决」的讨论同时出现，值得作为信号记录。入学专业选择滞后于就业市场数年，若这个方向延续，几年后会影响供给。"
+            },
+            {
+              "label": "未确认",
+              "text": "未核到原文，无法确认统计口径（主修/荣誉专业/总人数）与对比年份的选择是否可比。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "question": "当 agent 替你干完一天的活，你靠什么确认这天没白过？"
+}
