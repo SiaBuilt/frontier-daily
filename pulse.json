@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14",
+ "updatedAt": "2026-12-15",
  "metrics": [
   {
    "id": "openrouter",
@@ -691,6 +691,73 @@
      ],
      "calculation": "83.8 + 14.7 + 14.5 + 12.5 + 11.6 + 8.42 + 8.4 + 7.2 + 4.23 + 3.85 = 169.2 T tokens",
      "note": "截至 2026-12-13 的滚动 7 日；date 记窗口起始日。官方 Top 10 显示值求和，因原值已四舍五入为近似值，不是全平台总量；上游可能修订该窗口。",
+     "comparability": "加速度为三个披露点的二阶差分，非实时值。"
+    },
+    {
+     "date": "2026-12-08",
+     "value": 174.04,
+     "periodStart": "2026-12-08",
+     "periodEnd": "2026-12-14",
+     "timezone": "UTC",
+     "addedAt": "2026-12-15",
+     "src": "OpenRouter Rankings · This Week",
+     "url": "https://openrouter.ai/rankings?view=week",
+     "retrievedAt": "2026-12-15",
+     "license": "CC BY 4.0",
+     "components": [
+      {
+       "model": "DeepSeek V4.1 Flash 1017",
+       "value": 86.1,
+       "unit": "T tokens"
+      },
+      {
+       "model": "Muse Ember 1.1 (free)",
+       "value": 18.2,
+       "unit": "T tokens"
+      },
+      {
+       "model": "GLM 5.3 Flash",
+       "value": 14.3,
+       "unit": "T tokens"
+      },
+      {
+       "model": "DeepSeek V4.1 Flash",
+       "value": 12.4,
+       "unit": "T tokens"
+      },
+      {
+       "model": "Claude Opus 5.5",
+       "value": 11.2,
+       "unit": "T tokens"
+      },
+      {
+       "model": "GPT-6 Luna",
+       "value": 8.63,
+       "unit": "T tokens"
+      },
+      {
+       "model": "Kimi K3.1 Pro",
+       "value": 8.31,
+       "unit": "T tokens"
+      },
+      {
+       "model": "Hy4 flash",
+       "value": 7.1,
+       "unit": "T tokens"
+      },
+      {
+       "model": "MiniMax M3.1 Flash",
+       "value": 4.14,
+       "unit": "T tokens"
+      },
+      {
+       "model": "Amazon Ergo",
+       "value": 3.66,
+       "unit": "T tokens"
+      }
+     ],
+     "calculation": "86.1 + 18.2 + 14.3 + 12.4 + 11.2 + 8.63 + 8.31 + 7.1 + 4.14 + 3.66 = 174.04 T tokens",
+     "note": "截至 2026-12-14 的滚动 7 日；date 记窗口起始日。官方 Top 10 显示值求和，因原值已四舍五入为近似值，不是全平台总量；上游可能修订该窗口。",
      "comparability": "加速度为三个披露点的二阶差分，非实时值。"
     }
    ]
