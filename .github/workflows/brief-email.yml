@@ -1,0 +1,41 @@
+name: 早报邮件通知
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - briefs/index.json
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: brief-email
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 有新一期就发邮件
+        env:
+          GMAIL_USER: chengxi1209@gmail.com
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          MAIL_TO: chengxi1209@gmail.com
+        run: |
+          PREV=""
+          if [ "${{ github.event_name }}" = "push" ]; then
+            PREV=$(git show HEAD~1:briefs/index.json 2>/dev/null \
+              | python3 -c "import sys,json;d=json.load(sys.stdin);print(d[0]['date'] if d else '')" 2>/dev/null || true)
+          fi
+          echo "prev latest: ${PREV:-<none>}"
+          PREV_DATE="$PREV" python3 scripts/notify_email.py
