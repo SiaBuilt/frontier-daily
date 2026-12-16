@@ -40,7 +40,41 @@ def load(day=None):
     return latest, brief
 
 
-def compose(brief):
+def load_metrics():
+    rev = json.loads((ROOT / "revenue.json").read_text(encoding="utf-8"))
+    pulse = json.loads((ROOT / "pulse.json").read_text(encoding="utf-8"))
+    out = []
+    for s in rev["series"]:
+        pts = s["points"]; last = pts[-1]; prev = pts[-2] if len(pts) > 1 else None
+        chg = ((last["value"] - prev["value"]) / prev["value"] * 100) if prev and prev.get("value") else None
+        out.append({"id": s["id"],
+                    "name": "Anthropic 年化营收" if s["id"] == "anthropic" else "OpenAI 年化营收",
+                    "pre": "$", "unit": "B", "value": last["value"], "asof": last["date"],
+                    "chg": chg, "added": last.get("addedAt") or last.get("retrievedAt") or ""})
+    m = next(x for x in pulse["metrics"] if x["id"] == "openrouter")
+    pts = m["points"]; last, prev = pts[-1], pts[-2]
+    chg = (last["value"] - prev["value"]) / prev["value"] * 100
+    out.append({"id": "openrouter", "name": "OpenRouter 周 token", "pre": "", "unit": "T",
+                "value": last["value"], "asof": f'{last.get("periodStart")}～{last.get("periodEnd")}',
+                "chg": chg, "added": last.get("addedAt") or last.get("retrievedAt") or ""})
+    return out
+
+
+def metric_line(m, prev_date):
+    chg = m["chg"]
+    arrow = "▲" if (chg or 0) > 0 else ("▼" if (chg or 0) < 0 else "")
+    pct = f"{arrow}{abs(chg):.1f}%" if chg is not None else "—"
+    val = f'{m["pre"]}{m["value"]}{m["unit"]}'
+    new = bool(m["added"]) and bool(prev_date) and m["added"] >= prev_date
+    key = bool(new and chg is not None and abs(chg) >= 8)
+    tags = []
+    if new: tags.append("本期更新")
+    if key: tags.append("重点")
+    suffix = ("　[" + " · ".join(tags) + "]") if tags else ""
+    return f'· {m["name"]} {val}（截至 {m["asof"]}）{pct}{suffix}', new, key
+
+
+def compose(brief, prev_date=None):
     date = brief["date"]
     mmdd = date[5:]
     headline = brief["headline"]
@@ -50,7 +84,12 @@ def compose(brief):
 
     subject = f"Frontier {mmdd}｜{headline}"
 
+    metrics = load_metrics()
     text = [headline, "", f"{date} · {len(items)} 条 · 主题：{'、'.join(brief.get('themes', []))}", ""]
+    text.append("▎关键数值")
+    for m in metrics:
+        text.append(metric_line(m, prev_date)[0])
+    text.append("")
     if top:
         text.append("▎头条")
         for i, it in enumerate(top, 1):
@@ -73,6 +112,12 @@ def compose(brief):
             f"<div style='font-size:12px;color:#6E6862;letter-spacing:.08em'>FRONTIER · {date}</div>",
             f"<h1 style='font-size:22px;line-height:1.35;margin:6px 0 12px'>{esc(headline)}</h1>",
             f"<div style='font-size:12px;color:#6E6862;margin-bottom:16px'>{len(items)} 条 · {'、'.join(brief.get('themes', []))}</div>"]
+    html.append("<div style='font-size:12px;color:#6E6862;letter-spacing:.08em;margin:6px 0 6px'>关键数值</div>")
+    for m in metrics:
+        line, is_new, is_key = metric_line(m, prev_date)
+        color = "#D9373B" if is_key else "#3A3531"
+        html.append(f"<div style='font-size:13px;color:{color};margin:0 0 3px'>{esc(line)}</div>")
+    html.append("<div style='height:10px'></div>")
     if top:
         html.append("<div style='font-size:12px;color:#E8642C;letter-spacing:.08em;margin:0 0 6px'>头条</div>")
         for it in top:
@@ -123,7 +168,7 @@ def main():
         print(f"latest date {latest['date']} unchanged (prev {prev}) — skip")
         return 0
 
-    subject, plain, html = compose(brief)
+    subject, plain, html = compose(brief, prev)
     if args.dry_run:
         print("SUBJECT:", subject)
         print("-" * 60)
