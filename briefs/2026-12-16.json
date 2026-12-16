@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T08:02:03+08:00",
+  "headline": "Gemini 免费 agent 上线，OpenAI 说判断力替代不了",
+  "themes": [
+    "桌面代理",
+    "判断力",
+    "多模态"
+  ],
+  "stats": "X：18 位 builder 的 36 条推文（中央 feed 窗口 12-14 14:35 至 12-15 14:35，比运行时间早约 17 小时）｜一手长文：1 条（OpenAI Intelligence Age 随笔）｜播客：0 条（feed 仅 Unsupervised Learning Ep 99，未逐段核读文字稿，按不核实不收录处理）｜事实新闻：3 条（Google Gemini 负责人公告、Anthropic 安全报告、Claude 官方账号）｜失败的源：博客 feed 近 72 小时为空；Gemini agent 未见官方博客全文，仅据负责人账号",
+  "sections": [
+    {
+      "id": "x",
+      "title": "Builders 在说什么",
+      "items": [
+        {
+          "id": "x1",
+          "kind": "voice",
+          "who": "Sam Altman，OpenAI CEO",
+          "tag": "体验阈值",
+          "url": "https://x.com/sama/status/2132570430586376613",
+          "sourceLabel": "X @sama",
+          "title": "Altman：Skydive 用对了，会觉得自己像超级英雄",
+          "summary": "他在 Skydive 发布后说这个产品很快，用顺手时会有超人的感觉，并称这提醒了人们技术还能好到什么程度。",
+          "ctx": "Skydive 是 OpenAI 12 月 14 日发布的桌面操作界面，可语音或文字驱动电脑。",
+          "quote": "Skydive is very fast and when it works well you feel like a superhero. It is a small reminder of how much better technology can get.",
+          "quoteZh": "Skydive 非常快，用顺手的时候你会觉得自己像个超级英雄。它只是小小地提醒了我们：技术还能好到什么程度。",
+          "gist": "他没有谈基准，谈的是身体感：快、顺、像个超级英雄。这类产品成败的门槛不在能力清单，而在「用起来像不像换了一个人」。一旦体感跨过阈值，采纳会像开关一样翻转。",
+          "weight": 2,
+          "soWhat": "桌面 agent 的竞争点正在从「能不能」转向「顺不顺手」。"
+        },
+        {
+          "id": "x2",
+          "kind": "voice",
+          "who": "Peter Yang，产品负责人",
+          "tag": "能力边界",
+          "url": "https://x.com/petergyang/status/2132709803478905193",
+          "sourceLabel": "X @petergyang",
+          "title": "让 Skydive 打星际：能赢简单电脑，打不过 Hard",
+          "summary": "他拿 Skydive 打《星际争霸 2》做实测：能赢 Easy、也许赢 Medium，但打 Hard 就不行了；宏观运营不错，微操很差。",
+          "ctx": "延续他此前用 Astra 复刻 GTA 片头的一贯测法——用具体任务暴露能力边界。",
+          "quote": "Just played some more Starcraft 2 matches and Skydive can beat Easy and maybe Medium computer but dies to Hard.",
+          "quoteZh": "又打了几局《星际争霸 2》，Skydive 能打赢 Easy、大概也能打赢 Medium 电脑，但碰到 Hard 就完了。",
+          "gist": "即时战略把「看屏幕 → 点鼠标 → 多线操作」压到极限，正好照出桌面 agent 的短板：看清全局与按快捷键都还行，毫秒级多点微操跟不上。这比任何演示都更能说明它当前的位置。",
+          "weight": 2,
+          "soWhat": "用游戏做压力测试，能一眼看出桌面 agent 的延迟与多线能力。"
+        },
+        {
+          "id": "x3",
+          "kind": "voice",
+          "who": "Swyx，Latent Space 主理人",
+          "tag": "范式回溯",
+          "url": "https://x.com/swyx/status/2132643502832169199",
+          "sourceLabel": "X @swyx",
+          "title": "半年前，computer use 还慢到被认为需要新训练范式",
+          "summary": "他回顾六个月前的共识：电脑操作太慢，必须换一套训练范式。如今 Skydive 这类产品出来，说明当时的判断被推翻。",
+          "ctx": "写于 Skydive 与 Gemini agent 相继发布之后。",
+          "quote": "6 months ago computer use was regarded as “so slow” that a new training paradigm was needed",
+          "quoteZh": "六个月前，电脑操作（computer use）还被认为是「慢到需要一种新的训练范式」。",
+          "gist": "技术判断容易被当下的瓶颈锁死：当时慢，就归因为训练范式不对，于是转向新方法；结果真正解决问题的是模型对视频与音频的原生理解。回头看，范式讨论常常是「还没等到那次能力跃升」的替代表达。",
+          "weight": 2,
+          "soWhat": "遇到瓶颈先别急着换范式，先确认是不是还差一次能力跃升。"
+        },
+        {
+          "id": "x4",
+          "kind": "voice",
+          "who": "Guillermo Rauch，Vercel CEO",
+          "tag": "一键公司",
+          "url": "https://x.com/rauchg/status/2132615010811851148",
+          "sourceLabel": "X @rauchg",
+          "title": "Rauch：一支 bot 团队能建起并运营一整家线上公司",
+          "summary": "他宣布 bot 接入 Vercel 部署基础设施，称一组 bot 现在可以从零建成并运营任意类型的线上生意，规模从一位访客到十亿。",
+          "ctx": "与近期多家 agent 平台打通部署能力的趋势一致。",
+          "quote": "A team of @bots can now build and operate an end-to-end online business of *any kind*, at *any scale*. From one visitor to billions.",
+          "quoteZh": "一支由 bot 组成的团队，现在可以搭建并运营任意类型、任意规模的端到端线上生意，从一位访客到十亿访客。",
+          "gist": "把「写代码」和「上线运维」接在一起， agent 才能闭环。过去 agent 停在代码层面，部署、监控、扩容还得人接；基础设施给 agent 开口之后，「一个人加一群 bot」才有机会变成一种组织形态。",
+          "weight": 2,
+          "soWhat": "agent 能独立运营的边界，取决于它能否拿到部署与运维权限。"
+        },
+        {
+          "id": "x5",
+          "kind": "voice",
+          "who": "Matt Turck，FirstMark Capital",
+          "tag": "谈判筹码",
+          "url": "https://x.com/mattturck/status/2132569245603045706",
+          "sourceLabel": "X @mattturck",
+          "title": "候选人用 AI 列好谈判清单，薪酬条款开始通胀",
+          "summary": "他观察到在薪酬谈判里，候选人现在直接让 AI 写一封「把我该争取的每一样都列出来」的邮件，结果是条款和金额都在往上涨。",
+          "ctx": "写于大量新模型被用于求职与谈判的场景中。",
+          "quote": "in comp negotiations, candidates now clearly ask AI to “write an email with every single thing I should be asking for in my offer”, leading to inflation in terms (as well as $)",
+          "quoteZh": "在薪酬谈判里，候选人现在明显会让 AI「写一封邮件，把我在 offer 里该争取的每一样都列出来」，结果的条款和金额都在通胀。",
+          "gist": "信息不对称是谈判筹码的来源；当一方可以零成本拿到「所有可谈项」的清单，优势就向它倾斜。代价是双边的：每个人都在加条款，录用流程随之变长变重。",
+          "weight": 2,
+          "soWhat": "AI 抹平信息差的地方，现有议价结构就要重新谈一遍。"
+        },
+        {
+          "id": "x6",
+          "kind": "voice",
+          "who": "Peter Steinberger，独立开发者",
+          "tag": "原生多模态",
+          "url": "https://x.com/steipete/status/2132570587646365909",
+          "sourceLabel": "X @steipete",
+          "title": "原生看懂音视频之后，一批用例变得更快更便宜",
+          "summary": "他认为 Astra 原生理解音频和视频之后，很多原先靠技巧或转录撑起来的用途都变得明显更快、更简单、更便宜，而这只是开始。",
+          "ctx": "写于 Astra 与 Skydive 相继强调视听理解能力时。",
+          "quote": "There are so many use cases that just got significantly better, faster and cheaper now that Astra understands audio and video natively, instead of relying on tricks or transcription.",
+          "quoteZh": "现在 Astra 能原生理解音频和视频，而不必再靠各种技巧或转写，一大批用例立刻变得明显更快、更便宜了。",
+          "gist": "「原生看懂」替代「先转写再理解」，省掉的不只是成本，还有转写丢失的语气、停顿、画面信息。很多此前做不了的任务（看录屏排查问题、听会议判断语气）因此第一次成立。",
+          "weight": 2,
+          "soWhat": "把音视频能力当第一手输入，而不是外部预处理。"
+        },
+        {
+          "id": "x7",
+          "kind": "voice",
+          "who": "Dan Shipper，Every CEO",
+          "tag": "体感评测",
+          "url": "https://x.com/danshipper/status/2132636143149887702",
+          "sourceLabel": "X @danshipper",
+          "title": "他对 Skydive 的第一次体感评测",
+          "summary": "他在体验 Skydive 后给出一段「vibe check」，认为它代表了一种更快的电脑使用方式。",
+          "ctx": "同期他还写了关于 Astra 写作风格与 persistent 模式的对比。",
+          "quote": "my vibe check of Skydive from OpenAI",
+          "quoteZh": "我对 OpenAI 的 Skydive 的体感评测。",
+          "gist": "专业评测者用「体感」而非指标来描述桌面 agent，说明这一类产品的评价标准已经转向主观流畅度：延迟、反馈、纠错是否自然，比功能列表更能决定它会不会被用下去。",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "pod",
+      "title": "一手长文与播客",
+      "items": [
+        {
+          "id": "p1",
+          "kind": "article",
+          "who": "Hemanth Asirvatham 与 Elliott Mokski，OpenAI 系列随笔作者",
+          "tag": "判断力",
+          "url": "https://openai.com/index/the-judgement-bubble/",
+          "sourceLabel": "OpenAI 官方博客（Intelligence Age 系列）",
+          "title": "「判断力泡沫」：超智能也替代不了的那些决定",
+          "summary": "两位作者以「把世界最好的律师放进法庭，你该请的仍是别人」作比，论证有些决策无法外包——即使对象是超级智能也一样。",
+          "ctx": "这是 OpenAI「下一段经济」系列随笔的第三篇，作者声明只代表个人观点。",
+          "quote": "There are economic limits on how much we can outsource our decisions. We believe these limits apply even to a superintelligence.",
+          "quoteZh": "我们能把自己的决策外包出去多少，存在经济上的极限。我们认为这些极限即便对超级智能也同样成立。",
+          "gist": "文章区分「建议」与「承担后果」：AI 可以给你更好的选项和更全的证据，但签字、担责、承担不可逆后果的仍是你。只要责任的归属不可转移，判断力就始终是稀缺资源，而不会被算力取代。",
+          "weight": 3,
+          "soWhat": "自动化能吃掉执行，吃不掉「谁为结果负责」这件事。"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "典型事实",
+      "items": [
+        {
+          "id": "i1",
+          "kind": "fact",
+          "who": "Google Gemini（Josh Woodward 公告）",
+          "tag": "免费 agent",
+          "url": "https://x.com/joshwoodward/status/2132521071551402326",
+          "sourceLabel": "X @joshwoodward",
+          "title": "Gemini 上线全新 agent：一条连续对话线程，免费开放",
+          "summary": "Google 的 Gemini 负责人宣布新 agent 上线：像给可信助手发消息一样，一条连续线程处理快问快答与后台杂事；免费，当日起在美国、加拿大、澳大利亚、韩国推送。",
+          "ctx": "同期普通聊天继续保留，用于写作、编码和深度工作。",
+          "quote": "The new Gemini agent is one continuous thread, like texting a trusted assistant for quick questions and background errands.",
+          "quoteZh": "新的 Gemini agent 是一条连续的线程，就像给一个可信的助手发消息，问些快问题、办些后台杂事。",
+          "gist": "免费开放 + 单线程形态，直接对标 OpenAI 的 Skydive 与 Codex。负责人提到一个判断产品是否成立的标准：内部试用期间把它临时关掉时，用户会抱怨并要求恢复。",
+          "weight": 3,
+          "verification": "负责人账号公告，未见官方博客全文",
+          "soWhat": "大厂把常驻 agent 免费铺开，桌面操作类产品的获客门槛会迅速被拉平。"
+        },
+        {
+          "id": "i2",
+          "kind": "fact",
+          "who": "Anthropic",
+          "tag": "安全报告",
+          "url": "https://www.anthropic.com/news/cyber-mission",
+          "sourceLabel": "Anthropic 官方公告",
+          "title": "Anthropic 披露：Claude 被用于伪造招募，替俄罗斯在乌克兰的战事招人",
+          "summary": "官方发布安全报告，称发现有人用 Claude 运行欺骗性招募行动，诱骗外国公民加入俄罗斯在乌克兰的战争，并说明了应对措施。",
+          "ctx": "12 月 15 日发布，属 Anthropic 的安全系列披露。",
+          "quote": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+          "quoteZh": "阻断 Claude 被用于一场为俄罗斯在乌克兰的战事进行欺骗性招募的行动。",
+          "gist": "这是模型滥用披露的典型样本：不是技术漏洞，而是把模型当生产力工具去做欺诈。厂商的处置通常是封号 + 上报 + 公开报告，但这类披露本身也在回答「模型能提高多少恶意产能」。",
+          "weight": 2,
+          "verification": "官方公告标题与摘要，正文细节未逐段核实"
+        },
+        {
+          "id": "i3",
+          "kind": "fact",
+          "who": "Claude（Anthropic 官方账号）",
+          "tag": "桌面组件",
+          "url": "https://x.com/claudeai/status/2132534213522149429",
+          "sourceLabel": "X @claudeai",
+          "title": "Claude 现在能做手机主屏小组件：描述你要看什么，它来写",
+          "summary": "Anthropic 宣布 Claude 可以在 iOS 与 Android 上生成主屏小组件：描述你要看的内容（会议备忘、匹克球计分板），Claude 就把它做出来，还能接上已连接的应用并保持更新。",
+          "ctx": "Widgets 在 Pro、Max、Ultra 套餐上进入 beta，需 iOS 26.4+ 或 Android 12+。",
+          "quote": "Describe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it.",
+          "quoteZh": "描述你想看到什么，比如下一场会议的备忘或一个匹克球计分板，Claude 就把它做出来。",
+          "gist": "小组件是「个人软件」的入口：过去做个小工具要写代码、上架、更新，现在一句话生成并且能读你连接的应用数据。Android 还能滚动和输入，形态更接近常驻的小应用。",
+          "weight": 2,
+          "verification": "官方账号公告"
+        }
+      ]
+    }
+  ],
+  "question": "当执行不再是瓶颈，你准备把哪些判断留给自己？"
+}
