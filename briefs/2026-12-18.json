@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T08:02:13+08:00",
+  "headline": "Claude 挖出数百条生物猜想，Anthropic 悬赏 1 亿美元验证",
+  "themes": [
+    "科学发现",
+    "长期任务",
+    "工作区整合"
+  ],
+  "stats": "X：15 位 builder 的 31 条推文（中央 feed 窗口 12-16 14:27 至 12-17 14:27，比运行时间早约 17 小时）｜一手长文：0 条（三个长文源窗口内无新文）｜播客：0 条（Latent Space 新单集 feed 仅给频道页链接，无法定位单集，按规范不收录）｜事实新闻：3 条（Anthropic 官方、Claude 官方账号、Google 负责人账号）｜失败的源：博客 feed 近 72 小时为空",
+  "sections": [
+    {
+      "id": "x",
+      "title": "Builders 在说什么",
+      "items": [
+        {
+          "id": "x1",
+          "kind": "voice",
+          "who": "Boris Cherny，Anthropic Claude Code",
+          "tag": "推迟给未来",
+          "url": "https://x.com/bcherny/status/2133385146942529738",
+          "sourceLabel": "X @bcherny",
+          "title": "「这个功能等下个月模型更强了再做」开始变成常态",
+          "summary": "他观察到团队里出现一种新习惯：本该今天做的功能，会被推到一两个月后，因为届时更强的模型能做得更好更快。",
+          "ctx": "写于多家模型能力接连跃升、团队交付节奏加快的阶段。",
+          "quote": "As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily.",
+          "quoteZh": "随着模型越来越聪明，我注意到团队里出现了一件新事：大家会把工作往后推，推到未来某个更强的模型能更轻松完成它的时候。",
+          "gist": "这是能力过剩（product overhang）带来的副作用：工程师一小时的产出价值高于写代码本身，于是「现在做」要和一个「下个月做得更好」的版本竞争。风险是等待变成习惯，所有事情都变成「等下一代」。",
+          "weight": 3,
+          "soWhat": "当「等下一代」成为默认选项，路线图会悄悄变成待办排队。"
+        },
+        {
+          "id": "x2",
+          "kind": "voice",
+          "who": "Dan Shipper，Every CEO",
+          "tag": "长期任务",
+          "url": "https://x.com/danshipper/status/2133336668480421945",
+          "sourceLabel": "X @danshipper",
+          "title": "Astra 6.3 单用没让人换，Persistent 模式却让团队改了习惯",
+          "summary": "他说 Astra 6.3 刚出时团队没人切过去；但在 Persistent 模式下，它开始「融化冰冷的心」，甚至让人不习惯不能让它「去干六小时」。",
+          "ctx": "接在他此前用 Astra 写作风格对比与 persistent 模式实验之后。",
+          "quote": "but Astra 6.3 in Persistent mode is starting to melt our cold hearts.",
+          "quoteZh": "但处于 Persistent 模式的 Astra 6.3 开始融化我们冰冷的心了。",
+          "gist": "模型能力的差异常常不在单次回答，而在允许你「把活交给它、过几小时再看」。当团队开始依赖这种委派，工作节奏会从「对话」变成「派单」，验收方式也随之改变。",
+          "weight": 2,
+          "soWhat": "同款模型，开不开 persistent 模式是两种产品。"
+        },
+        {
+          "id": "x3",
+          "kind": "voice",
+          "who": "Thariq，Anthropic",
+          "tag": "创作流程",
+          "url": "https://x.com/trq212/status/2133367730829152601",
+          "sourceLabel": "X @trq212",
+          "title": "agent 的目标不是自动化创作，而是长出新的创作方式",
+          "summary": "他认为 agent 的意义在于让全新的创作流程成为可能：Bring your own sketches、mocap 素材、PSD、视频片段与节拍，让 agent 在你的素材上工作，而不是从零生成。",
+          "ctx": "写于 Twitch 上 vibe coding 直播爆火之后。",
+          "quote": "the goal of agents shouldn't be to automate creativity, but to enable entirely new creative processes",
+          "quoteZh": "agent 的目标不该是自动化创作，而应该是让全新的创作流程成为可能。",
+          "gist": "「自动化」的想象是把人从创作里拿掉；「新流程」则是把人已有的草图、动作捕捉、素材文件接进 agent。前者产出 AI 味的内容，后者才可能产出无法预演的原创。",
+          "weight": 2,
+          "soWhat": "把 agent 当协作者接入自己的素材，而不是当成一键生成器。"
+        },
+        {
+          "id": "x4",
+          "kind": "voice",
+          "who": "Sam Altman，OpenAI CEO",
+          "tag": "硬件原型",
+          "url": "https://x.com/sama/status/2133338112294302061",
+          "sourceLabel": "X @sama",
+          "title": "「我们承诺过飞行汽车，于是 6.3 Astra 能用 140 字提示做一台迷你飞行车」",
+          "summary": "他半开玩笑说 Astra 能从一句 140 字提示做出迷你飞行车，并补充：零件和马达还得自掏腰包几百美元。",
+          "ctx": "Astra 上线后的一批「一句话造硬件」演示流传。",
+          "quote": "We were promised flying cars, so we made 6.3 astra which can make you a mini flying car from a 140 character prompt.",
+          "quoteZh": "当初有人承诺给我们飞行汽车，于是我们做了 6.3 Astra——它能用一句 140 个字符的提示给你做一台迷你飞行车。",
+          "gist": "玩笑里藏着真实的边界：模型能把设计与代码做完，但物料、加工与安全验证仍要人出钱出力。从 140 字到能飞，中间隔着几百美元和一堆没被演示的环节。",
+          "weight": 2,
+          "soWhat": "生成式硬件的瓶颈正在从设计转到物料与验证。"
+        },
+        {
+          "id": "x5",
+          "kind": "voice",
+          "who": "Garry Tan，YC CEO",
+          "tag": "模型分工",
+          "url": "https://x.com/garrytan/status/2133403410716312054",
+          "sourceLabel": "X @garrytan",
+          "title": "他给三个模型安排了公司职位",
+          "summary": "他戏称当前模型分工是：Astra 6.3 当 CEO 兼科研，Gemini Neon 做软件工程师，Opus 5.5 当爱挑刺的工程经理与对抗者。",
+          "ctx": "写于各家模型在 coding、调研、评审上各有所长被反复讨论时。",
+          "quote": "Astra 6.3 CEO and science researcher\nGemini Neon software engineer\nOpus 5.5 curdmudgeon engineering manager and adversarial neckbeard",
+          "quoteZh": "Astra 6.3 当 CEO 兼科学研究者；Gemini Neon 当软件工程师；Opus 5.5 当脾气古怪的工程经理兼对抗性挑刺者。",
+          "gist": "多模型并用的真实形态不是「选一个最强的」，而是按角色分工：有人做决策与研究、有人写代码、有人负责对抗审查。这也意味着评测要按岗位来，单一榜单越来越说明不了问题。",
+          "weight": 1
+        },
+        {
+          "id": "x6",
+          "kind": "voice",
+          "who": "Amjad Masad，Replit CEO",
+          "tag": "并购整合",
+          "url": "https://x.com/amasad/status/2133238550019653859",
+          "sourceLabel": "X @amasad",
+          "title": "Replit 收下 Cline：专业开发者也要进同一个工作区",
+          "summary": "他欢迎 Cline 团队加入 Replit，称 Cline 是最早向世界展示编码 agent 能做什么的团队之一；Replit 一直是把软件开发带给企业里的每个人，现在要把专业开发者拉进同一个工作区。",
+          "ctx": "Cline 是开源编码 agent 的代表项目之一。",
+          "quote": "We’ve been focused on bringing software dev to everyone in the enterprise. With Cline, we bring professional developers into the same workspace.",
+          "quoteZh": "我们一直专注于把软件开发带给企业里的每一个人。有了 Cline，我们把专业开发者带进同一个工作区。",
+          "gist": "编码 agent 市场正在从「谁能写代码」转向「谁的工作区被更多人用」：Replit 收 Cline，是把非专业用户与专业开发者合到同一产品里；对 Cline 的用户来说，开源血统能不能保住是接下来最该盯的问题。",
+          "weight": 2,
+          "soWhat": "agent 工具开始拼「同一工作区」的覆盖率，而不只是能力。"
+        },
+        {
+          "id": "x7",
+          "kind": "voice",
+          "who": "Peter Yang，产品负责人",
+          "tag": "假期窗口",
+          "url": "https://x.com/petergyang/status/2133382542690857284",
+          "sourceLabel": "X @petergyang",
+          "title": "去年假期是 Claude Code 时刻，今年四家都在抢同一个窗口",
+          "summary": "他回顾去年假期，很多人第一次意识到 Claude Code 有多好，采纳率随之起飞；他说今年 OpenAI、Anthropic、Google，也许还有 Meta，都在抢着制造同样的时刻。",
+          "ctx": "写于年末假期前后各家密集发布新模型与新 agent 时。",
+          "quote": "This year I think all the labs - OpenAI, Anthropic, Google, and maybe Meta? - are racing to have a similar moment.",
+          "quoteZh": "今年我觉得所有实验室——OpenAI、Anthropic、Google，也许还有 Meta——都在赛跑，想制造一个类似的时刻。",
+          "gist": "采纳的爆发点不是基准提升，而是假期里有人真的把它用顺手，然后把体验带回团队。厂商抢在年末集中发布，就是在赌这个「空闲时间」窗口。",
+          "weight": 2,
+          "soWhat": "假期是消费级 agent 真正被用起来的窗口，发布节奏都围着它转。"
+        }
+      ]
+    },
+    {
+      "id": "pod",
+      "title": "一手长文与播客",
+      "items": []
+    },
+    {
+      "id": "industry",
+      "title": "典型事实",
+      "items": [
+        {
+          "id": "i1",
+          "kind": "fact",
+          "who": "Anthropic",
+          "tag": "科学发现",
+          "url": "https://www.anthropic.com/conjectures",
+          "sourceLabel": "Anthropic 官方公告",
+          "title": "Claude 用 agent 挖出数百条生物猜想，Anthropic 悬赏最高 1 亿美元验证",
+          "summary": "Anthropic 公布「Claude Conjectures」：分子生物学团队与 Claude agent 团队在两个月里分析了公开基因组数据，产出数万条候选发现；现公开其中数百条供研究者查证，并设最高 1 亿美元资助计划。",
+          "ctx": "12 月 17 日发布，属 Anthropic 科学团队成果。",
+          "quote": "We’re now sharing a curated list of several hundred of these candidates as Claude Conjectures: an open catalog in which researchers can examine the evidence behind each one and take up those they find compelling for further research.",
+          "quoteZh": "我们现在把其中数百条候选整理成 Claude Conjectures：一个公开目录，研究者可以查看每一条背后的证据，并挑走他们觉得值得继续研究的那些。",
+          "gist": "这是「AI 做科研」从演示走向基础设施的一步：agent 负责从公开数据里筛出候选，人类负责验证。候选包括「八字一读的遗传密码」「被忽略的脑内活跃基因」「天然基因编辑器」等；真正稀缺的是能验证它们的人。",
+          "weight": 3,
+          "verification": "官方公告，目录内容未逐条核实",
+          "sources": [
+            {
+              "label": "Claude Conjectures 目录",
+              "url": "https://www.anthropic.com/conjectures"
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "fact",
+          "who": "Claude（Anthropic 官方账号）",
+          "tag": "办公套件",
+          "url": "https://x.com/claudeai/status/2133249367868092649",
+          "sourceLabel": "X @claudeai",
+          "title": "Claude for Outlook 正式可用，Word 新增修订、PPT 出稿更快",
+          "summary": "Claude 宣布 Claude for Outlook 正式可用，与 Excel、PowerPoint、Word 一起覆盖所有付费套餐；同时 Word 加入新的修订标注能力，PowerPoint 的出稿速度提升。",
+          "ctx": "12 月 16 日官方账号发布。",
+          "quote": "Claude for Outlook is now generally available, joining Claude for Excel, PowerPoint, and Word on all paid plans.",
+          "quoteZh": "Claude for Outlook 现已正式可用，与 Excel、PowerPoint、Word 一起覆盖所有付费套餐。",
+          "gist": "办公套件是模型进入企业流程最短的路：邮件、表格、文档里直接调用，不需要用户切换工具。四件套齐了之后，竞争点转向「改得对不对」——修订标注这类细活反而是信任的关键。",
+          "weight": 2,
+          "verification": "官方账号公告"
+        },
+        {
+          "id": "i3",
+          "kind": "fact",
+          "who": "Google（Josh Woodward 公告）",
+          "tag": "默认入口",
+          "url": "https://x.com/joshwoodward/status/2133435077417943283",
+          "sourceLabel": "X @joshwoodward",
+          "title": "Gemini agent 上线不到 24 小时，用户就要把它设成默认",
+          "summary": "Gemini 负责人说，昨天用户拿到新 agent 后立刻开始要求把它设为默认入口，24 小时内功能就上线了；同周 Notebook 的音频概览升级为 Immersive Audio Overviews，可加音乐音效、最多十个主持人。",
+          "ctx": "12 月 15 日 Gemini agent 免费开放后。",
+          "quote": "Yesterday, people got access to the Gemini agent and immediately started asking for a way to set it as the default because they loved it so much.",
+          "quoteZh": "昨天用户刚拿到 Gemini agent，就立刻来问怎么把它设成默认，因为他们太喜欢了。",
+          "gist": "「设为默认」是最硬的采纳信号：用户不等教程、不等企业配置，直接要求替换掉已有入口。对一个新形态的 agent 来说，这比下载量更能说明它已经进入日常路径。",
+          "weight": 2,
+          "verification": "负责人账号公告"
+        }
+      ]
+    }
+  ],
+  "question": "当 agent 提出假设、人类负责验证，科学发现的功劳该记给谁？"
+}
