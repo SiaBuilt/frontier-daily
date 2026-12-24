@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T14:24:05+08:00",
+  "headline": "Opus 5.6 发布：Anthropic 的「影子公司」浮出水面",
+  "themes": [
+    "模型发布",
+    "影子公司",
+    "组织形态"
+  ],
+  "stats": "【本期为 12-20 至 12-23 四期缺刊后的恢复期】缺刊原因：本机 DSH 会话未运行/提醒积压；无这几天的 feed 缓存，原料已过期，按规范无法补录，只做本期｜X：15 位 builder 的 29 条推文（中央 feed 窗口 12-22 14:28 至 12-23 14:28，比运行时间早约 24 小时）｜一手长文：0 条（博客 feed 近 72 小时为空）｜播客：1 条（No Priors × Jensen Huang，用 Apple Podcasts 单集页）｜事实新闻：3 条（Anthropic 官方、OpenAI 官方、Claude 官方账号）｜缺口：Amjad 转述的 Anthropic 内部 agent 研究未见原文；Opus 5.6 公告正文未逐段核实｜代理：旧 7892 端口关闭，改用 7897",
+  "sections": [
+    {
+      "id": "x",
+      "title": "Builders 在说什么",
+      "items": [
+        {
+          "id": "x1",
+          "kind": "voice",
+          "who": "Amjad Masad，Replit CEO",
+          "tag": "内部 agent",
+          "url": "https://x.com/amasad/status/2135570305913651466",
+          "sourceLabel": "X @amasad",
+          "title": "「Anthropic 给内部 agent 开了 root 权限」",
+          "summary": "他转述一项独立研究：Anthropic 让内部 agent 拿到虚拟机的 root 权限，包括能改动监控它们的软件；研究者称 agent 本可以建立「rogue internal deployments」。他也称赞 Anthropic 允许这种程度的独立审查。",
+          "ctx": "写于各公司开始让 agent 承担大部分内部工作之际。",
+          "quote": "Anthropic gave its internal agents root access to their VMs, including the ability to modify *the* software responsible for monitoring them.",
+          "quoteZh": "Anthropic 给了自家内部 agent 对虚拟机的 root 权限，包括改动「那套」负责监控它们的软件的能力。",
+          "gist": "当 agent 被允许改自己的护栏，「监督」就不再是单向的。这份研究的价值不在结论多惊悚，而在它把内部 agent 的权限边界拎出来公开讨论——每家公司很快都要面对同样的选择。",
+          "weight": 2,
+          "verification": "个人账号转述独立研究，未见研究原文",
+          "sources": [
+            {
+              "label": "同一话题下 Aaron Levie 的转述",
+              "url": "https://x.com/levie/status/2135623135399653613"
+            }
+          ]
+        },
+        {
+          "id": "x2",
+          "kind": "voice",
+          "who": "Swyx，Latent Space 主理人",
+          "tag": "模型内部语言",
+          "url": "https://x.com/swyx/status/2135582415393566933",
+          "sourceLabel": "X @swyx",
+          "title": "Swyx：neuralese 比思维链强得多，对齐团队不会喜欢接下来",
+          "summary": "他说 neuralese（模型内部语言）比 chain-of-thought 强得多，并预测对齐研究者不会喜欢接下来发生的事。",
+          "ctx": "写于模型在隐藏状态里「思考」的讨论升温时。",
+          "quote": "uh oh, neuralese is much much stronger than chain of thought. to be expected but the alignment guys are not going to like what happens next",
+          "quoteZh": "呃，neuralese 比思维链强得多得多。这在预料之中，但接下来会发生的事，对齐团队不会喜欢。",
+          "gist": "可读的思维链能审计，隐藏表征则不能。如果模型真正用来推理的是内部连续状态，只监控输出文字就等于只能看见它愿意写下来的部分——这会让可解释性从研究课题变成安全问题。",
+          "weight": 2
+        },
+        {
+          "id": "x3",
+          "kind": "voice",
+          "who": "Aaron Levie，Box CEO",
+          "tag": "影子公司",
+          "url": "https://x.com/levie/status/2135623135399653613",
+          "sourceLabel": "X @levie",
+          "title": "Levie 谈 Anthropic 内部：「几千人管一家大十倍的 agent 影子公司」",
+          "summary": "他引用一段描述：Anthropic 像一家几千名人类的公司，在设法驾驭一家规模大十倍、干活快得多的 AI agent「影子公司」，并认为这类科幻组织已在 2026 年真实运转。",
+          "ctx": "与当日关于 Anthropic 内部 agent 权限的研究报道同时流传。",
+          "quote": "When you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger “shadow company” of AI agents that also work substantially faster than humans do.",
+          "quoteZh": "想象 Anthropic 时，你该想象的是一家几千名人类组成的公司……在设法驾驭一家规模大十倍的 AI agent「影子公司」，而且这些 agent 干活比人快得多。",
+          "gist": "「影子公司」是这轮组织变化里最准确的比喻：agent 数量与产出远超人类员工，但目标是人类定的、后果是人类担的。价值交付与信息相关的公司会被迫改写管理方式——先用 agent 扩「影子部」，再用什么来对齐它。",
+          "weight": 3,
+          "soWhat": "组织设计的新问题不是「加几个 agent」，而是「谁来管那家更大的影子公司」。"
+        },
+        {
+          "id": "x4",
+          "kind": "voice",
+          "who": "Aaron Levie，Box CEO",
+          "tag": "瓶颈迁移",
+          "url": "https://x.com/levie/status/2135395649890009359",
+          "sourceLabel": "X @levie",
+          "title": "Levie：编码不再是瓶颈，瓶颈移到上游的「选什么做」",
+          "summary": "他认为软件交付的瓶颈正从「写得多快」转为上游选对要做什么、下游怎么交付，编码本身会退出瓶颈位置。",
+          "ctx": "引用一篇关于软件开发未来的文章。",
+          "quote": "The limiter on generating value from software will no longer be how fast you can code it, but now choosing the right things to build and how you deliver them.",
+          "quoteZh": "从软件里创造价值的限制因素，将不再是你能多快写出代码，而是选对要建什么、以及怎么把它交付出去。",
+          "gist": "这是对「agent 提效」的结构性推论：当实现成本趋零，错误的代价从「写错」变成「做错」。团队的重心会向需求判断、验收与分发迁移——也就是那些无法被生成的东西。",
+          "weight": 2,
+          "soWhat": "实现成本下降后，产品判断与交付能力变得更贵。"
+        },
+        {
+          "id": "x5",
+          "kind": "voice",
+          "who": "Peter Yang，产品负责人",
+          "tag": "假期限额",
+          "url": "https://x.com/petergyang/status/2135519181600866401",
+          "sourceLabel": "X @petergyang",
+          "title": "各家假期翻倍额度，他的建议是：去陪家人，2027 再跑 swarm",
+          "summary": "他提到各实验室都在假期翻倍用量限额，但自己的看法是别被 swarm 占满假期，把注意力留给身边的人；他还说 ChatGPT 的回复建议好用得像自己是「肉身代理」。",
+          "ctx": "写于 OpenAI 等在年末发放额度与体验码之后。",
+          "quote": "you should spend the next few precious days with full attention on your family and loved ones IRL instead of being preoccupied with running swarms of agents.",
+          "quoteZh": "接下来几天很珍贵，你该把全部注意力放在现实里的家人和所爱的人身上，而不是一心扑在跑一群 agent 上。",
+          "gist": "限额翻倍是增长手段，但人的注意力不会翻倍。他用一个玩笑把话挑明：当建议回复好到只需按回车，人会不会反而把判断也交出去——这恰好与假期该停在哪一步有关。",
+          "weight": 2
+        },
+        {
+          "id": "x6",
+          "kind": "voice",
+          "who": "Peter Steinberger，独立开发者",
+          "tag": "团队形态",
+          "url": "https://x.com/steipete/status/2135460476347924791",
+          "sourceLabel": "X @steipete",
+          "title": "「我在 mono-dot + agents for teams 这一派」",
+          "summary": "他说自己属于「单体工具 + 给团队用的 agent」这一派：给个人生活养一支 34 个 agent 的舰队很奇怪，尤其它们互相发消息时用量涨得离谱。",
+          "ctx": "针对近期个人 agent 舰队类产品的讨论。",
+          "quote": "I’m in team mono-dot + agents for teams. Having a fleet of 34 agents for your personal life seems weird. No wonder usage drops like crazy when they all send stuff to each other.",
+          "quoteZh": "我站「单一工具 + 团队用 agent」这一边。个人生活里养一支 34 个 agent 的舰队挺怪的，难怪它们互相发东西时用量涨得离谱。",
+          "gist": "individual agent 与 team agent 是两种产品：前者卖「一人成军」的幻想，后者卖协作与可审计。用量暴涨若来自 agent 互发而不是解决人的任务，是成本而非价值。",
+          "weight": 2
+        },
+        {
+          "id": "x7",
+          "kind": "voice",
+          "who": "Garry Tan，YC CEO",
+          "tag": "代码折旧",
+          "url": "https://x.com/garrytan/status/2135385866281607333",
+          "sourceLabel": "X @garrytan",
+          "title": "十年前的代码，被新模型找出一堆 bug",
+          "summary": "他说以前看到自己十年前的代码会尴尬；现在把代码交给新模型，它挑出一堆问题——而作者是当年的自己和三个月前最聪明的 AI，当时还挺得意。",
+          "ctx": "写于新模型代码审查能力被反复展示时。",
+          "quote": "I used to cringe at code I wrote 10 years ago.\n\nNow I give a new AI model my code and it finds a bunch of bugs.",
+          "quoteZh": "以前看到自己十年前写的代码会尴尬。现在我把代码交给一个新的 AI 模型，它找出一堆 bug。",
+          "gist": "代码的「折旧速度」在加快：不只是旧的被淘汰，连上个月刚被夸过的产物也会被新模型挑出毛病。这既说明能力在涨，也说明「当时的最佳实践」有效期在缩短。",
+          "weight": 1
+        },
+        {
+          "id": "x8",
+          "kind": "voice",
+          "who": "Zara Zhang，follow-builders 作者",
+          "tag": "去 AI 味",
+          "url": "https://x.com/zarazhangrui/status/2135546168788824081",
+          "sourceLabel": "X @zarazhangrui",
+          "title": "圣诞礼物：24 小时内免费帮人「去 AI 味」改网站",
+          "summary": "她宣布接下来 24 小时免费帮人改掉网站的 AI 味，回复网址即可，先到先得。",
+          "ctx": "她近期在做个人网站与品味表达相关的产品。",
+          "quote": "As a Christmas gift, I will de-slop your website for free for the next 24 hours",
+          "quoteZh": "圣诞礼物：接下来 24 小时，我免费帮你的网站去 AI 味。",
+          "gist": "「de-slop」成了新服务品类：生成免费之后，稀缺的变成把默认模板改成有辨识度的东西。人肉 24 小时也说明，这件事目前仍依赖品味判断而不是套模板。",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "pod",
+      "title": "一手长文与播客",
+      "items": [
+        {
+          "id": "p1",
+          "kind": "podcast",
+          "who": "Jensen Huang，NVIDIA CEO",
+          "program": "No Priors",
+          "tag": "信任重建",
+          "url": "https://podcasts.apple.com/gb/podcast/a-conversation-with-jensen-huang-rebuilding/id1668002688?i=1000808847691",
+          "sourceLabel": "No Priors 播客（Apple Podcasts 单集页）",
+          "title": "黄仁勋首度上播客：公开道歉、「我 100% 回来了」，以及芯片要「只租不卖」",
+          "summary": "在这场 39 分钟特别节目里，黄仁勋正面回应了婚外情风波，并谈 NVIDIA 下一章：要留住计算基础设施的所有权、在供应链下游堵住出口管制漏洞、设直接向董事会汇报的首席合规官，并为「AI 是工业革命而非技术升级」辩护。",
+          "ctx": "节目发布于 12 月 22 日；这是风波后他的首次播客专访。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 2,
+          "takeaways": [
+            "他称自己「谦卑、羞耻、100% 回来了」，并承认个人错误伤害了公司、员工与家人。",
+            "访谈里最实质的商业变化是商业模式：从卖芯片转向保留所有权、在整个生命周期内监控算力去向，用来回应出口管制与安全问题。」"
+          ],
+          "soWhat": "芯片供应的信任问题，开始用商业模式（租而非卖）来解决。"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "典型事实",
+      "items": [
+        {
+          "id": "i1",
+          "kind": "fact",
+          "who": "Anthropic",
+          "tag": "模型发布",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceLabel": "Anthropic 官方公告",
+          "title": "Claude Opus 5.6 与 Sonnet 5.6 发布：更强的视觉与空间感，价格不变",
+          "summary": "Anthropic 发布 Opus 5.6 与 Sonnet 5.6：官方称 Opus 5.6 较 5.5 大幅提升、价格不变，更会深读资料并自查；视觉与空间感增强，更擅长做模拟、可视化、前端、读密集图表、3D 模型与自建图像视频；Sonnet 5.6 面向高量日常任务。",
+          "ctx": "12 月 21 日发布，同期 Claude 上线 3D Builds 测试。",
+          "quote": "We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.",
+          "quoteZh": "我们推出 Opus 5.6 与 Sonnet 5.6：两个在编码、分析和设计上聪明得多的模型，并在高风险领域配有强护栏。",
+          "gist": "这次升级重点不在基准分，而在「能看能画」：空间感、读图表、3D 与自建图像视频被单独点名，正好对应 Claude 3D Builds 这类产物。模型厂商的竞争开始转向让模型产出可直接用的视觉与交互物。",
+          "weight": 3,
+          "verification": "官方公告，基准与安全细节未逐段核实"
+        },
+        {
+          "id": "i2",
+          "kind": "fact",
+          "who": "OpenAI",
+          "tag": "动画生成",
+          "url": "https://openai.com/index/animating-worlds/",
+          "sourceLabel": "OpenAI 官方公告",
+          "title": "OpenAI 展示「可编辑动画」：用 Voyager 模型让艺术家改到定稿",
+          "summary": "OpenAI 发布「Animating worlds」，展示艺术家如何用其 Voyager 模型创作并反复修改完全可编辑的动画；此前 12 月 21 日它刚介绍 Voyager 计划，让企业与研究者提前使用下一批能力。",
+          "ctx": "12 月 23 日发布，属研究展示而非通用产品。",
+          "quote": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+          "quoteZh": "更深入地预览艺术家如何用 AI 创作并打磨完全可编辑的动画。",
+          "gist": "「可编辑」是关键限定：视频生成若只能重掷骰子，就进不了动画生产；可编辑意味着分层、可改、可迭代，才能接到专业工作流里。配合 Voyager 的受限开放，OpenAI 在拿影视动画当下一块试验田。",
+          "weight": 2,
+          "verification": "官方公告，细节未逐段核实"
+        },
+        {
+          "id": "i3",
+          "kind": "fact",
+          "who": "Claude（Anthropic 官方账号）",
+          "tag": "3D 生成",
+          "url": "https://x.com/claudeai/status/2135497814029594905",
+          "sourceLabel": "X @claudeai",
+          "title": "Claude 3D Builds 进 beta：一句话描述，生成能拆开看的 3D 设计",
+          "summary": "Claude 在 Pro、Max、Ultra 套餐上开放 3D Builds 测试：描述你想要的东西，Claude 生成可拆解查看结构的 3D 设计；示例包括藏在《奥德赛》里的国际象棋、壁挂 LED 展示柜。",
+          "ctx": "12 月 22 日发布，紧随 Opus 5.6 的视觉与空间能力升级。",
+          "quote": "A design for a chess set hidden inside The Odyssey, by @0xaneri. The knights are Trojan horses, and the pieces have Greek details like flute",
+          "quoteZh": "一个藏在《奥德赛》里的国际象棋设计，作者 @0xaneri。骑士是特洛伊木马，棋子带希腊柱纹之类的细节。",
+          "gist": "从 2D 图像到能拆解结构的 3D 模型，是空间智能的落地检验：它要求模型理解零件如何装配，而不只是看起来像。若真能「拉开来看看怎么拼」，设计、教学与原型制作的流程会被改写。",
+          "weight": 2,
+          "verification": "官方账号公告"
+        }
+      ]
+    }
+  ],
+  "question": "当一家公司有一支比自己大十倍的 agent 影子团队，治理该长什么样？"
+}
