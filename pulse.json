@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23",
+ "updatedAt": "2026-12-24",
  "metrics": [
   {
    "id": "openrouter",
@@ -1227,6 +1227,73 @@
      ],
      "calculation": "131.0 + 39.5 + 11.5 + 8.1 + 8.02 + 7.73 + 6.27 + 5.59 + 4.71 + 4.26 = 226.68 T tokens",
      "note": "截至 2026-12-22 的滚动 7 日；date 记窗口起始日。官方 Top 10 显示值求和，因原值已四舍五入为近似值，不是全平台总量；上游可能修订该窗口。",
+     "comparability": "加速度为三个披露点的二阶差分，非实时值。"
+    },
+    {
+     "date": "2026-12-17",
+     "value": 216.85,
+     "periodStart": "2026-12-17",
+     "periodEnd": "2026-12-23",
+     "timezone": "UTC",
+     "addedAt": "2026-12-24",
+     "src": "OpenRouter Rankings · This Week",
+     "url": "https://openrouter.ai/rankings?view=week",
+     "retrievedAt": "2026-12-24",
+     "license": "CC BY 4.0",
+     "components": [
+      {
+       "model": "DeepSeek V4.1 Flash 1214",
+       "value": 124.0,
+       "unit": "T tokens"
+      },
+      {
+       "model": "DeepSeek V4.1 Flash 1017",
+       "value": 37.1,
+       "unit": "T tokens"
+      },
+      {
+       "model": "DeepSeek V4.1 Flash",
+       "value": 11.4,
+       "unit": "T tokens"
+      },
+      {
+       "model": "GPT-6 Luna",
+       "value": 7.87,
+       "unit": "T tokens"
+      },
+      {
+       "model": "Claude Opus 5.5",
+       "value": 7.51,
+       "unit": "T tokens"
+      },
+      {
+       "model": "GLM 5.3 Flash",
+       "value": 7.37,
+       "unit": "T tokens"
+      },
+      {
+       "model": "Hy4 flash",
+       "value": 6.52,
+       "unit": "T tokens"
+      },
+      {
+       "model": "Muse Ember 1.1",
+       "value": 6.14,
+       "unit": "T tokens"
+      },
+      {
+       "model": "Kimi K3.1 Pro",
+       "value": 4.84,
+       "unit": "T tokens"
+      },
+      {
+       "model": "Nemotron 3.5 Super VL (free)",
+       "value": 4.1,
+       "unit": "T tokens"
+      }
+     ],
+     "calculation": "124.0 + 37.1 + 11.4 + 7.87 + 7.51 + 7.37 + 6.52 + 6.14 + 4.84 + 4.1 = 216.85 T tokens",
+     "note": "截至 2026-12-23 的滚动 7 日；date 记窗口起始日。官方 Top 10 显示值求和，因原值已四舍五入为近似值，不是全平台总量；上游可能修订该窗口。",
      "comparability": "加速度为三个披露点的二阶差分，非实时值。"
     }
    ]
