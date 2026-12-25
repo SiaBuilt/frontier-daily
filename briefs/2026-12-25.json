@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T08:01:27+08:00",
+  "headline": "Altman 说模型已比人强，Anthropic 给 Opus 预训练研究踩刹车",
+  "themes": [
+    "监管时刻",
+    "研发刹车",
+    "模型选型"
+  ],
+  "stats": "X：17 位 builder 的 34 条推文（中央 feed 窗口 12-23 14:28 至 12-24 14:28，比运行时间早约 18 小时）｜一手长文：0 条（博客 feed 近 72 小时为空）｜播客：0 条（AI & I 新单集 feed 只给播放列表链接，无法定位单集，按规范不收录）｜事实新闻：3 条（Anthropic 官方、Claude 官方账号、OpenAI 官方）｜缺口：Amjad「440 个 agent」的原始出处未核实；Anthropic 公告正文未逐段核实｜代理：7897",
+  "sections": [
+    {
+      "id": "x",
+      "title": "Builders 在说什么",
+      "items": [
+        {
+          "id": "x1",
+          "kind": "voice",
+          "who": "Sam Altman，OpenAI CEO",
+          "tag": "监管时刻",
+          "url": "https://x.com/sama/status/2135841878721589325",
+          "sourceLabel": "X @sama",
+          "title": "Altman：模型已在某些方面比人强，这是需要联邦政府关注的时刻",
+          "summary": "他称现在对 AI 是「紧急时刻」，模型已在一些重要方面比人更聪明，这是质变，需要联邦政府介入；同时称 OpenAI 已主动放缓能力提升速度，聚焦安全与保障。",
+          "ctx": "写于 Anthropic 宣布对 AI 研究设限的同一周。",
+          "quote": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.",
+          "quoteZh": "现在对 AI 来说是个紧急时刻。模型已经在一些重要方面比人更聪明，这是一种质变，需要联邦政府投入注意力。",
+          "gist": "这是 OpenAI CEO 少见的强硬监管表态，还附带一句很重的话：公司主动放慢了能力提升的节奏。它把「要不要管」的争论推进到「谁有资格判断安全」——厂商自证还是政府准入。",
+          "weight": 3,
+          "soWhat": "前沿模型的发布节奏，开始由安全论证而不是能力决定。"
+        },
+        {
+          "id": "x2",
+          "kind": "voice",
+          "who": "Aaron Levie，Box CEO",
+          "tag": "监管不可避免",
+          "url": "https://x.com/levie/status/2135847534958682299",
+          "sourceLabel": "X @levie",
+          "title": "Levie：前沿监管已不可避免，关键是别拖慢应用",
+          "summary": "他认为模型能力已越过临界点，前沿监管迟早会来；agent 将参与大多数金融决策、运行主要工业系统，并被用于网络、医疗、生物制药、法律等领域，因此需要共享的安全承诺与评估协议。",
+          "ctx": "与 Altman 的监管表态同日。",
+          "quote": "We’ve crossed the rubicon in AI model capability where it’s inevitable there will be regulation of the frontier.",
+          "quoteZh": "我们在 AI 模型能力上已经过了卢比孔河，对前沿的监管已不可避免。",
+          "gist": "他的立场不是「要不要管」，而是「管的时候别把应用层一起卡死」：真正的落地在受监管行业，规则如果只盯模型发布，会误伤正在做行业集成的公司。",
+          "weight": 2,
+          "soWhat": "监管讨论的重心，会从「限制模型」转向「如何验收行业应用」。"
+        },
+        {
+          "id": "x3",
+          "kind": "voice",
+          "who": "Thibault Sottiaux，OpenAI Codex",
+          "tag": "音效生成",
+          "url": "https://x.com/thsottiaux/status/2135894450614550969",
+          "sourceLabel": "X @thsottiaux",
+          "title": "「打开声音」：OpenAI 上线为动画、游戏、播客生成音效",
+          "summary": "他宣布现在可以为所有动画、游戏开发、播客、视频生成声音，并配了一段演示；此前这些产物「安静得奇怪」。",
+          "ctx": "Astra 原生理解音视频之后，OpenAI 把「生成声音」也放进了工作流。",
+          "quote": "You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun",
+          "quoteZh": "现在你可以为所有动画、游戏开发、播客、视频生成声音……或者纯粹图个乐。",
+          "gist": "补齐声音，等于补上「能看能听」产出链的最后一格：动画有画面、视频有配乐、游戏有效果音，生成物才能直接进入成片。对短视频和独立游戏作者，这是最省事的一步。",
+          "weight": 2
+        },
+        {
+          "id": "x4",
+          "kind": "voice",
+          "who": "Guillermo Rauch，Vercel CEO",
+          "tag": "智力平权",
+          "url": "https://x.com/rauchg/status/2135878253055508813",
+          "sourceLabel": "X @rauchg",
+          "title": "Rauch：智力过去靠出身和苦读，现在可以像软件一样被组织起来",
+          "summary": "他说人类过去只能靠多年苦读提升智力、靠组织和公司放大智力，这种放大昂贵、缓慢且门槛极高；现在这一切正在被重写。",
+          "ctx": "写于年末各模型密集发布时。",
+          "quote": "Intelligence used to be something you were born with and improved upon with years of hard work and study.",
+          "quoteZh": "智力过去是你生来就有的东西，再靠多年苦读和努力把它提高。",
+          "gist": "把智力类比成一种可被「组队」和「放大」的资源，是这轮叙事里最打动非技术读者的一句：它不再讨论模型分数，而是说能力获取的门槛被压平了。",
+          "weight": 2
+        },
+        {
+          "id": "x5",
+          "kind": "voice",
+          "who": "Swyx，Latent Space 主理人",
+          "tag": "小模型真相",
+          "url": "https://x.com/swyx/status/2135818653023256763",
+          "sourceLabel": "X @swyx",
+          "title": "Swyx：Skydive 用的是 GPT-6.1 Terra，不是 Astra",
+          "summary": "他发现 Skydive 背后跑的是 GPT-6.1 Terra 而不是 Astra，并感慨「AI 工程有一半是一句『嗨笨蛋，这活儿不需要前沿大模型』」——演示很燃，但背后往往是小得多的模型。",
+          "ctx": "写于 Skydive 走红、大家都在猜它用了什么模型时。",
+          "quote": "i may be the last person in the world to find out that skydive is run with a gpt 6.1 terra model, not some fancy new jalapeño astra codesigned thingy",
+          "quoteZh": "我可能是全世界最后一个知道的人：Skydive 跑的是 GPT-6.1 Terra 模型，而不是什么炫酷的新 Astra 联合设计出来的东西。",
+          "gist": "「快」的体验往往来自选对模型尺寸，而不是用最大最强的那个。这条发现把 Skydive 的光环拆开：产品惊艳，但技术选型是克制的成本工程——对做产品的团队反而是好消息。",
+          "weight": 2
+        },
+        {
+          "id": "x6",
+          "kind": "voice",
+          "who": "Amjad Masad，Replit CEO",
+          "tag": "agent 人均",
+          "url": "https://x.com/amasad/status/2135860101206716477",
+          "sourceLabel": "X @amasad",
+          "title": "「平均每位员工有 440 个 agent 替它干活」",
+          "summary": "他转发一个惊人的数字：平均一名员工有 440 个 agent 为其工作，并配了惊讶的表情。",
+          "ctx": "写于「影子公司」与内部 agent 规模讨论升温时。",
+          "quote": "average employee had 440 agents working for them 🤯",
+          "quoteZh": "平均每位员工有 440 个 agent 替它干活 🤯",
+          "gist": "如果这个比例成立，组织的基本单位就从「人」变成「人 + 它的一群 agent」。管理问题随之变成：如何分配给谁、如何验收、如何计费——这也是「影子公司」这个比喻在算账层面的版本。",
+          "weight": 2,
+          "verification": "个人转述数字，出处未核实"
+        },
+        {
+          "id": "x7",
+          "kind": "voice",
+          "who": "Boris Cherny，Anthropic Claude Code",
+          "tag": "使用方式",
+          "url": "https://x.com/bcherny/status/2135821804933611812",
+          "sourceLabel": "X @bcherny",
+          "title": "Claude Code 作者第 12 条建议：让 Claude 做你觉得太难的事",
+          "summary": "他在一串使用建议的收尾说：很多人还用着早年的用法，但模型每几个月就更聪明一代；下次不妨把要求再放大一点——别只修一个测试，让它修好并保持所有测试；别只修一个 bug。",
+          "ctx": "Claude Code 团队的年末提示串。",
+          "quote": "I ask Claude for things that I think are too hard",
+          "quoteZh": "我会让 Claude 去做那些我自己都觉得太难的事。",
+          "gist": "使用者的预期往往落后于模型能力：把任务规模放大一档，常常才是这一代模型的正确用法。这也解释了为什么同样订阅，有人觉得在一人干一个团队，有人只觉得是个补全工具。",
+          "weight": 2
+        },
+        {
+          "id": "x8",
+          "kind": "voice",
+          "who": "Matt Turck，FirstMark Capital",
+          "tag": "邀请制",
+          "url": "https://x.com/mattturck/status/2135847386505150970",
+          "sourceLabel": "X @mattturck",
+          "title": "新风险：「丝绒绳」——GPT-Ada 要邀请才能用",
+          "summary": "他补充一种新风险：OpenAI 的门控推理模型 GPT-Ada 采用邀请制；他认为 2027 年需要开放权重、本地 AI、托管后训练、小模型与多供应商策略大年。",
+          "ctx": "写于前沿模型访问权限分层的讨论中。",
+          "quote": "Add now *velvet rope* risk: GPT-Ada, OpenAI's gated reasoning model, by invitation only.",
+          "quoteZh": "现在再加一种「丝绒绳」风险：OpenAI 的门控推理模型 GPT-Ada，只接受邀请使用。",
+          "gist": "模型越强，访问权越像俱乐部会员：能用到的人与用不到的人之间会出现能力差。这种「丝绒绳」分层比价格歧视更值得警惕，因为它直接决定谁能先拿到下一代能力。",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "pod",
+      "title": "一手长文与播客",
+      "items": []
+    },
+    {
+      "id": "industry",
+      "title": "典型事实",
+      "items": [
+        {
+          "id": "i1",
+          "kind": "fact",
+          "who": "Anthropic",
+          "tag": "研发刹车",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "sourceLabel": "Anthropic 官方公告",
+          "title": "Anthropic 将对下一代 Opus 阻断预训练研究，并放慢 Claude 改进 AI 研发的速度",
+          "summary": "Anthropic 负责缩放安全（RSP）的负责人 Sam McCandlish 说明：公司将在下一代 Opus 模型上阻断预训练研究，并主动减慢 Claude 在 LLM 研究与开发上的改进速度。",
+          "ctx": "12 月 18 日发布，是 12 月 5 日与 OpenAI 联合密码学声明后的又一安全动作。",
+          "quote": "Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+          "quoteZh": "Anthropic 将在下一代 Opus 模型上阻断预训练研究，并放慢 Claude 在 LLM 研究与开发上的改进速度。",
+          "gist": "「模型帮着造下一代模型」是递归自我改进最直接的一环。主动给这条回路减速，是 RSP 第一次以可操作的方式落地：不是等评测结果，而是先把高危能力关掉。",
+          "weight": 3,
+          "verification": "官方公告，正文细节未逐段核实"
+        },
+        {
+          "id": "i2",
+          "kind": "fact",
+          "who": "Claude（Anthropic 官方账号）",
+          "tag": "小组件更新",
+          "url": "https://x.com/claudeai/status/2135828725987987575",
+          "sourceLabel": "X @claudeai",
+          "title": "Claude 小组件可以按 Opus 5.6 的风格来配了",
+          "summary": "Claude 在 iPhone 与 Android 上更新小组件：可以按 Opus 5.6 的风格生成同款配色的小组件，支持放到锁屏、控制中心或 Action 按钮，并能改城市、°F/°C 等设置。",
+          "ctx": "12 月 23 日官方账号发布。",
+          "quote": "Ask Claude Opus 5.6 for a style, and get a widget to match",
+          "quoteZh": "让 Claude Opus 5.6 给你一个风格，再得到一个同款的小组件。",
+          "gist": "小组件从「功能」变成「外观偏好的延伸」：一次描述同时决定内容与视觉风格。模型生成的界面开始进入手机系统级入口（锁屏、控制中心），这是 AI 定制界面落地的标志。",
+          "weight": 2,
+          "verification": "官方账号公告"
+        },
+        {
+          "id": "i3",
+          "kind": "fact",
+          "who": "OpenAI",
+          "tag": "海外布局",
+          "url": "https://openai.com/index/opening-an-openai-office-in-canada/",
+          "sourceLabel": "OpenAI 官方公告",
+          "title": "OpenAI 在多伦多开设加拿大办公室",
+          "summary": "OpenAI 宣布在加拿大开设办公室，落地多伦多，作为其海外布局的下一步。",
+          "ctx": "12 月 22 日发布。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 1,
+          "verification": "官方公告标题级信息，正文未读"
+        }
+      ]
+    }
+  ],
+  "question": "当模型比人强、厂商主动踩刹车，谁来确认它足够安全了？"
+}
