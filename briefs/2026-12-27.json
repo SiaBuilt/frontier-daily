@@ -20,13 +20,13 @@
           "tag": "假期重置",
           "url": "https://x.com/thsottiaux/status/2136595292728484104",
           "sourceLabel": "X @thsottiaux",
-          "title": "「大部分已生效，明天再重置一次」",
-          "summary": "他报平安：额度重置基本推送完成，第二次重置将在明天太平洋时间下午四点前落地，并祝大家假期愉快。",
+          "title": "Codex 圣诞期间安排两次使用额度重置",
+          "summary": "Thibault Sottiaux 发帖时，第一轮 Codex 额度重置已基本生效，第二轮预计在北京时间 12 月 27 日上午 8 点前完成。",
           "quote": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
-          "quoteZh": "大部分用户的额度已经重置了。第二次重置会在明天（太平洋时间 12 月 26 日）下午 4 点前完成。祝大家假期愉快。",
+          "quoteZh": "第一次重置已基本生效。第二次预计在北京时间 12 月 27 日上午 8 点前完成。祝大家假期愉快。",
           "weight": 2,
           "focus": {
-            "zh": "第二次重置会在明天（太平洋时间 12 月 26 日）下午 4 点前完成。",
+            "zh": "第二次预计在北京时间 12 月 27 日上午 8 点前完成。",
             "en": "Second reset landing tomorrow by 4pm PST."
           },
           "attachment": {
@@ -46,7 +46,9 @@
                 "url": "https://x.com/thsottiaux/status/2136547424890200433"
               }
             ]
-          }
+          },
+          "lead": "Codex 计划在圣诞期间重置两次使用额度。",
+          "leadUrl": "https://x.com/thsottiaux/status/2136547424890200433"
         },
         {
           "id": "x2",
@@ -89,7 +91,9 @@
                 "url": "https://x.com/amorriscode/status/2136507867104772288"
               }
             ]
-          }
+          },
+          "lead": "Boris 转发了 Anthony Morris 用 Claude 做的虚拟壁炉，能换装饰，还能放圣诞音乐。",
+          "leadUrl": "https://x.com/amorriscode/status/2136507865259282900"
         },
         {
           "id": "x3",
@@ -203,7 +207,9 @@
               ],
               "credit": "Peter Yang　·　Claude Code 课程配图"
             }
-          }
+          },
+          "lead": "Peter 用 Claude Code 现场做了一款帮孩子养成习惯的应用。",
+          "leadUrl": "https://youtu.be/qH1I5qr3PD4"
         },
         {
           "id": "x4",
@@ -298,7 +304,8 @@
               ],
               "credit": "Garry Tan 分享的 Foundry 对话截图"
             }
-          }
+          },
+          "lead": "Garry 的 AI 团队给自己打了 7 分。写代码拿了 9 分，交付只拿了 5 分。"
         },
         {
           "id": "x5",
@@ -392,7 +399,9 @@
                 "url": "https://x.com/zarazhangrui/status/2135546168788824081"
               }
             ]
-          }
+          },
+          "lead": "Zara 邀请读者提交网站，免费帮他们改版。这次改的是 Auny 的个人主页。",
+          "leadUrl": "https://x.com/AunySillyMe/status/2135767465766400100"
         },
         {
           "id": "x8",
@@ -426,7 +435,9 @@
                 "url": "https://www.youtube.com/watch?v=sSsddUhqAU4&t=100s"
               }
             ]
-          }
+          },
+          "lead": "Aditya 分享了《科学美国人》对数学家 Jacob Tsimerman 的访谈，视频从 1 分 40 秒处开始。",
+          "leadUrl": "https://www.youtube.com/watch?v=sSsddUhqAU4&t=100s"
         }
       ]
     },

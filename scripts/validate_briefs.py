@@ -71,6 +71,11 @@ def validate(day):
             assert isinstance(item.get('quoteZh'), str) and item['quoteZh'].strip(), 'quote needs translation'
             if not voice:
                 assert item.get('gist'), 'non-voice quote needs gist'
+        if voice and ('lead' in item or 'leadUrl' in item):
+            assert isinstance(item.get('lead'), str) and item['lead'].strip(), f"{item['id']}: missing lead"
+            if 'leadUrl' in item:
+                ref = urlparse(item['leadUrl'] if isinstance(item['leadUrl'], str) else '')
+                assert ref.scheme == 'https' and ref.hostname, f"{item['id']}: invalid leadUrl"
         if voice and 'focus' in item:
             focus = item['focus']
             assert isinstance(focus, dict), f"{item['id']}: invalid focus"

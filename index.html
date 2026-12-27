@@ -705,7 +705,11 @@ html:has(.photo-dialog[open]){overflow:hidden}
   .photo-dialog{width:100%;max-height:100vh;max-height:100dvh;border-radius:0}
   .photo-header{padding-top:max(6px,env(safe-area-inset-top))}
 }
-.drawer .voice-quote{margin:0;display:grid;gap:8px}
+.drawer .item .voice-lead{margin:0;font-size:17px;font-weight:600;line-height:1.6;color:var(--ink);text-wrap:balance}
+.voice-lead a:hover{text-decoration:underline;text-underline-offset:.2em}
+.drawer .voice-quote{margin:0;display:grid;gap:6px}
+.drawer .voice-lead + .voice-quote .en{font-size:16px;font-weight:500;line-height:1.5;color:#574f48;letter-spacing:0;text-wrap:balance}
+.drawer .voice-lead + .voice-quote .zh strong{font-weight:500}
 .drawer .voice-quote .en{font-family:var(--f-display);font-size:20px;font-weight:600;line-height:1.4;letter-spacing:-.015em;text-wrap:pretty}
 .drawer .voice-quote .en::before,.drawer .voice-quote .en::after{color:var(--c);font-weight:700}
 .drawer .voice-quote .en::before{content:"“"}
@@ -1033,6 +1037,15 @@ var index=[],dates={},view=null,cur=null,full=false,data=null;
       if(pp){var im=el('img');im.src=pp.img;im.alt='';av.append(im)}else av.textContent=nm.slice(0,1);
       var nb=el('span','nb');nb.append(el('b',null,nm));if(role)nb.append(el('span','role',role));w.append(av,nb);
       var l=source(it.sourceLabel||'原文');if(l)w.append(l);a.append(w);
+      if(it.lead){
+        var intro=el('p','voice-lead'),contextUrl=safe(it.leadUrl);
+        if(contextUrl){
+          var ref=el('a',null,it.lead);
+          ref.href=contextUrl;ref.target='_blank';ref.rel='noopener noreferrer';ref.title='查看相关原文';
+          intro.append(ref);
+        }else intro.textContent=it.lead;
+        a.append(intro);
+      }
       if(it.quote){
         var q=el('blockquote','voice-quote'),focus=it.focus||{};
         var en=el('div','en',focus.en&&it.quote.includes(focus.en)?focus.en:it.quote);
