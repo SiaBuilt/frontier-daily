@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T10:53:32+08:00",
+  "headline": "假期里的 agent：重置额度、做小工具，和给 swarm 的自评提示",
+  "themes": [
+    "假期窗口",
+    "验收标准",
+    "前沿访问"
+  ],
+  "stats": "【本期为 12-26 缺刊后的恢复】12-26 缺刊，原料已过期，无法补录｜X：9 位 builder 的 18 条推文（中央 feed 窗口 12-25 14:26 至 12-26 14:26，比运行时间早约 21 小时；假期明显变稀）｜一手长文：0 条（博客 feed 近 72 小时为空）｜播客：1 条（No Priors 年终节目，单集链接可用）｜事实新闻：1 条（OpenAI 官方）｜缺口：官方源在窗口内无新公告；Anthropic 无新条目",
+  "sections": [
+    {
+      "id": "x",
+      "title": "Builders 在说什么",
+      "items": [
+        {
+          "id": "x1",
+          "kind": "voice",
+          "who": "Thibault Sottiaux，OpenAI Codex",
+          "tag": "假期重置",
+          "url": "https://x.com/thsottiaux/status/2136595292728484104",
+          "sourceLabel": "X @thsottiaux",
+          "title": "「大部分已生效，明天再重置一次」",
+          "summary": "他报平安：额度重置基本推送完成，第二次重置将在明天太平洋时间下午四点前落地，并祝大家假期愉快。",
+          "ctx": "圣诞期间 OpenAI 给用户加量/重置额度。",
+          "quote": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
+          "quoteZh": "大部分已经生效了。第二次重置会在明天太平洋时间下午四点前落地。假期愉快。",
+          "gist": "额度重置成了今年假期最直接的用户体验动作：模型厂商用算力换习惯养成。与其说这是送礼，不如说是在假期这个唯一没人打扰的窗口里，让用户把 agent 用成肌肉记忆。",
+          "weight": 2
+        },
+        {
+          "id": "x2",
+          "kind": "voice",
+          "who": "Boris Cherny，Anthropic Claude Code",
+          "tag": "做小东西",
+          "url": "https://x.com/bcherny/status/2136513920458514691",
+          "sourceLabel": "X @bcherny",
+          "title": "「做东西从没像现在这么容易」",
+          "summary": "Claude Code 作者在圣诞发了一句感慨：那些你一直想要的小工具，现在做起来从没这么容易。",
+          "ctx": "接在他前一天发布的 Claude Code 使用技巧串之后。",
+          "quote": "It’s never been easier to build things. All the small stuff that you always wished existed! ❄️",
+          "quoteZh": "做东西从没像现在这么容易过。那些你一直希望存在的小玩意儿！",
+          "gist": "「小工具」是 agent 能力最实在的落点：以前不值得为一个小需求开工，现在成本降到几小时。这类长尾需求不会出现在榜单里，却最贴近日常体验。",
+          "weight": 2
+        },
+        {
+          "id": "x3",
+          "kind": "voice",
+          "who": "Peter Yang，产品负责人",
+          "tag": "验收标准",
+          "url": "https://x.com/petergyang/status/2136628100087882236",
+          "sourceLabel": "X @petergyang",
+          "title": "35 条 Claude Code 技巧，他最大的体会是「先定义什么叫完成」",
+          "summary": "他汇总了自己免费 Claude Code 视频课的 35 条技巧，说最大的领悟是：验证成果、清楚定义「做完是什么样」是最重要的一步，能省掉没完没了的提示。",
+          "ctx": "假期里他把课程内容整理成了这条长帖。",
+          "quote": "My biggest realization is that verifying the work and clearly defining what done looks like are the most important steps.",
+          "quoteZh": "我最大的体会是：验证工作、并且清楚定义「做完是什么样」，才是最重要的步骤。",
+          "gist": "提示词的技巧在减少，验收的技巧在增加。把「完成」写成可检查的条件，模型才有自检的锚；否则再多的追问也只是在猜你想要什么。",
+          "weight": 2,
+          "soWhat": "用 agent 的关键能力，正在从写提示变成写验收标准。"
+        },
+        {
+          "id": "x4",
+          "kind": "voice",
+          "who": "Garry Tan，YC CEO",
+          "tag": "自我评分",
+          "url": "https://x.com/garrytan/status/2136540370943246390",
+          "sourceLabel": "X @garrytan",
+          "title": "给 agent swarm 的提示词：给自己打 1–10 分，并说为什么不是 10",
+          "summary": "他分享一个简单提示：让 swarm 以「世界上最好/最快的创业公司」为 10 分、以「什么都做不对的官僚大公司」为 0 分自评，并说明为什么不是 10、能做什么改进。他说自己的 swarm 确实因此能自我修复。",
+          "ctx": "写于圣诞期间，他一直在推 agent swarm 与 gstack。",
+          "quote": "Rate our swarm on a scale of 1 to 10, 10 being the best/fastest startup in the world and 0 being the most bureaucratic big tech co with tens of thousands of employees that can't do anything right.",
+          "quoteZh": "给我们的 swarm 按 1 到 10 打分：10 是全世界最好最快的创业公司，0 是那种有几万名员工却什么都做不对的官僚大公司。",
+          "gist": "让 agent 自评的诀窍不在分数，而在「为什么不是 10」这一问：它强迫模型指出瓶颈，而不是报喜。这本质上是把复盘会的提问方式搬进了提示词。",
+          "weight": 2
+        },
+        {
+          "id": "x5",
+          "kind": "voice",
+          "who": "Peter Yang，产品负责人",
+          "tag": "新年决心",
+          "url": "https://x.com/petergyang/status/2136690975393407070",
+          "sourceLabel": "X @petergyang",
+          "title": "新年决心：把几个项目做深，别再开 50 个一次性项目",
+          "summary": "他说自己 2027 年的决心是持续迭代打磨少数项目，而不是像过去那样开 50 多个「短命」的一次性项目——他认为每个被 agent 「上头」的人都该这么做。",
+          "ctx": "写于假期复盘与新年计划时。",
+          "quote": "My New Year's resolution is to keep iterating and improving on a handful of projects vs. spin up 50+ one-off projects that have a short shelf-life.",
+          "quoteZh": "我的新年决心是：持续迭代、打磨少数几个项目，而不是再开 50 多个生命周期很短的一次性项目。",
+          "gist": "生成变便宜之后，最容易犯的错是不断开坑——新项目多巴胺高、坚持打磨反人性。他这句话点出了 agent 时代的真正稀缺：不是能做多少，而是愿意把一件东西做多久。",
+          "weight": 1
+        },
+        {
+          "id": "x6",
+          "kind": "voice",
+          "who": "Guillermo Rauch，Vercel CEO",
+          "tag": "自动驾驶",
+          "url": "https://x.com/rauchg/status/2136559869088117084",
+          "sourceLabel": "X @rauchg",
+          "title": "圣诞跑步，被旧金山的自动驾驶车比例震到了",
+          "summary": "他圣诞当天沿旧金山跑步，感叹这座城市之美，也被路上「自动驾驶车 vs 普通车」的比例震到，说「我爱这个未来」。",
+          "ctx": "Waymo 等无人车在旧金山的日常可见度持续上升。",
+          "quote": "And by the ratio of self-driving cars to normal ones on Christmas Day.",
+          "quoteZh": "还有圣诞当天自动驾驶车与普通车的比例。",
+          "gist": "无人车已经跨过「能不能看到」的阶段，进入「多到让人下意识去数」的阶段。这种从稀奇到司空见惯的转变，往往比任何渗透率报告更早预告拐点。",
+          "weight": 1
+        },
+        {
+          "id": "x7",
+          "kind": "voice",
+          "who": "Zara Zhang，follow-builders 作者",
+          "tag": "改版",
+          "url": "https://x.com/zarazhangrui/status/2136569067909869642",
+          "sourceLabel": "X @zarazhangrui",
+          "title": "圣诞夜她用 Pomelo 给几个网站做了「快速改版」",
+          "summary": "她连发几条，展示用 Pomelo 给网站快速做视觉改版的成果——「几秒就重新设计了一版」，并说 Merry Christmas。",
+          "ctx": "她此前在做个人网站与「品味表达」相关的产品。",
+          "quote": "Quickly redesigned this in Pomelo! Merry Christmas 🎄",
+          "quoteZh": "用 Pomelo 快速重新设计了这个！圣诞快乐 🎄",
+          "gist": "「改版」成了可以按分钟交付的服务：输入现有网站，输出更顺眼的一版。设计从项目的重头戏变成顺手就能试的动作，这会改变小团队做视觉决策的方式。",
+          "weight": 1
+        },
+        {
+          "id": "x8",
+          "kind": "voice",
+          "who": "Aditya Agarwal，South Park Commons",
+          "tag": "AI 做数学",
+          "url": "https://x.com/adityaag/status/2136624967940997292",
+          "sourceLabel": "X @adityaag",
+          "title": "他欣赏数学家对待 AI 推进数学的态度",
+          "summary": "他转发一段关于 AI 推进数学进展的观点，说这是非常棒的态度，希望所有顶尖科学家都这么想。",
+          "ctx": "写于 2026 年多项数学猜想被 AI 参与的讨论之后。",
+          "quote": "This is such an amazing attitude towards the Math progress via AI.",
+          "quoteZh": "面对 AI 推动数学进展这件事，这种态度太棒了。",
+          "gist": "研究者以什么姿态接纳 AI 的贡献，决定了进展的速度：把模型当合作者而非威胁的团队，更早用上新工具。",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "pod",
+      "title": "一手长文与播客",
+      "items": [
+        {
+          "id": "p1",
+          "kind": "podcast",
+          "who": "No Priors 年终特别节目",
+          "program": "No Priors",
+          "tag": "2027 预测",
+          "url": "https://www.youtube.com/watch?v=mWmSEsssR9Y",
+          "sourceLabel": "No Priors 播客（含文字稿）",
+          "title": "No Priors 年终节目：2027 年的 RSI、生物、机器人与网络安全",
+          "summary": "节目开场就抛出一个判断：99% 的人不会因为 AI 受到根本影响，而 1% 会被极大加速，两者之间的差距只会拉大；随后话题转向数学、递归自我改进、生物、机器人与安全。",
+          "ctx": "12 月 17 日发布，主持人与嘉宾的年度展望。",
+          "quote": "",
+          "quoteZh": "",
+          "weight": 2,
+          "takeaways": [
+            "开场观点：AI 是「个体的胜利」，但前提是主动选择进入（select in），不会自动发生。",
+            "他们把 AI 参与数学的进展视为范式信号：许多年甚至一个世纪的进展，可能在一个月内完成。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "典型事实",
+      "items": [
+        {
+          "id": "i1",
+          "kind": "fact",
+          "who": "OpenAI",
+          "tag": "前沿访问",
+          "url": "https://openai.com/index/voyager/",
+          "sourceLabel": "OpenAI 官方公告",
+          "title": "OpenAI 推出 Voyager：让企业与研究者提前用上「下一批跃升」",
+          "summary": "OpenAI 介绍 Voyager 计划：给公司和研究者提前访问下一代能力的通道，用来解决长期难题；页面展示的一段视频由 GPT-Ada 从单一提示生成，并提到其在复杂芯片设计上的表现。",
+          "ctx": "12 月 21 日发布，与「Animating worlds」的动画展示配套。",
+          "quote": "A new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+          "quoteZh": "一个新计划，让公司与研究者获得下一批重大 AI 能力，去解决长期悬而未决的问题、取得此前不可能的结果。",
+          "gist": "Voyager 把「最强模型先给谁用」做成了制度化通道：不是等通用发布，而是挑合作方先试。这也让外部更难判断前沿能力的真实水平——能看到的评测，可能已经是几代之前的模型。",
+          "weight": 2,
+          "verification": "官方公告，细节与基准未逐段核实"
+        }
+      ]
+    }
+  ],
+  "question": "假期结束前，你会把哪件小东西真正做完？"
+}
