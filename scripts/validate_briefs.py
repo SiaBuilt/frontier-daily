@@ -43,6 +43,13 @@ def validate(day):
             assert isinstance(item.get('quoteZh'), str) and item['quoteZh'].strip(), 'quote needs translation'
             if not voice:
                 assert item.get('gist'), 'non-voice quote needs gist'
+        if voice and 'focus' in item:
+            focus = item['focus']
+            assert isinstance(focus, dict), f"{item['id']}: invalid focus"
+            for lang, field in (('zh', 'quoteZh'), ('en', 'quote')):
+                key = focus.get(lang)
+                assert isinstance(key, str) and key.strip() and item.get(field, '').count(key) == 1, (
+                    f"{item['id']}: focus.{lang} must appear exactly once in {field}")
         if item['weight'] == 1:
             assert not item.get('soWhat'), 'weight 1 must not have soWhat'
     dates = [r['date'] for r in index]
