@@ -26,6 +26,14 @@ def validate_attachment(data):
     if 'image' in data:
         assert text(data['image']) and data['image'].startswith('https://pbs.twimg.com/media/'), 'invalid original photo'
         assert text(data.get('alt')), 'missing photo description'
+    if 'figure' in data:
+        figure = data['figure']
+        assert 'image' in data and isinstance(figure, dict), 'translated figure needs a photo'
+        assert text(figure.get('title')) and text(figure.get('credit')), 'missing figure title or credit'
+        indices = figure.get('sections')
+        assert isinstance(indices, list) and indices, 'missing figure sections'
+        assert all(type(n) is int and 0 <= n < len(data['sections']) for n in indices), 'invalid figure section'
+        assert len(indices) == len(set(indices)), 'duplicate figure section'
 
 
 def validate(day):

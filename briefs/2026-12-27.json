@@ -108,7 +108,7 @@
             "en": "My biggest realization is that verifying the work and clearly defining what done looks like are the most important steps."
           },
           "attachment": {
-            "headline": "展开图里的 35 条 Claude Code 技巧",
+            "headline": "查看文字版和课程链接",
             "sections": [
               {
                 "title": "课程示例",
@@ -190,7 +190,19 @@
             "image": "https://pbs.twimg.com/media/HabT7qea0AAr6zg.jpg",
             "alt": "Peter Yang 的 Claude Code 课程配图，包含五个阶段的 35 条技巧",
             "width": 2400,
-            "height": 3052
+            "height": 3052,
+            "figure": {
+              "title": "Claude Code 的 35 条实用技巧",
+              "subtitle": "从准备项目到自动化，跟着做一款真实应用",
+              "sections": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "credit": "Peter Yang　·　Claude Code 课程配图"
+            }
           }
         },
         {
@@ -210,22 +222,22 @@
             "en": "If it's not a 10, why is it not a 10 and what can we do about it?"
           },
           "attachment": {
-            "headline": "AI 自评 7/10。写代码 9 分，交付只有 5 分。",
+            "headline": "查看文字版和作者后续",
             "sections": [
               {
                 "title": "Foundry 的回答 · 11:10",
                 "lines": [
-                  "7 分，和昨天一样。我们写代码有一流创业公司的速度，交付却像家中型企业。分数是我的主观判断，数字来自今天的记录。"
+                  "和昨天一样，7 分。我们写代码像一流创业公司，交付起来却像一家中型企业。分数是我的主观判断，数字来自今天的记录。"
                 ]
               },
               {
                 "title": "五项评分",
                 "lines": [
                   "9 分　编写与合并代码。今天发起的一次典型改动，在 GBrain 用了 27 分钟合并，在 Bobochang 用了 11 分钟。",
-                  "8 分　成本。平均每合并一次改动约花 9.50 美元，两天前是 72 美元。",
+                  "8 分　成本。每次合并的平均成本从两天前的 72 美元降到约 9.50 美元。",
                   "5 分　交到你手里。GBrain 修复数据丢失问题后，从构建完成到进入稳定版用了 15 小时。",
                   "5 分　做真正重要的事。昨天合并的改动里，四分之三来自 GBrain，多数在修缺陷，你能感受到的很少。",
-                  "5 分　不需要你亲自介入。原因见下文。"
+                  "5 分　独立完成工作的能力。为什么还需要你介入，详见下文。"
                 ]
               },
               {
@@ -275,7 +287,17 @@
             "image": "https://pbs.twimg.com/media/HaaEDNjboAA52QS.jpg",
             "alt": "Foundry 自评截图，包含五项分数、四个问题、三项改动和最后的确认问题",
             "width": 1310,
-            "height": 1874
+            "height": 1874,
+            "figure": {
+              "title": "AI 团队自评　7 / 10",
+              "sections": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "credit": "Garry Tan 分享的 Foundry 对话截图"
+            }
           }
         },
         {
