@@ -677,6 +677,18 @@ h2{font-weight:600!important;letter-spacing:-.03em!important}
 .drawer .who b{color:var(--ink);font-weight:600;font-size:13px}
 .drawer .item .gist{margin:0;font-size:14px;line-height:1.75;color:#3D3835}
 .drawer .item.voice{gap:10px;overflow-wrap:anywhere}
+.voice-attachment{font-size:15px;line-height:1.7;color:#3D3835}
+.voice-attachment summary{cursor:pointer;display:flex;align-items:baseline;gap:9px;font-weight:600;color:var(--ink);padding:3px 0}
+.voice-attachment summary::-webkit-details-marker{display:none}
+.voice-attachment summary::before{content:"";width:7px;height:7px;flex:none;border:solid var(--c);border-width:0 2px 2px 0;transform:translateY(-2px) rotate(-45deg);margin:0 3px}
+.voice-attachment[open] summary::before{transform:translateY(-4px) rotate(45deg)}
+.voice-attachment summary:focus-visible{outline:2px solid var(--cobalt);outline-offset:3px}
+.voice-attachment section{margin:14px 0 0 20px}
+.voice-attachment h5{font-size:15px;margin:0;color:var(--ink)}
+.drawer .item .voice-attachment p{margin-top:5px;font-size:15px;line-height:1.75}
+.voice-attachment footer{display:flex;flex-wrap:wrap;gap:5px 16px;margin:12px 0 0 20px}
+.voice-attachment footer a{text-decoration:underline;text-underline-offset:3px;font-size:14px}
+.voice-attachment img{display:block;max-width:100%;width:560px;height:auto;margin:14px auto 0}
 .drawer .voice-quote{margin:0;display:grid;gap:8px}
 .drawer .voice-quote .en{font-family:var(--f-display);font-size:20px;font-weight:600;line-height:1.4;letter-spacing:-.015em;text-wrap:pretty}
 .drawer .voice-quote .en::before,.drawer .voice-quote .en::after{color:var(--c);font-weight:700}
@@ -889,6 +901,37 @@ var index=[],dates={},view=null,cur=null,full=false,data=null;
     else line.append(text.slice(0,pos),el('strong',null,focus),text.slice(pos+focus.length));
     return line;
   }
+  function attachment(info){
+    var panel=el('details','voice-attachment');
+    panel.append(el('summary',null,info.headline));
+    (info.sections||[]).forEach(function(part){
+      var section=el('section');
+      section.append(el('h5',null,part.title));
+      part.lines.forEach(function(text){section.append(el('p',null,text))});
+      panel.append(section);
+    });
+    var links=el('footer');
+    function link(url,label){
+      var ref=el('a',null,label);
+      ref.href=url;ref.target='_blank';ref.rel='noopener noreferrer';
+      return ref;
+    }
+    (info.links||[]).forEach(function(ref){
+      if(safe(ref.url))links.append(link(ref.url,ref.label+' ↗'));
+    });
+    if(/^https:\/\/pbs\.twimg\.com\/media\//.test(info.image)){
+      links.append(link(info.image,'打开原图 ↗'));
+      var photo=link(info.image),img=el('img');
+      img.alt=info.alt;img.referrerPolicy='no-referrer';
+      img.onerror=function(){photo.remove()};
+      photo.append(img);panel.append(photo);
+      panel.addEventListener('toggle',function(){
+        if(panel.open&&!img.src)img.src=info.image;
+      });
+    }
+    if(links.childElementCount)panel.append(links);
+    return panel;
+  }
   function item(it,sid){var a=el('article','item'),p=SEC[sid]||PAL[0];a.style.setProperty('--c',p[0]);a.style.setProperty('--t',p[1]);
     var kind=sid==='industry'?'fact':(it.kind|| (sid==='x'?'voice':(/播客|podcast|youtube|youtu\.be/i.test((it.sourceLabel||'')+' '+(it.url||''))?'podcast':'article')));
     var voice=kind==='voice';a.classList.add(kind);
@@ -914,6 +957,7 @@ var index=[],dates={},view=null,cur=null,full=false,data=null;
         if(it.title)a.append(el('h4',null,it.title));
         if(it.summary)a.append(el('p','gist',it.summary));
       }
+      if(it.attachment)a.append(attachment(it.attachment));
     }else{
       var meta=el('div','story-meta');meta.append(el('span','story-type',kind==='podcast'?'PODCAST':kind==='article'?'长文':'事实 / 报道'));
       if(kind==='podcast')meta.append(el('span',null,it.program||it.sourceLabel||''));a.append(meta);

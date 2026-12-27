@@ -8,6 +8,26 @@ from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 
+def validate_attachment(data):
+    def text(value):
+        return isinstance(value, str) and value.strip()
+
+    assert isinstance(data, dict) and text(data.get('headline')), 'missing attachment headline'
+    assert isinstance(data.get('sections'), list), 'invalid attachment sections'
+    for section in data['sections']:
+        assert isinstance(section, dict) and text(section.get('title')), 'missing attachment title'
+        lines = section.get('lines')
+        assert isinstance(lines, list) and lines and all(map(text, lines)), 'invalid attachment lines'
+    assert isinstance(data.get('links'), list) and data['links'], 'attachment needs sources'
+    for link in data['links']:
+        assert isinstance(link, dict) and text(link.get('label')) and text(link.get('url')), 'invalid attachment link'
+        url = urlparse(link['url'])
+        assert url.scheme == 'https' and url.netloc, 'invalid attachment source'
+    if 'image' in data:
+        assert text(data['image']) and data['image'].startswith('https://pbs.twimg.com/media/'), 'invalid original photo'
+        assert text(data.get('alt')), 'missing photo description'
+
+
 def validate(day):
     date.fromisoformat(day)
     data = json.loads((ROOT / 'briefs' / f'{day}.json').read_text())
@@ -50,6 +70,8 @@ def validate(day):
                 key = focus.get(lang)
                 assert isinstance(key, str) and key.strip() and item.get(field, '').count(key) == 1, (
                     f"{item['id']}: focus.{lang} must appear exactly once in {field}")
+        if voice and 'attachment' in item:
+            validate_attachment(item['attachment'])
         if item['weight'] == 1:
             assert not item.get('soWhat'), 'weight 1 must not have soWhat'
     dates = [r['date'] for r in index]
