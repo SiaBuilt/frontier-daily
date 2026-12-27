@@ -692,10 +692,31 @@ h2{font-weight:600!important;letter-spacing:-.03em!important}
 .photo-tools button{font:500 14px/1.5 var(--f-sans);color:#554f48;padding:5px 14px;border:0;background:none;border-radius:6px;cursor:pointer}
 .photo-tools button[aria-pressed=true]{background:var(--paper);color:var(--ink);box-shadow:0 1px 3px #14111014}
 .photo-tools button:focus-visible{outline:2px solid var(--cobalt)}
+.voice-photo{position:relative;display:block;cursor:zoom-in;margin:2px 0;border-radius:9px;overflow:hidden;text-decoration:none}
 .voice-photo[hidden]{display:none}
-.voice-photo{display:block;cursor:zoom-in;margin:2px 0}
-.voice-photo img{display:block;width:100%;height:auto;border-radius:8px}
-.voice-photo:focus-visible{outline:2px solid var(--cobalt);outline-offset:3px}
+.voice-photo img{display:block;width:100%;height:clamp(152px,24vh,212px);object-fit:cover;object-position:center top;margin:0;border-radius:0}
+.voice-photo.landscape img{object-position:center}
+.voice-photo:not(.landscape):has(img)::before{content:"";position:absolute;inset:auto 0 0;height:48px;background:linear-gradient(transparent,#fafaf8 96%);pointer-events:none}
+.voice-photo:has(img)::after{content:"查看大图";position:absolute;bottom:10px;right:10px;padding:5px 11px;color:#fff;background:#161616cf;border-radius:18px;font:500 13px/1.6 system-ui,sans-serif}
+.voice-photo:has(img):hover::after{background:#141110}
+.voice-photo:focus-visible,.photo-dialog button:focus-visible{outline:2px solid #2F55B5;outline-offset:2px}
+html:has(.photo-dialog[open]){overflow:hidden}
+.photo-dialog{width:min(900px,94vw);max-width:none;max-height:92vh;max-height:92dvh;overflow:hidden;border:0;border-radius:12px;padding:0;margin:auto;background:#f9f8f5;color:#201c18;box-shadow:0 18px 70px #0003}
+.photo-dialog[open]{display:flex;flex-direction:column}
+.photo-dialog::backdrop{background:rgba(16,14,12,.78)}
+.photo-header{display:flex;align-items:center;gap:10px;padding:6px 12px 6px 18px;flex:none}
+.photo-header b{font-size:15px;margin-right:auto}
+.photo-dialog button{color:inherit;cursor:pointer;font:500 14px/1.4 system-ui,sans-serif;border:0;background:transparent;padding:8px;min-width:38px;min-height:38px;border-radius:6px}
+.photo-dialog button:hover{background:#e8e6e1}
+.photo-dialog .photo-close{font-size:24px;line-height:1;padding:4px}
+.photo-scroll{min-height:0;overflow:auto;overscroll-behavior:contain}
+.photo-scroll img{display:block;width:100%;height:auto;max-width:none;margin:0;border-radius:0;cursor:zoom-in}
+.photo-scroll.zoomed img{width:180%;cursor:zoom-out}
+@media(max-width:700px){
+  .voice-photo img{height:clamp(144px,39vw,172px)}
+  .photo-dialog{width:100%;max-height:100vh;max-height:100dvh;border-radius:0}
+  .photo-header{padding-top:max(6px,env(safe-area-inset-top))}
+}
 .drawer .voice-quote{margin:0;display:grid;gap:8px}
 .drawer .voice-quote .en{font-family:var(--f-display);font-size:20px;font-weight:600;line-height:1.4;letter-spacing:-.015em;text-wrap:pretty}
 .drawer .voice-quote .en::before,.drawer .voice-quote .en::after{color:var(--c);font-weight:700}
@@ -860,6 +881,50 @@ html{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
   }
 })();
 </script>
+<dialog class="photo-dialog" aria-label="查看大图">
+  <div class="photo-header"><b>配图</b><button type="button" aria-pressed="false">放大</button><button type="button" class="photo-close" aria-label="关闭大图" autofocus>×</button></div>
+  <div class="photo-scroll" tabindex="0"><img alt="" referrerpolicy="no-referrer"></div>
+</dialog>
+<script>
+(function(){
+  const dialog=document.querySelector('.photo-dialog');
+  const viewport=dialog.querySelector('.photo-scroll'),image=viewport.querySelector('img');
+  const zoom=dialog.querySelector('[aria-pressed]');
+  function setZoom(on){
+    viewport.classList.toggle('zoomed',on);
+    zoom.textContent=on?'还原':'放大';
+    zoom.setAttribute('aria-pressed',String(on));
+  }
+  function toggleZoom(event){
+    const rect=viewport.getBoundingClientRect();
+    const x=event.target===image?event.clientX-rect.left:viewport.clientWidth/2;
+    const y=event.target===image?event.clientY-rect.top:viewport.clientHeight/2;
+    const ratioX=(viewport.scrollLeft+x)/image.clientWidth;
+    const ratioY=(viewport.scrollTop+y)/image.clientHeight;
+    setZoom(!viewport.classList.contains('zoomed'));
+    viewport.scrollLeft=ratioX*image.clientWidth-x;
+    viewport.scrollTop=ratioY*image.clientHeight-y;
+  }
+  document.addEventListener('click',function(e){
+    const preview=e.target.closest('.voice-photo');
+    if(!preview||e.ctrlKey||e.metaKey||e.altKey||e.shiftKey||!dialog.showModal)return;
+    const thumbnail=preview.querySelector('img');
+    if(!thumbnail)return;
+    e.preventDefault();
+    dialog.querySelector('b').textContent=preview.dataset.label||'原图';
+    image.alt=thumbnail.alt;
+    image.src=thumbnail.currentSrc||thumbnail.src;
+    setZoom(false);
+    dialog.showModal();
+    viewport.scrollTo(0,0);
+  });
+  zoom.onclick=image.onclick=toggleZoom;
+  dialog.querySelector('.photo-close').onclick=()=>dialog.close();
+  dialog.addEventListener('click',function(e){if(e.target===dialog)dialog.close()});
+  dialog.addEventListener('keydown',function(e){e.stopPropagation()});
+  dialog.addEventListener('close',function(){image.removeAttribute('src')});
+})();
+</script>
 <script src="translated-figure.js"></script>
 <script>
 (function(){
@@ -911,6 +976,7 @@ var index=[],dates={},view=null,cur=null,full=false,data=null;
   }
   var figureUrls=[];
   function releaseFigures(){
+    var openPhoto=document.querySelector('.photo-dialog[open]');if(openPhoto)openPhoto.close();
     figureUrls.forEach(function(url){URL.revokeObjectURL(url)});
     figureUrls=[];
   }
@@ -923,7 +989,7 @@ var index=[],dates={},view=null,cur=null,full=false,data=null;
     zh.type=raw.type='button';
     tools.append(zh,raw);
     var graphic=el('a','voice-photo'),img=el('img');
-    graphic.target='_blank';graphic.rel='noopener';graphic.title='打开高清中文图';
+    graphic.target='_blank';graphic.rel='noopener';graphic.title='查看完整中文图';graphic.dataset.label='中文图';graphic.setAttribute('aria-haspopup','dialog');
     img.alt=info.figure.title+'，完整文字版在下方';img.width=canvas.width;img.height=canvas.height;
     graphic.append(img);
     function showChinese(on){
@@ -961,13 +1027,14 @@ var index=[],dates={},view=null,cur=null,full=false,data=null;
     });
     if(/^https:\/\/pbs\.twimg\.com\/media\//.test(info.image)){
       var photo=link(info.image.split('?')[0]+'?name=orig'),img=el('img');
-      photo.className='voice-photo';
+      photo.className='voice-photo'+(info.width>info.height?' landscape':'');photo.setAttribute('aria-haspopup','dialog');
       photo.title='打开完整原图';
       img.alt=info.alt;img.referrerPolicy='no-referrer';img.loading='lazy';
       if(info.width&&info.height){img.width=info.width;img.height=info.height}
       img.onerror=function(){
         if(img.src!==info.image){photo.href=info.image;img.src=info.image;return}
         if(postUrl)photo.href=postUrl;
+        photo.removeAttribute('aria-haspopup');
         photo.textContent='查看原帖配图 ↗';
       };
       img.src=photo.href;
