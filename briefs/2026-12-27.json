@@ -57,13 +57,14 @@
           "sourceLabel": "X @petergyang",
           "title": "35 条 Claude Code 技巧，他最大的体会是「先定义什么叫完成」",
           "summary": "他汇总了自己免费 Claude Code 视频课的 35 条技巧，说最大的领悟是：验证成果、清楚定义「做完是什么样」是最重要的一步，能省掉没完没了的提示。",
-          "quote": "Here are all 35 tips from my free Claude Code video course.\n\nMy biggest realization is that verifying the work and clearly defining what done looks like are the most important steps. They'll save you from endless prompting.",
-          "quoteZh": "我把免费 Claude Code 视频课里的 35 条技巧都整理出来了。\n我最大的体会是，检查成果、说清楚怎样才算做完，这两步最重要。做好这两步，就不用反复写提示词了。",
+          "quote": "Here are all 35 tips from my free Claude Code video course.\n\nMy biggest realization is that verifying the work and clearly defining what done looks like are the most important steps. They'll save you from endless prompting.\n\n📌 Watch me use all 35 tips to build a real app in my free 30-minute course here:",
+          "quoteZh": "我把免费 Claude Code 视频课里的 35 条技巧都整理出来了。\n我最大的体会是，检查成果、说清楚怎样才算做完，这两步最重要。做好这两步，就不用反复写提示词了。\n📌 在这节 30 分钟的免费课里，你可以看我用上这 35 条技巧，做出一个真正能用的应用。",
           "weight": 2,
           "focus": {
             "zh": "我最大的体会是，检查成果、说清楚怎样才算做完，这两步最重要。",
             "en": "My biggest realization is that verifying the work and clearly defining what done looks like are the most important steps."
-          }
+          },
+          "originalLinkLabel": "看课程"
         },
         {
           "id": "x4",
@@ -74,13 +75,21 @@
           "sourceLabel": "X @garrytan",
           "title": "让 AI 团队给自己的协作打分，再问离满分还差什么",
           "summary": "Garry Tan 分享了一段提示词，让多个 AI 助手一起评估协作效率，给出分数、扣分原因和改进办法。",
-          "quote": "Simple prompt for your agent swarm:\n\nRate our swarm on a scale of 1 to 10, 10 being the best/fastest startup in the world and 0 being the most bureaucratic big tech co with tens of thousands of employees that can't do anything right. \n\nIf it's not a 10, why is it not a 10 and what can we do about it?",
-          "quoteZh": "试试把这段简单的提示词发给你的 AI 团队。\n从 1 到 10 分，给我们团队打个分。10 分是全世界最出色、行动最快的创业公司。0 分是那种官僚作风最严重的科技巨头，有几万名员工，却什么事都做不好。\n如果没拿到 10 分，差在哪儿？怎么改？",
+          "quote": "Simple prompt for your agent swarm:\n\nRate our swarm on a scale of 1 to 10, 10 being the best/fastest startup in the world and 0 being the most bureaucratic big tech co with tens of thousands of employees that can't do anything right. \n\nIf it's not a 10, why is it not a 10 and what can we do about it?\n\nHere's what mine just said",
+          "quoteZh": "试试把这段简单的提示词发给你的 AI 团队。\n从 1 到 10 分，给我们团队打个分。10 分是全世界最出色、行动最快的创业公司。0 分是那种官僚作风最严重的科技巨头，有几万名员工，却什么事都做不好。\n如果没拿到 10 分，差在哪儿？怎么改？\n这是我的 AI 团队刚给出的回答。",
           "weight": 2,
           "focus": {
             "zh": "如果没拿到 10 分，差在哪儿？怎么改？",
             "en": "If it's not a 10, why is it not a 10 and what can we do about it?"
-          }
+          },
+          "ctx": "他让 AI 团队给自己的表现打分，满分 10 分。",
+          "followUp": {
+            "kind": "author",
+            "source": "Garry Tan",
+            "url": "https://x.com/garrytan/status/2136540637625475343",
+            "text": "提示得当，AI 团队确实能自己纠错。"
+          },
+          "originalLinkLabel": "看原帖"
         },
         {
           "id": "x5",
@@ -112,8 +121,8 @@
           "quoteZh": "圣诞快乐 🎄\n出去跑了个步，又一次被旧金山的美震撼了。同样让我吃惊的，还有圣诞节当天路上自动驾驶汽车和普通汽车的比例。我喜欢这样的未来。",
           "weight": 1,
           "focus": {
-            "zh": "同样让我吃惊的，还有圣诞节当天路上自动驾驶汽车和普通汽车的比例。",
-            "en": "And by the ratio of self-driving cars to normal ones on Christmas Day."
+            "en": "I love the future.",
+            "zh": "我喜欢这样的未来。"
           }
         },
         {
@@ -127,7 +136,11 @@
           "summary": "她连发几条，展示用 Pomelo 给网站快速做视觉改版的成果——「几秒就重新设计了一版」，并说 Merry Christmas。",
           "quote": "Quickly redesigned this in Pomelo! Merry Christmas 🎄",
           "quoteZh": "我用 Pomelo 很快就给这个网页换了个样子！圣诞快乐 🎄",
-          "weight": 1
+          "weight": 1,
+          "focus": {
+            "en": "Quickly redesigned this in Pomelo!",
+            "zh": "我用 Pomelo 很快就给这个网页换了个样子！"
+          }
         },
         {
           "id": "x8",
