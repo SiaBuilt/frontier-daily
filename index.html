@@ -677,28 +677,16 @@ h2{font-weight:600!important;letter-spacing:-.03em!important}
 .drawer .who b{color:var(--ink);font-weight:600;font-size:13px}
 .drawer .item .gist{margin:0;font-size:14px;line-height:1.75;color:#3D3835}
 .drawer .item.voice{gap:10px;overflow-wrap:anywhere}
-.voice-attachment{font-size:15px;line-height:1.7;color:#3D3835}
-.voice-attachment summary{cursor:pointer;display:flex;align-items:baseline;gap:9px;font-weight:600;color:var(--ink);padding:3px 0}
-.voice-attachment summary::-webkit-details-marker{display:none}
-.voice-attachment summary::before{content:"";width:7px;height:7px;flex:none;border:solid var(--c);border-width:0 2px 2px 0;transform:translateY(-2px) rotate(-45deg);margin:0 3px}
-.voice-attachment[open] summary::before{transform:translateY(-4px) rotate(45deg)}
-.voice-attachment summary:focus-visible{outline:2px solid var(--cobalt);outline-offset:3px}
-.voice-attachment section{margin:14px 0 0 20px}
-.voice-attachment h5{font-size:15px;margin:0;color:var(--ink)}
-.drawer .item .voice-attachment p{margin-top:5px;font-size:15px;line-height:1.75}
-.voice-attachment footer{display:flex;flex-wrap:wrap;gap:5px 16px;margin:12px 0 0 20px}
-.voice-attachment footer a{text-decoration:underline;text-underline-offset:3px;font-size:14px}
-.photo-tools{display:flex;align-items:center;gap:3px;align-self:flex-start;padding:3px;background:#dedbd5;border-radius:9px}
-.photo-tools button{font:500 14px/1.5 var(--f-sans);color:#554f48;padding:5px 14px;border:0;background:none;border-radius:6px;cursor:pointer}
-.photo-tools button[aria-pressed=true]{background:var(--paper);color:var(--ink);box-shadow:0 1px 3px #14111014}
-.photo-tools button:focus-visible{outline:2px solid var(--cobalt)}
-.voice-photo{position:relative;display:block;cursor:zoom-in;margin:2px 0;border-radius:9px;overflow:hidden;text-decoration:none}
+.voice-photo{display:block;position:relative;align-self:flex-start;cursor:zoom-in;width:88px;height:60px;border-radius:6px;overflow:hidden;box-shadow:0 0 0 1px #19141020}
 .voice-photo[hidden]{display:none}
-.voice-photo img{display:block;width:100%;height:clamp(152px,24vh,212px);object-fit:cover;object-position:center top;margin:0;border-radius:0}
+.voice-photo img{width:100%;height:100%;display:block;object-fit:cover;object-position:top center;margin:0;border-radius:0}
 .voice-photo.landscape img{object-position:center}
-.voice-photo:not(.landscape):has(img)::before{content:"";position:absolute;inset:auto 0 0;height:48px;background:linear-gradient(transparent,#fafaf8 96%);pointer-events:none}
-.voice-photo:has(img)::after{content:"查看大图";position:absolute;bottom:10px;right:10px;padding:5px 11px;color:#fff;background:#161616cf;border-radius:18px;font:500 13px/1.6 system-ui,sans-serif}
-.voice-photo:has(img):hover::after{background:#141110}
+.voice-photo::after{content:"";position:absolute;right:4px;bottom:4px;width:18px;height:18px;border-radius:5px;background:#191715ba url("data:image/svg+xml,%3Csvg viewBox='0 0 16 16' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='white' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 2h5v5M14 2L9 7M7 14H2V9m0 5 5-5'/%3E%3C/svg%3E") center/12px no-repeat}
+.voice-photo:hover{box-shadow:0 0 0 1px #e8642c}
+.photo-tools{display:flex;gap:2px;margin-right:auto;background:#eae7e1;border-radius:8px;padding:2px}
+.photo-tools[hidden],.photo-header b[hidden]{display:none}
+.photo-dialog .photo-tools button{padding:5px 10px;min-height:32px}
+.photo-dialog .photo-tools button[aria-pressed=true]{background:#fff;box-shadow:0 1px 3px #0002}
 .voice-photo:focus-visible,.photo-dialog button:focus-visible{outline:2px solid #2F55B5;outline-offset:2px}
 html:has(.photo-dialog[open]){overflow:hidden}
 .photo-dialog{width:min(900px,94vw);max-width:none;max-height:92vh;max-height:92dvh;overflow:hidden;border:0;border-radius:12px;padding:0;margin:auto;background:#f9f8f5;color:#201c18;box-shadow:0 18px 70px #0003}
@@ -713,7 +701,7 @@ html:has(.photo-dialog[open]){overflow:hidden}
 .photo-scroll img{display:block;width:100%;height:auto;max-width:none;margin:0;border-radius:0;cursor:zoom-in}
 .photo-scroll.zoomed img{width:180%;cursor:zoom-out}
 @media(max-width:700px){
-  .voice-photo img{height:clamp(144px,39vw,172px)}
+  .voice-photo{width:76px;height:54px}
   .photo-dialog{width:100%;max-height:100vh;max-height:100dvh;border-radius:0}
   .photo-header{padding-top:max(6px,env(safe-area-inset-top))}
 }
@@ -882,14 +870,35 @@ html{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
 })();
 </script>
 <dialog class="photo-dialog" aria-label="查看大图">
-  <div class="photo-header"><b>配图</b><button type="button" aria-pressed="false">放大</button><button type="button" class="photo-close" aria-label="关闭大图" autofocus>×</button></div>
+  <div class="photo-header">
+    <b>原图</b>
+    <div class="photo-tools" role="group" aria-label="配图语言" hidden>
+      <button type="button" aria-pressed="true">中文图</button>
+      <button type="button" aria-pressed="false">原图</button>
+    </div>
+    <button type="button" class="photo-zoom" aria-pressed="false">放大</button><button type="button" class="photo-close" aria-label="关闭大图" autofocus>×</button></div>
   <div class="photo-scroll" tabindex="0"><img alt="" referrerpolicy="no-referrer"></div>
 </dialog>
 <script>
 (function(){
   const dialog=document.querySelector('.photo-dialog');
   const viewport=dialog.querySelector('.photo-scroll'),image=viewport.querySelector('img');
-  const zoom=dialog.querySelector('[aria-pressed]');
+  const zoom=dialog.querySelector('.photo-zoom');
+  const tools=dialog.querySelector('.photo-tools');
+  const [zh,raw]=tools.querySelectorAll('button');
+  let active=null;
+  function showPhoto(chinese){
+    const thumb=active.querySelector('img');
+    const translated=chinese&&!!active.dataset.zh;
+    zh.setAttribute('aria-pressed',String(translated));
+    raw.setAttribute('aria-pressed',String(!translated));
+    image.alt=translated?active.dataset.title:thumb.alt;
+    image.src=translated?active.dataset.zh:active.href;
+    setZoom(false);
+    viewport.scrollTo(0,0);
+  }
+  zh.onclick=()=>showPhoto(true);
+  raw.onclick=()=>showPhoto(false);
   function setZoom(on){
     viewport.classList.toggle('zoomed',on);
     zoom.textContent=on?'还原':'放大';
@@ -911,10 +920,10 @@ html{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
     const thumbnail=preview.querySelector('img');
     if(!thumbnail)return;
     e.preventDefault();
-    dialog.querySelector('b').textContent=preview.dataset.label||'原图';
-    image.alt=thumbnail.alt;
-    image.src=thumbnail.currentSrc||thumbnail.src;
-    setZoom(false);
+    active=preview;
+    tools.hidden=!active.dataset.zh;
+    dialog.querySelector('b').hidden=!tools.hidden;
+    showPhoto(true);
     dialog.showModal();
     viewport.scrollTo(0,0);
   });
@@ -922,7 +931,7 @@ html{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
   dialog.querySelector('.photo-close').onclick=()=>dialog.close();
   dialog.addEventListener('click',function(e){if(e.target===dialog)dialog.close()});
   dialog.addEventListener('keydown',function(e){e.stopPropagation()});
-  dialog.addEventListener('close',function(){image.removeAttribute('src')});
+  dialog.addEventListener('close',function(){active=null;image.removeAttribute('src')});
 })();
 </script>
 <script src="translated-figure.js"></script>
@@ -980,72 +989,35 @@ var index=[],dates={},view=null,cur=null,full=false,data=null;
     figureUrls.forEach(function(url){URL.revokeObjectURL(url)});
     figureUrls=[];
   }
-  function photoChoices(info,original){
-    var canvas;
-    try{canvas=translatedFigure(info)}catch(error){console.warn("Figure unavailable",error);return}
-    if(!canvas)return;
-    var tools=el('div','photo-tools'),zh=el('button',null,'中文图'),raw=el('button',null,'原图');
-    tools.setAttribute('role','group');tools.setAttribute('aria-label','配图语言');
-    zh.type=raw.type='button';
-    tools.append(zh,raw);
-    var graphic=el('a','voice-photo'),img=el('img');
-    graphic.target='_blank';graphic.rel='noopener';graphic.title='查看完整中文图';graphic.dataset.label='中文图';graphic.setAttribute('aria-haspopup','dialog');
-    img.alt=info.figure.title;img.width=canvas.width;img.height=canvas.height;
-    graphic.append(img);
-    function showChinese(on){
-      original.hidden=on;graphic.hidden=!on;
-      zh.setAttribute('aria-pressed',String(on));raw.setAttribute('aria-pressed',String(!on));
+  function photoPreview(info){
+    var photo=el('a','voice-photo'+(info.width>info.height?' landscape':''));
+    var img=el('img');
+    photo.href=info.image.split('?')[0]+'?name=orig';
+    photo.target='_blank';photo.rel='noopener noreferrer';
+    photo.setAttribute('aria-haspopup','dialog');
+    photo.setAttribute('aria-label','查看大图 · '+info.alt);
+    img.alt=info.alt;img.referrerPolicy='no-referrer';img.loading='lazy';
+    img.onerror=function(){
+      if(img.src!==info.image){photo.href=info.image;img.src=info.image;return}
+      photo.hidden=true;
+    };
+    img.src=photo.href;
+    photo.append(img);
+    if(info.figure&&typeof translatedFigure==='function'){
+      try{
+        var canvas=translatedFigure(info);
+        if(canvas)canvas.toBlob(function(blob){
+          if(!blob||!photo.isConnected)return;
+          var url=URL.createObjectURL(blob);
+          figureUrls.push(url);
+          photo.dataset.zh=url;
+          photo.dataset.title=info.figure.title;
+          img.src=url;
+          photo.hidden=false;
+        },'image/png');
+      }catch(error){console.warn('Figure unavailable',error)}
     }
-    zh.onclick=function(){showChinese(true)};
-    raw.onclick=function(){showChinese(false)};
-    canvas.toBlob(function(blob){
-      if(!blob||!original.isConnected)return;
-      var url=URL.createObjectURL(blob);
-      figureUrls.push(url);
-      img.src=graphic.href=url;
-      original.before(tools,graphic);
-      showChinese(true);
-    },'image/png');
-  }
-  function attachment(info){
-    function link(url,label){
-      var ref=el('a',null,label);
-      ref.href=url;ref.target='_blank';ref.rel='noopener noreferrer';
-      return ref;
-    }
-    if(/^https:\/\/pbs\.twimg\.com\/media\//.test(info.image)){
-      var content=document.createDocumentFragment();
-      var photo=link(info.image.split('?')[0]+'?name=orig'),img=el('img');
-      photo.className='voice-photo'+(info.width>info.height?' landscape':'');photo.setAttribute('aria-haspopup','dialog');
-      photo.title='打开完整原图';
-      img.alt=info.alt;img.referrerPolicy='no-referrer';img.loading='lazy';
-      if(info.width&&info.height){img.width=info.width;img.height=info.height}
-      img.onerror=function(){
-        if(img.src!==info.image){photo.href=info.image;img.src=info.image;return}
-        photo.removeAttribute('href');
-        photo.removeAttribute('aria-haspopup');
-        photo.removeAttribute('title');
-        photo.textContent='图片加载失败，可点右上角账号查看原帖。';
-      };
-      img.src=photo.href;
-      photo.append(img);content.append(photo);
-      if(info.figure&&typeof translatedFigure==='function')photoChoices(info,photo);
-      return content;
-    }
-    var panel=el('details','voice-attachment');
-    panel.append(el('summary',null,info.headline));
-    (info.sections||[]).forEach(function(part){
-      var section=el('section');
-      section.append(el('h5',null,part.title));
-      part.lines.forEach(function(text){section.append(el('p',null,text))});
-      panel.append(section);
-    });
-    var links=el('footer');
-    (info.links||[]).forEach(function(ref){
-      if(safe(ref.url))links.append(link(ref.url,ref.label+' ↗'));
-    });
-    if(links.childElementCount)panel.append(links);
-    return panel;
+    return photo;
   }
   function item(it,sid){var a=el('article','item'),p=SEC[sid]||PAL[0];a.style.setProperty('--c',p[0]);a.style.setProperty('--t',p[1]);
     var kind=sid==='industry'?'fact':(it.kind|| (sid==='x'?'voice':(/播客|podcast|youtube|youtu\.be/i.test((it.sourceLabel||'')+' '+(it.url||''))?'podcast':'article')));
@@ -1072,7 +1044,7 @@ var index=[],dates={},view=null,cur=null,full=false,data=null;
         if(it.title)a.append(el('h4',null,it.title));
         if(it.summary)a.append(el('p','gist',it.summary));
       }
-      if(it.attachment)a.append(attachment(it.attachment));
+      if(it.attachment&&/^https:\/\/pbs\.twimg\.com\/media\//.test(it.attachment.image))a.append(photoPreview(it.attachment));
     }else{
       var meta=el('div','story-meta');meta.append(el('span','story-type',kind==='podcast'?'PODCAST':kind==='article'?'长文':'事实 / 报道'));
       if(kind==='podcast')meta.append(el('span',null,it.program||it.sourceLabel||''));a.append(meta);
