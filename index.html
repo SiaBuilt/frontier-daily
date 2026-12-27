@@ -677,8 +677,6 @@ h2{font-weight:600!important;letter-spacing:-.03em!important}
 .drawer .who b{color:var(--ink);font-weight:600;font-size:13px}
 .drawer .item .gist{margin:0;font-size:14px;line-height:1.75;color:#3D3835}
 .drawer .item.voice{gap:10px;overflow-wrap:anywhere}
-.drawer .item .voice-context{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:baseline;color:#3D3835;font-size:15px;line-height:1.7;text-wrap:balance}
-.drawer .voice-context b{font-size:14px;font-weight:600;color:var(--ink)}
 .drawer .voice-quote{margin:0;display:grid;gap:8px}
 .drawer .voice-quote .en{font-family:var(--f-display);font-size:20px;font-weight:600;line-height:1.4;letter-spacing:-.015em;text-wrap:pretty}
 .drawer .voice-quote .en::before,.drawer .voice-quote .en::after{color:var(--c);font-weight:700}
@@ -686,10 +684,6 @@ h2{font-weight:600!important;letter-spacing:-.03em!important}
 .drawer .voice-quote .en::after{content:"”"}
 .drawer .voice-quote .zh{font-size:16px;line-height:1.75;white-space:pre-line;text-wrap:pretty;color:#3D3835}
 .drawer .voice-quote .zh strong{color:var(--ink);font-weight:600}
-.drawer .voice-quote .zh .src{font-size:14px;letter-spacing:0;white-space:nowrap;color:#574F49;text-decoration:underline;text-underline-offset:3px}
-.drawer .item .voice-followup{border-left:2px solid var(--c);padding-left:12px;color:#3D3835;font-size:15px;line-height:1.7}
-.drawer .voice-followup a{font-size:14px;font-weight:600;color:var(--ink);margin-right:10px}
-.drawer .voice-followup a:hover{text-decoration:underline}
 @media (max-width:700px){.dnn{display:none}.drawer .voice-quote .en{font-size:18px}}
 /* drawer v5: who line with face and role; context lead; pulse back in the top bar */
 .drawer .who{display:flex;align-items:center;gap:10px;flex-wrap:nowrap}
@@ -909,35 +903,16 @@ var index=[],dates={},view=null,cur=null,full=false,data=null;
       if(pp){var im=el('img');im.src=pp.img;im.alt='';av.append(im)}else av.textContent=nm.slice(0,1);
       var nb=el('span','nb');nb.append(el('b',null,nm));if(role)nb.append(el('span','role',role));w.append(av,nb);
       var l=source(it.sourceLabel||'原文');if(l)w.append(l);a.append(w);
-      if(it.ctx){
-        var context=el('p','voice-context');
-        context.append(el('b',null,'背景'),el('span',null,it.ctx));
-        a.append(context);
-      }
       if(it.quote){
         var q=el('blockquote','voice-quote'),focus=it.focus||{};
         var en=el('div','en',focus.en&&it.quote.includes(focus.en)?focus.en:it.quote);
         en.lang='en';
         q.append(en);
-        if(it.quoteZh){
-          var zh=translation(it.quoteZh,focus.zh);
-          if(it.originalLinkLabel&&u)zh.append(' ',source(it.originalLinkLabel));
-          q.append(zh);
-        }
+        if(it.quoteZh)q.append(translation(it.quoteZh,focus.zh));
         a.append(q);
       }else{
         if(it.title)a.append(el('h4',null,it.title));
         if(it.summary)a.append(el('p','gist',it.summary));
-      }
-      var follow=it.followUp;
-      if(follow&&follow.text&&follow.source&&safe(follow.url)&&follow.url!==u){
-        var label={author:'作者补充',reply:'热评',impact:'影响'}[follow.kind];
-        if(typeof label==='string'){
-          var note=el('p','voice-followup');
-          var ref=el('a',null,label+(follow.kind==='author'?'':' · '+follow.source)+' ↗');
-          ref.href=follow.url;ref.target='_blank';ref.rel='noopener';
-          note.append(ref,document.createTextNode(follow.text));a.append(note);
-        }
       }
     }else{
       var meta=el('div','story-meta');meta.append(el('span','story-type',kind==='podcast'?'PODCAST':kind==='article'?'长文':'事实 / 报道'));

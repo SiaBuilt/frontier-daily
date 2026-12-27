@@ -50,15 +50,6 @@ def validate(day):
                 key = focus.get(lang)
                 assert isinstance(key, str) and key.strip() and item.get(field, '').count(key) == 1, (
                     f"{item['id']}: focus.{lang} must appear exactly once in {field}")
-        if voice and 'followUp' in item:
-            follow = item['followUp']
-            assert isinstance(follow, dict) and follow.get('kind') in ('author', 'reply', 'impact'), (
-                f"{item['id']}: invalid followUp kind")
-            for key in ('text', 'source', 'url'):
-                assert isinstance(follow.get(key), str) and follow[key].strip(), f"{item['id']}: missing followUp.{key}"
-            ref = urlparse(follow['url'])
-            assert ref.scheme in ('https', 'http') and ref.netloc and ref != url, (
-                f"{item['id']}: followUp needs a separate source URL")
         if item['weight'] == 1:
             assert not item.get('soWhat'), 'weight 1 must not have soWhat'
     dates = [r['date'] for r in index]
