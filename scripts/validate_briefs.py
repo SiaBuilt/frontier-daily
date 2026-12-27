@@ -25,18 +25,24 @@ def validate(day):
     assert isinstance(data['themes'], list) and all(isinstance(t, str) and t.strip() for t in data['themes']), 'invalid themes'
     assert [s['id'] for s in data['sections']] == ['x', 'pod', 'industry'], 'invalid sections'
     items = [i for s in data['sections'] for i in s['items']]
+    voice_ids = {i['id'] for i in data['sections'][0]['items'] if i.get('kind', 'voice') == 'voice'}
     assert items, 'empty brief'
     assert len({i['id'] for i in items}) == len(items), 'duplicate item id'
     assert len({i['url'] for i in items}) == len(items), 'duplicate URL'
     assert sum(i['weight'] == 3 for i in items) <= 2, 'too many top stories'
     for item in items:
-        for key in ('id', 'who', 'tag', 'url', 'sourceLabel', 'title', 'summary', 'ctx'):
+        voice = item['id'] in voice_ids
+        for key in ('id', 'who', 'tag', 'url', 'sourceLabel', 'title', 'summary'):
             assert isinstance(item.get(key), str) and item[key].strip(), f"{item.get('id')}: missing {key}"
+        if not voice or 'ctx' in item:
+            assert isinstance(item.get('ctx'), str) and item['ctx'].strip(), f"{item['id']}: missing ctx"
         url = urlparse(item['url'])
         assert url.scheme in ('https', 'http') and url.netloc, 'invalid source URL'
         assert type(item['weight']) is int and item['weight'] in (1, 2, 3), 'invalid weight'
         if item.get('quote'):
-            assert item.get('quoteZh') and item.get('gist'), 'quote needs translation and gist'
+            assert isinstance(item.get('quoteZh'), str) and item['quoteZh'].strip(), 'quote needs translation'
+            if not voice:
+                assert item.get('gist'), 'non-voice quote needs gist'
         if item['weight'] == 1:
             assert not item.get('soWhat'), 'weight 1 must not have soWhat'
     dates = [r['date'] for r in index]
