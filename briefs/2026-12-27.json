@@ -188,7 +188,9 @@
               }
             ],
             "image": "https://pbs.twimg.com/media/HabT7qea0AAr6zg.jpg",
-            "alt": "Peter Yang 的 Claude Code 课程配图，包含五个阶段的 35 条技巧"
+            "alt": "Peter Yang 的 Claude Code 课程配图，包含五个阶段的 35 条技巧",
+            "width": 2400,
+            "height": 3052
           }
         },
         {
@@ -271,7 +273,9 @@
               }
             ],
             "image": "https://pbs.twimg.com/media/HaaEDNjboAA52QS.jpg",
-            "alt": "Foundry 自评截图，包含五项分数、四个问题、三项改动和最后的确认问题"
+            "alt": "Foundry 自评截图，包含五项分数、四个问题、三项改动和最后的确认问题",
+            "width": 1310,
+            "height": 1874
           }
         },
         {
@@ -317,7 +321,9 @@
               }
             ],
             "image": "https://pbs.twimg.com/media/HaaV4Dba0AAyQHk.jpg",
-            "alt": "草地和步道远处是金门大桥。照片中没有可用于比较自动驾驶汽车占比的车流。"
+            "alt": "草地和步道远处是金门大桥。照片中没有可用于比较自动驾驶汽车占比的车流。",
+            "width": 2048,
+            "height": 1536
           }
         },
         {
