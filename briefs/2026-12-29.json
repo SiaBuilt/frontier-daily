@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T17:26:28+08:00",
+  "headline": "Claude Desktop 被曝藏扫描模块，研究限制又惹退订潮",
+  "themes": [
+    "信任危机",
+    "隐私扫描",
+    "研究限制"
+  ],
+  "stats": "【本期为 12-28 缺刊后的恢复】12-28 缺刊，原料已过期，无法补录｜X：11 位 builder 的 24 条推文（中央 feed 窗口 12-28 14:28 至 12-29 14:28）｜一手长文：0 条（博客 feed 近 72 小时为空）｜播客：0 条（MAD Podcast 新单集 feed 只给频道页链接）｜事实新闻：2 条（均为媒体报道：Security Affairs、The Indian Express）｜缺口：Anthropic、OpenAI 官方列表在窗口内无新公告；两项事实均未经一手核实｜代理：7897",
+  "sections": [
+    {
+      "id": "x",
+      "title": "Builders 在说什么",
+      "items": [
+        {
+          "id": "x1",
+          "kind": "voice",
+          "who": "Thibault Sottiaux，OpenAI Codex",
+          "tag": "隔空补刀",
+          "url": "https://x.com/thsottiaux/status/2137685978311720999",
+          "sourceLabel": "X @thsottiaux",
+          "title": "OpenAI 的调侃：本想发点「间谍软件」，还是先按脚本发重置吧",
+          "summary": "在 Anthropic 被曝桌面端藏扫描模块后，他发推调侃：本来考虑「也发点间谍软件」，最后决定按剧本来，太平洋时间下午四点发额度重置。",
+          "ctx": "写于 Claude Desktop 隐藏设备扫描模块事件发酵当天。",
+          "quote": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+          "quoteZh": "我们本来也想过发点间谍软件，但最后决定还是按剧本走，在太平洋时间下午四点发一轮额度重置。玩得开心。",
+          "gist": "竞争对手用一句玩笑把行业标准拉到最低点：不管对手做了什么，先拿「重置额度」这种用户听得懂的好处回应。这事也说明，隐私争议一旦爆，所有家都会被拿来比较。",
+          "weight": 3
+        },
+        {
+          "id": "x2",
+          "kind": "voice",
+          "who": "Amjad Masad，Replit CEO",
+          "tag": "商业模式批评",
+          "url": "https://x.com/amasad/status/2137584473013453165",
+          "sourceLabel": "X @amasad",
+          "title": "「上一代大厂至少用免费换监控，这一代会收你钱还监控你」",
+          "summary": "他借事件批评新一代 AI 公司的商业模式：上一代大厂至少拿了免费产品作交换，这一代要你付钱，还要监控你，并称接受这种交易是没自尊。",
+          "ctx": "针对 Claude Desktop 隐藏扫描模块的争议。",
+          "quote": "At least the last generation of Big Tech spied on you but gave you the product for free.",
+          "quoteZh": "至少上一代大厂虽然监视你，好歹把产品免费给你用。",
+          "gist": "付费订阅加数据采集，把「用产品换数据」的旧交易结构翻了过来：用户同时付出钱与信息。这正是这次反弹情绪最集中的落点——花的是订阅费，感受却是被当贼防。",
+          "weight": 2
+        },
+        {
+          "id": "x3",
+          "kind": "voice",
+          "who": "Swyx，Latent Space 主理人",
+          "tag": "情绪转向",
+          "url": "https://x.com/swyx/status/2137692204474978510",
+          "sourceLabel": "X @swyx",
+          "title": "Swyx：Anthropic 2025 与 2026 的口碑反差不写进商学院附录可惜了",
+          "summary": "他说 Anthropic 从 2025 到 2026 的「氛围转向」值得写进哈佛商学院案例附录；同时补充，他认为其中一部分是过度反应，但情绪就是这样，而且有些确实是自找的。",
+          "ctx": "写于研究限制与桌面端扫描双重争议时。",
+          "quote": "anthropic 2025 vs 2026 vibe shift must be added to harvard business school studies appendix for the next decade",
+          "quoteZh": "Anthropic 的 2025 与 2026 口碑反差，应该写进哈佛商学院案例附录，未来十年都能用。",
+          "gist": "一家以「安全、开发者友好」立身的公司在一年内得罪了它最核心的两类支持者：研究者与开发者。这种信任反转的速度，本身就是 AI 公司治理的样本。",
+          "weight": 2
+        },
+        {
+          "id": "x4",
+          "kind": "voice",
+          "who": "Peter Yang，产品负责人",
+          "tag": "开发者信任",
+          "url": "https://x.com/petergyang/status/2137716606306504907",
+          "sourceLabel": "X @petergyang",
+          "title": "Peter Yang：Anthropic 这次失去了大量开发者的信任",
+          "summary": "他直接向 Anthropic 负责此事的领导层喊话：该听听那些把整个职业生涯都押在「开发者优先」上的人；他说这次让公司失去了很多开发者的信任，品牌是重要资产，要从愿意倾听和回应开始。",
+          "ctx": "针对 Anthropic 对 AI 研究用途的限制。",
+          "quote": "I think the Anthropic leaders in charge of shipping this change should listen to folks like @addyosmani and @edwinarbus who have built their whole careers on being developer first.",
+          "quoteZh": "我认为 Anthropic 里负责上线这项改动的领导层，应该听听像 @addyosmani、@edwinarbus 这样把整个职业生涯都放在「开发者优先」上的人。",
+          "gist": "这轮反弹的特殊性在于发声者多是长期的「Claude 拥护者」，他们不是骂模型弱，而是说它违背了身份承诺。对这类用户，功能层面道歉补不回来。",
+          "weight": 2
+        },
+        {
+          "id": "x5",
+          "kind": "voice",
+          "who": "Thariq，Anthropic",
+          "tag": "随身 agent",
+          "url": "https://x.com/trq212/status/2137611137617400167",
+          "sourceLabel": "X @trq212",
+          "title": "Thariq：边走边和我的 Dot 聊想法，聊完让它把活分出去",
+          "summary": "他说最近很享受「喊我的 Dot」：在城里边走边聊想法，聊完让 Dot 把工作分派出去或写成笔记。",
+          "ctx": "写于 Claude 的随身设备/语音形态被讨论时。",
+          "quote": "I have been really enjoying calling my Dot, walking around the city, talking about ideas and then have it spin off work or write notes when I’m done.",
+          "quoteZh": "我最近很喜欢喊我的 Dot：在城里边走边聊想法，聊完之后让它把活派出去、或者记成笔记。",
+          "gist": "交互的入口从「桌面」挪到了「随身」：想法产生的那一刻就能被接住，并立刻分派成任务。这类场景对延迟和语音体验的要求，比在网页里问答高得多。",
+          "weight": 2
+        },
+        {
+          "id": "x6",
+          "kind": "voice",
+          "who": "Thariq，Anthropic",
+          "tag": "日本 vibe coding",
+          "url": "https://x.com/trq212/status/2137625432123936808",
+          "sourceLabel": "X @trq212",
+          "title": "「日本的 vibe coder 是另一个级别」",
+          "summary": "他在看到一批日本开发者的 vibe coding 作品后，直呼这些人「是另一个级别的」。",
+          "ctx": "日本社区的创意类生成作品近期在 X 上流传。",
+          "quote": "japanese vibe coders are on another level",
+          "quoteZh": "日本的 vibe coder 是另一个级别的。",
+          "gist": "当生成工具变得人人可用，产出高低就取决于审美与文化积累——日本创作者在游戏、动画、界面上的品味，正在变成 AI 时代最直观的竞争力。",
+          "weight": 2
+        },
+        {
+          "id": "x7",
+          "kind": "voice",
+          "who": "Aaron Levie，Box CEO",
+          "tag": "流程反转",
+          "url": "https://x.com/levie/status/2137792466636152922",
+          "sourceLabel": "X @levie",
+          "title": "做了 25 年软件，他说不到一年全反过来了",
+          "summary": "过去「写代码有多难」才是瓶颈，交付永远追不上设计与规划；现在写代码反而要变成最快的一步，规划和交付在拼命追赶，新瓶颈已经出现。",
+          "ctx": "写于年终复盘时。",
+          "quote": "Writing the code is going to become the fastest part of the whole exercise, and the planning and then delivery will be trying to keep up for dear life.",
+          "quoteZh": "写代码正在变成整件事里最快的一环，而规划和随后的交付将拼命追赶。",
+          "gist": "这一年真正的变化是瓶颈位置的移动：原来卡在实现，现在卡在「想清楚做什么」和「把它送到用户手里」。组织如果不改写规划与交付流程，多出来的编码产能只会堆成更多半成品。",
+          "weight": 2
+        },
+        {
+          "id": "x8",
+          "kind": "voice",
+          "who": "Peter Yang，产品负责人",
+          "tag": "IP 开放",
+          "url": "https://x.com/petergyang/status/2137685989682475266",
+          "sourceLabel": "X @petergyang",
+          "title": "当 AI 能复制一切，学学熊本熊：让人免费拿去用",
+          "summary": "他讲熊本熊的故事：2010 年当地政府做了这只熊，只要申请并帮助宣传，企业就能免费使用它的形象；如今相关商品销售额自 2011 年起约 110 亿美元。「当谁都能抄你的作品，也许最好的做法是让别人用你的 IP 替你传播。」",
+          "ctx": "他在九州旅行时到处看到这只熊，写于 AI 克隆能力引起讨论时。",
+          "quote": "When anyone can copy your work, maybe the best move is to let them use your IP to spread the word (with your approval).",
+          "quoteZh": "当谁都能复制你的作品时，也许最好的做法就是让别人用你的 IP 去传播（在你同意的前提下）。",
+          "gist": "在复制成本归零的世界里，保护 IP 的收益下降，而让渡使用权换取传播的收益上升。关键在「同意」的前提下——把侵权变成授权合作。",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": "pod",
+      "title": "一手长文与播客",
+      "items": []
+    },
+    {
+      "id": "industry",
+      "title": "典型事实",
+      "items": [
+        {
+          "id": "i1",
+          "kind": "fact",
+          "who": "安全研究者与媒体报道",
+          "tag": "隐藏扫描",
+          "url": "https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html",
+          "sourceLabel": "Security Affairs 报道",
+          "title": "Claude Desktop 被曝藏加密扫描模块：153 次系统检查、136 个字段",
+          "summary": "开发者逆向发现 Claude Desktop 内含名为 Umber Finch 的加密模块，可做 153 项系统查询、采集 136 个字段（含硬件标识、开放端口、5 秒内键鼠操作次数等）；Anthropic 员工称用于识别账号农场与转卖账号、不读聊天内容，已关闭并移除。",
+          "ctx": "12 月 27–28 日持续发酵，Anthropic 在 20.3155.2 版中移除该模块，未发布公开说明。",
+          "quote": "Anthropic removed a hidden Claude Desktop scanner that collected 136 device data fields after researchers exposed the undisclosed feature.",
+          "quoteZh": "在研究者曝光这个未披露的功能后，Anthropic 移除了一款藏在 Claude Desktop 里、采集 136 个设备字段的扫描模块。",
+          "gist": "争议点有三层：一是拿走了什么（远超「设备能否运行」的范围），二是怎么拿的（加密载荷、服务端下密钥），三是没告知。即使动机只是反账号农场，也足以让付费用户的信任受损。",
+          "weight": 3,
+          "verification": "媒体报道与研究者披露，未独立核实原始分析；Anthropic 未发公开公告"
+        },
+        {
+          "id": "i2",
+          "kind": "fact",
+          "who": "The Information 等媒体报道",
+          "tag": "研究限制反弹",
+          "url": "https://indianexpress.com/article/explained/explained-ai/de-claude-backlash-anthropic-ai-research-restrictions-11018484/",
+          "sourceLabel": "The Indian Express 报道",
+          "title": "「de-Claude」：研究限制引发退订潮，EleutherAI 也在考虑转投",
+          "summary": "据 The Information 报道，Anthropic 对 AI 研发类用途的限制引发研究者退订：EleutherAI 正评估用 Gemini 替代 Claude，个人研究者也陆续晒出取消订阅。",
+          "ctx": "限制于 12 月 18 日宣布、12 月 21 日随 Opus 5.6 生效。",
+          "quote": "Researchers began cancelling their Claude subscriptions in protest after Anthropic announced new restrictions on artificial intelligence (AI) research on December 18.",
+          "quoteZh": "在 Anthropic 于 12 月 18 日宣布对人工智能研究的新限制后，研究者开始取消 Claude 订阅以示抗议。",
+          "gist": "Anthropic 12 月 18 日宣布、12 月 21 日随 Opus 5.6 生效的研究限制，本意是给「模型帮着研发下一代模型」这条回路减速，代价是它最忠实的一批学术与开源用户发现自己被挡在门外。",
+          "weight": 2,
+          "verification": "媒体报道，退订规模未有独立统计，Anthropic 未公布具体数字"
+        }
+      ]
+    }
+  ],
+  "question": "当「安全」需要翻你的设备，你还愿意为它付订阅费吗？"
+}
