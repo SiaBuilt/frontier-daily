@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T11:29:19+08:00",
+  "headline": "Google 确认两款 Gemini 4 模型代码被窃，权重是否泄露仍成谜",
+  "themes": [
+    "模型失窃",
+    "权重疑云",
+    "专家红利"
+  ],
+  "stats": "X：11 位 builder 的 23 条推文（中央 feed 窗口 12-29 14:28 至 12-30 14:28，比运行时间早约 21 小时）｜一手长文：1 条（Simon Willison 引用 Helen Toner）｜播客：0 条（Latent Space 新单集 feed 仅给频道页链接，无法定位单集）｜事实新闻：2 条（Google 官方博客；路透经媒体转述）｜缺口：Anthropic 与 OpenAI 官方列表窗口内无新公告；权重是否被盗尚未明确；路透的 Anthropic 报道仅单一匿名信源｜代理：7897",
+  "sections": [
+    {
+      "id": "x",
+      "title": "Builders 在说什么",
+      "items": [
+        {
+          "id": "x1",
+          "kind": "voice",
+          "who": "Swyx，Latent Space 主理人",
+          "tag": "权重疑云",
+          "url": "https://x.com/swyx/status/2138150729554829402",
+          "sourceLabel": "X @swyx",
+          "title": "「黑进 Google 偷权重，结果拿到的全是 Neon 之外的」",
+          "summary": "他调侃这次入侵：假如真偷到了模型权重，那黑客大概把什么都拿走了，偏偏没拿最想看的 Neon。",
+          "ctx": "回应 Google 承认两款 Gemini 4 模型代码被窃、权重是否外泄仍不明。",
+          "quote": "imagine successfully hacking into google to exfil model weights and grabbing everything BUT neon",
+          "quoteZh": "想象一下，你成功黑进了 Google 要偷模型权重，结果拿走的偏偏不是 Neon。",
+          "gist": "玩笑背后是这次事件最大的悬念：Google 只说被拿走的是「代码副本」，没说权重。到底丢了什么，决定了这是安全事故还是一次历史级泄露。",
+          "weight": 2
+        },
+        {
+          "id": "x2",
+          "kind": "voice",
+          "who": "Thibault Sottiaux，OpenAI Codex",
+          "tag": "年终重置",
+          "url": "https://x.com/thsottiaux/status/2138086935554113935",
+          "sourceLabel": "X @thsottiaux",
+          "title": "「最后一次（重置）了，好好用」——他在跨年前又发了一轮额度",
+          "summary": "他说这轮重置会在太平洋时间下午六点前推送完成，「最近最后一次，好好用，祝大家节日快乐」；此前他还在问用户：「明年最该先改什么？」",
+          "ctx": "写于 OpenAI 年末发放多轮重置额度期间。",
+          "quote": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.",
+          "quoteZh": "好，我们开始推了，下午六点前全部生效。这是最近最后一次，好好用，祝大家节日快乐。",
+          "gist": "把额度当红包发，是今年假期最有效的增长动作。而「明年最该改什么」的那条征集，也说明用户反馈正在成为模型厂商下一年的 roadmap 来源。",
+          "weight": 1
+        },
+        {
+          "id": "x3",
+          "kind": "voice",
+          "who": "Garry Tan，YC CEO",
+          "tag": "更多创始人",
+          "url": "https://x.com/garrytan/status/2138039505995419876",
+          "sourceLabel": "X @garrytan",
+          "title": "「AI 会比我们更会办公司，所以创业者会变多」",
+          "summary": "他认为 AI 会比人更擅长很多「把公司建起来」的工作，结论不是创始人多余，而是创始人会变多——过去拦住大多数人的是资源与智力的稀缺。",
+          "ctx": "回应「AI 是否让创始人变得不必要」的争论。",
+          "quote": "AI will be better than us at a lot of the work of building a company. That's why there will be more founders. This is great news.",
+          "quoteZh": "AI 会在很多「建公司」的工作上比我们更强。这就是为什么会有更多创始人。这是好消息。",
+          "gist": "他把 AI 看成降低创业门槛的力量：缺的从来不是想法，是凑齐资源、智力和执行的能力。若这些变便宜，创业人数会上升，而不是被少数人垄断。",
+          "weight": 2
+        },
+        {
+          "id": "x4",
+          "kind": "voice",
+          "who": "Guillermo Rauch，Vercel CEO",
+          "tag": "专家效应",
+          "url": "https://x.com/rauchg/status/2138007487752372594",
+          "sourceLabel": "X @rauchg",
+          "title": "「我佩服的 AI 成就，100% 都来自资深工程师」",
+          "summary": "他记录自己真正佩服的 AI 案例，发现背后几乎全是整日整夜琢磨软件的资深专家；非专家常在性能与产品可用性这些「最后一公里」上卡住，AI 更像让专家「富者愈富」。",
+          "ctx": "写于年末盘点 AI 代表性成果时。",
+          "quote": "I keep a mental list of the AI feats I’m really impressed with and take note of who’s behind them.",
+          "quoteZh": "我一直在脑子里记着一份「让我真正佩服的 AI 成就」名单，并留意背后是谁做的。",
+          "gist": "这跟「AI 让外行能做完所有事」的叙事相反：模型拉高了上限，但要越过最后一公里仍需要判断力与经验。它解释了为什么最会用 agent 的常常是本来就最懂这行的人。",
+          "weight": 2,
+          "soWhat": "AI 不会让专业能力贬值，反而放大它的回报。"
+        },
+        {
+          "id": "x5",
+          "kind": "voice",
+          "who": "Dan Shipper，Every CEO",
+          "tag": "品味",
+          "url": "https://x.com/danshipper/status/2137837529751494941",
+          "sourceLabel": "X @danshipper",
+          "title": "「品味不是一个『东西』——一旦它变成了东西，就不再是品味」",
+          "summary": "他说这个时代要真正理解的一件事是：品味不能被定义成一套可复制的标准；当它固化成「东西」，它就不再是品味了。",
+          "ctx": "写于年末关于风格、AI 生成与同质化的讨论中。",
+          "quote": "Impt thing to grok in this era: Taste is not a “thing”. Once it becomes a thing it is no longer taste.",
+          "quoteZh": "这个时代要真正理解的一件事：品味并不是一个「东西」。一旦它变成了一个东西，它就不再是品味了。",
+          "gist": "若品味能被写成规则或提示词，它立刻会被批量化、同质化。它的价值恰恰在于「无法被穷举」。这也是为什么模型再强，风格判断仍难被替代。",
+          "weight": 2
+        },
+        {
+          "id": "x6",
+          "kind": "voice",
+          "who": "Swyx，Latent Space 主理人",
+          "tag": "实时智能",
+          "url": "https://x.com/swyx/status/2138042198377803999",
+          "sourceLabel": "X @swyx",
+          "title": "Swyx 的 AGI 断言：人类水平的实时智能才是必要条件，也足够",
+          "summary": "他认为 AGI 的必要且充分条件是人级别的实时智能；并批评「输入即阻塞、上下文压缩」是反模式，说 SkyDive、Thinky、Gemini Live 这些交互式产品才是今年做对的方向。",
+          "ctx": "写于他盘点全年交互模型产品时。",
+          "quote": "assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence",
+          "quoteZh": "断言：AGI 的一个必要且充分条件，是人类水平的实时智能。",
+          "gist": "他把「快」提到了 AGI 的定义层面：慢吞吞、要等上下文压缩的模型即便答得对，也进不了实时协作。这是今年交互式产品（Skydive、Gemini Live 等）路线之争的核心论点。",
+          "weight": 2
+        },
+        {
+          "id": "x7",
+          "kind": "voice",
+          "who": "Amjad Masad，Replit CEO",
+          "tag": "无人听见的证明",
+          "url": "https://x.com/amasad/status/2137803751914405904",
+          "sourceLabel": "X @amasad",
+          "title": "「如果黎曼猜想被证明了，但没人能看懂，它还算被证明了吗？」",
+          "summary": "他借黎曼猜想发问：如果 AI 给出了证明，却没有人能理解，这算不算「解决了」。",
+          "ctx": "写于 2026 年多项数学猜想被 AI 参与的讨论之后。",
+          "quote": "If a Riemann Hypothesis is solved and no one is around to understand it, is it still solved?",
+          "quoteZh": "如果黎曼猜想被解决了，但四周没有人能看懂，它还算是被解决了吗？",
+          "gist": "当 AI 能产出超出人类审阅能力的证明，数学的「验证」环节会先出问题：形式化检查可以保正确，却未必带来理解。这不只是哲学问题，也是科研流程问题。",
+          "weight": 1
+        },
+        {
+          "id": "x8",
+          "kind": "voice",
+          "who": "Nan Yu，Linear 产品负责人",
+          "tag": "数字清理",
+          "url": "https://x.com/thenanyu/status/2138059920809632148",
+          "sourceLabel": "X @thenanyu",
+          "title": "让 Skydive 去清掉苹果自动填充里过期的地址和信用卡",
+          "summary": "他给了一个极具体的用法：那些一直留在 Apple 自动填充里、早该删掉的旧地址与过期信用卡，交给 Skydive 清理就行。",
+          "ctx": "写于 Skydive 被当作日常杂事工具使用后。",
+          "quote": "If you can’t think of anything else to do right now, just have skydive get rid of all those old addresses and expired credit cards that Apple keeps trying to auto fill for you",
+          "quoteZh": "如果你现在实在想不出还能用它干什么，那就让 Skydive 把苹果自动填充里那些旧地址、过期信用卡统统清掉吧。",
+          "gist": "这类任务几乎没人乐意做，却一直躺在系统设置里。桌面 agent 找到的第一批稳定需求往往就是这种「低价值但挡路」的数字卫生。",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "pod",
+      "title": "一手长文与播客",
+      "items": [
+        {
+          "id": "p1",
+          "kind": "article",
+          "who": "Helen Toner（经 Simon Willison 转述）",
+          "tag": "权重之问",
+          "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+          "sourceLabel": "Simon Willison 博客",
+          "title": "Helen Toner：如果权重没被偷，Google 应该立刻讲清楚",
+          "summary": "针对 Google 的公告，AI 政策研究者 Helen Toner 说：若模型权重没被偷，就该马上澄清；而现在的说法让人感觉权重可能真被拿走了——若属实，这会是头部 AI 公司首次发生此类事件。",
+          "ctx": "Simon Willison 12 月 30 日引用，并称 Google 的公告「令人困惑地含糊」。",
+          "quote": "If Google's model weights were not stolen, they should make that crystal clear immediately.",
+          "quoteZh": "如果 Google 的模型权重没有被偷，他们应该马上把这一点讲得清清楚楚。",
+          "gist": "争议核心是措辞：Google 只说「代码副本」，回避了权重。可验证的模型代码与权重失窃是两种量级的风险——前者是软件，后者是护城河本身。",
+          "weight": 3,
+          "soWhat": "官方公告的含糊本身就是风险信号——越晚澄清，猜测越多。"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "典型事实",
+      "items": [
+        {
+          "id": "i1",
+          "kind": "fact",
+          "who": "Google",
+          "tag": "模型失窃",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "sourceLabel": "Google 官方博客",
+          "title": "Google 承认圣诞期间被入侵：Gemini 4 Hydrogen 与 Carbon 的代码被拿走",
+          "summary": "Google 称 12 月 24–25 日一个托管 Gemini 模型的独立云测试环境遭入侵，攻击者借员工凭证漏洞取得 Gemini 4 Hydrogen 与 Gemini 4 Carbon 部分版本的代码副本；未发现模型被篡改、内部人参与或客户/训练数据泄露，正配合执法调查。",
+          "ctx": "12 月 29 日公开；Alphabet 同日向 SEC 提交 8-K 列为重大网络安全事件。",
+          "quote": "On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models.",
+          "quoteZh": "2026 年 12 月 24 日至 25 日，Google 经历了一次针对独立云测试环境的网络入侵，该环境托管着 Gemini 模型。",
+          "gist": "官方措辞是「code 副本」，没有说权重。公告也承认看到多起针对 Google 及其他 AI 公司的「访问、蒸馏、窃取代码」尝试，并已部署反蒸馏采样与账号处置。若权重真泄露，闭源模型的技术壁垒会被直接削掉一块。",
+          "weight": 3,
+          "verification": "官方博客原文；权重是否泄露未明，SEC 8-K 与执法细节未核原文"
+        },
+        {
+          "id": "i2",
+          "kind": "fact",
+          "who": "路透等媒体报道",
+          "tag": "同类尝试",
+          "url": "https://insight.tmcnet.com/insight/anthropic-reportedly-blocks-hacking-attempts-amid-google-breach-c232f6",
+          "sourceLabel": "TMCnet 转引路透报道",
+          "title": "路透：Anthropic 也在同期拦下类似入侵尝试",
+          "summary": "据路透 12 月 30 日报道，Anthropic 在 Google 披露入侵的同期发现并阻止了类似的入侵尝试；报道仅援引一名匿名知情人士，两家事件是否关联尚无公开结论。",
+          "ctx": "12 月 30 日报道，未获 Anthropic 官方确认。",
+          "quote": "Anthropic detected and stopped intrusion attempts similar to those Google disclosed on December 29.",
+          "quoteZh": "Anthropic 发现并阻止了与 Google 在 12 月 29 日披露的入侵类似的尝试。",
+          "gist": "若属实，针对前沿模型公司的攻击已经是成体系的「产业级」行动，而非孤例。这也解释了 Google 公告里那句「已看到多起尝试」——模型资产正在成为国家级与犯罪团伙的目标。",
+          "weight": 2,
+          "verification": "单一匿名信源转述，未独立核实，Anthropic 未确认"
+        }
+      ]
+    }
+  ],
+  "question": "当「代码副本」与「模型权重」只有一词之差，公众该信到哪一步？"
+}
