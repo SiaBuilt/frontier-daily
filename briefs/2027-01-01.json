@@ -1,0 +1,184 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T08:03:08+08:00",
+  "headline": "跨年最后一刻：Grok 5 与 River-1-Base 同日发布",
+  "themes": [
+    "跨年双发",
+    "开源权重",
+    "信任与透明度"
+  ],
+  "stats": "X：11 位 builder 的 19 条推文（中央 feed 窗口 12-30 14:29 至 12-31 14:29，比运行时间早约 18 小时）｜一手长文：1 条（Simon Willison）｜播客：0 条（Latent Space 新单集只给频道页链接）｜事实新闻：2 条（SpaceX Super Intelligence 官方、River AI 官方）｜缺口：Anthropic 与 OpenAI 官方列表窗口内无新公告；两场发布的内部基准未独立验证｜代理：7897",
+  "sections": [
+    {
+      "id": "x",
+      "title": "Builders 在说什么",
+      "items": [
+        {
+          "id": "x1",
+          "kind": "voice",
+          "who": "Thibault Sottiaux，OpenAI Codex",
+          "tag": "年末道歉",
+          "url": "https://x.com/thsottiaux/status/2138488687654748540",
+          "sourceLabel": "X @thsottiaux",
+          "title": "OpenAI 的年末道歉：12 月发得太多、太不透明",
+          "summary": "他承认 12 月连发 Astra、音视频理解、Persistent 模式、Skydive、GPT-Live、GPT-Ada 等「太过分」，透明度也不够；他说重置额度由人决定，而那个人就是他，并坦白宣布「年内最后一次重置」时已排好了下一次。",
+          "ctx": "12 月 31 日发布，获得近 2.9 万赞。",
+          "quote": "The amount of stuff we shipped in December is something we should have been way more transparent about.",
+          "quoteZh": "我们 12 月发布的东西多到，本来应该透明得多。",
+          "gist": "这是一次少见的厂商自我检讨：不是模型出问题，而是「节奏与沟通」出问题——用户被连续更新和额度重置折腾到看不懂。道歉里那句「宣布最后一次时已排好下一次」尤其坦诚，也把信任问题摆上台面。",
+          "weight": 2
+        },
+        {
+          "id": "x2",
+          "kind": "voice",
+          "who": "Amjad Masad，Replit CEO",
+          "tag": "AI 阵营论",
+          "url": "https://x.com/amasad/status/2138187559565971732",
+          "sourceLabel": "X @amasad",
+          "title": "Amjad：不少做 AI 的人「厌世」——这也是他替黄仁勳说话的原因",
+          "summary": "他说做 AI 的人里不少是敌视人类、想毁掉你所珍视之物的；这也是他站出来为 Jensen Huang 辩护的原因：后者相信 AI 该是人人可用的工具、安全是可解的技术问题。",
+          "ctx": "写于黄仁勳丑闻后重回 NVIDIA、并就安全议题发声的时期。",
+          "quote": "It shouldn’t be any surprise that many working on AI are expressly misanthropic and want to destroy everything you hold dear.",
+          "quoteZh": "做 AI 的人里有很多明显厌世、想毁掉你所珍视的一切——这不应让人觉得意外。",
+          "gist": "这是一年来 AI 圈两极分化的缩影：安全派与加速派互相指认对方「别有用心」。把立场之争说成「人性之争」，也说明行业内部已经缺少能坐下来对话的共同前提。",
+          "weight": 2
+        },
+        {
+          "id": "x3",
+          "kind": "voice",
+          "who": "Peter Yang，产品负责人",
+          "tag": "性格优先",
+          "url": "https://x.com/petergyang/status/2138443332359700723",
+          "sourceLabel": "X @petergyang",
+          "title": "「普通人更在意 AI 的性格，而不是智商」",
+          "summary": "他认为对大多数普通人来说，模型的「聪明程度」没有业内想得那么重要：只要够聪明，加上一个极好的性格，就赢了。",
+          "ctx": "写于各家模型能力差距缩小、体验差异被更多讨论的年末。",
+          "quote": "I think most people prefer an AI with good enough intelligence and an amazing personality.",
+          "quoteZh": "我觉得大多数人更喜欢一个聪明程度够用、但性格极好的 AI。",
+          "gist": "当各家模型分数拉平，体验的差异化会转向语气、共情、边界感这些「性格」维度——它们不在任何基准里，却直接决定用户愿不愿意每天跟它说话。",
+          "weight": 2
+        },
+        {
+          "id": "x4",
+          "kind": "voice",
+          "who": "Aaron Levie，Box CEO",
+          "tag": "反馈变快",
+          "url": "https://x.com/levie/status/2138161568659677228",
+          "sourceLabel": "X @levie",
+          "title": "Levie：写代码的时间从「无聊必要」反转成「有意思的部分」，反馈从月变成天",
+          "summary": "他说多数写代码的时间其实花在无趣但必要的杂活上，如今被 AI 接走后，精力可以放到有趣的部分；而且把软件送到用户手里的反馈周期，从几个月缩短到几天。",
+          "ctx": "写于年末回顾时。",
+          "quote": "The feedback loop that used to be measured in months can now be days.",
+          "quoteZh": "过去以月为单位的反馈循环，现在可以以天为单位了。",
+          "gist": "真正的变化不在「打字变快」，而在「试错变便宜」：反馈周期缩短意味着产品可以更快被验证或推翻。这对个人开发者与小团队的影响，远大于大公司里的流程优化。",
+          "weight": 2
+        },
+        {
+          "id": "x5",
+          "kind": "voice",
+          "who": "Guillermo Rauch，Vercel CEO",
+          "tag": "合并潮",
+          "url": "https://x.com/rauchg/status/2138451554386813098",
+          "sourceLabel": "X @rauchg",
+          "title": "「每一粒沙都是一个被合并的 PR」",
+          "summary": "他发了一张图，说每一粒沙代表一个被合并的 PR：2026 年加速明显，2027 年会更快。",
+          "ctx": "年末盘点的创意可视化。",
+          "quote": "Each grain of sand is a merged PR.",
+          "quoteZh": "每一粒沙，都是一个被合并的 PR。",
+          "gist": "用可视化去呈现交付量的膨胀，比任何百分比都直观：当 agent 把 PR 数量推高到需要沙粒来计数的程度，代码审查与发布纪律会成为新的瓶颈。",
+          "weight": 2
+        },
+        {
+          "id": "x6",
+          "kind": "voice",
+          "who": "Swyx，Latent Space 主理人",
+          "tag": "AI 检测",
+          "url": "https://x.com/swyx/status/2138456364330443216",
+          "sourceLabel": "X @swyx",
+          "title": "Swyx 开炮 AI 写作检测工具：误报率惊人，别拿它网暴人",
+          "summary": "他指责 Pangram 的 AI 文本检测误报率高得离谱，质疑其「句级检测」的宣传；并反问：有些人写得太多，会不会是 AI 像他们，而不是倒过来？",
+          "ctx": "写于 X 上一名作者被指「AI 写作」并遭围攻后。",
+          "quote": "Have you considered that some people write so much that AI SOUNDS LIKE THEM rather than other way around?",
+          "quoteZh": "你有没有想过，有些人写得太多了，所以是 AI 听起来像他们，而不是反过来？",
+          "gist": "AI 文本检测器天然存在无法消除的误报，但被当成「证据」用于公开审判个人时，代价却是真的。这是「谁来判定谁写了什么」的治理空白。",
+          "weight": 2
+        },
+        {
+          "id": "x7",
+          "kind": "voice",
+          "who": "Zara Zhang，follow-builders 作者",
+          "tag": "圣诞改版",
+          "url": "https://x.com/zarazhangrui/status/2138455042109985173",
+          "sourceLabel": "X @zarazhangrui",
+          "title": "圣诞礼物：48 小时给 20 多个人重做了网站",
+          "summary": "她说这个圣诞节帮 20 多个人重做了网站，全部在 48 小时内完成。",
+          "ctx": "接在她此前用 Pomelo「24 小时免费去 AI 味」的承诺之后。",
+          "quote": "We redesigned 20+ people's website as a Christmas gift! All were done in just 48 hours",
+          "quoteZh": "我们把给 20 多个人重做网站当作圣诞礼物！全部在 48 小时内完成。",
+          "gist": "48 小时 20 多个网站，平均每个不到两个半小时——设计从「项目」变成「按需额度」。这种速度也解释了为什么「品味」会取代实现，成为新的稀缺品。",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "pod",
+      "title": "一手长文与播客",
+      "items": [
+        {
+          "id": "p1",
+          "kind": "article",
+          "who": "Simon Willison",
+          "tag": "跨年双发",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+          "sourceLabel": "Simon Willison 博客",
+          "title": "Simon Willison：今年最后一天，两家实验室赶着发了最后一版模型",
+          "summary": "他点评同一天发布的两款模型：SpaceX Super Intelligence 的 Grok 5（闭源、1.8T 循环 transformer、11 天用 22 万块 GPU 训练）与 River-1-Base（开源权重、2.66T、4 人 60 天做完）；并称两家都公开了训练算力细节，令人耳目一新。",
+          "ctx": "12 月 31 日发布，是当天两起发布最完整的横向整理。",
+          "quote": "It’s refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab.",
+          "quoteZh": "年末能看到两家——一家闭源、一家开放权重——都公开训练算力，算是让人耳目一新。",
+          "gist": "他挑出的重点不是谁更强，而是两家都公布了训练细节：参数、GPU 数量、MFU、成本。对长期只能靠猜的闭源训练而言，这种透明度本身是今年少见的变化。",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "典型事实",
+      "items": [
+        {
+          "id": "i1",
+          "kind": "fact",
+          "who": "SpaceX Super Intelligence",
+          "tag": "Grok 5",
+          "url": "https://spacexsi.com/news/grok-5",
+          "sourceLabel": "官方公告",
+          "title": "Grok 5 跨年上线 beta：1.8T 参数循环 transformer，11 天用 22 万块 GPU 训出来",
+          "summary": "SpaceX Super Intelligence（原 SpaceXSI）发布 Grok 5 beta：1.8 万亿参数循环 transformer、100 万亿 token，用 220,000 块 NVIDIA GPU 训练 11 天；官方称在 SpaceX/Tesla 真实工程基准上超过所有公开模型，Artificial Analysis 打分 60、与 Gemini 4 Neon 持平，略低于 OpenAI 与 Anthropic 最强模型。",
+          "ctx": "12 月 31 日发布，API $2/百万输入、$6/百万输出，beta 期五折。",
+          "quote": "We’re launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work.",
+          "quoteZh": "我们推出 Grok 5 的 beta 版，这是面向编程、工程和知识工作的新前沿模型。",
+          "gist": "这份公告罕见地公开了训练细节：参数量、token 数、GPU 数量、训练天数、机架功率利用率（中位数 86%）。它把「谁最强」的争论拉回到「用多少资源做到」，也让闭源厂商的透明度被放在天平上。",
+          "weight": 3,
+          "verification": "官方公告；内部工程基准与第三方分数均为厂商/第三方自评，未独立复现"
+        },
+        {
+          "id": "i2",
+          "kind": "fact",
+          "who": "River AI",
+          "tag": "开源权重",
+          "url": "https://river.ai/river-1-base",
+          "sourceLabel": "官方公告",
+          "title": "River-1-Base：4 个人 60 天、约 750 万美元，做出 2.66T 开源权重模型",
+          "summary": "xAI 联合创始人 Igor Babuschkin 创办的 River AI 发布 River-1-Base：2.66 万亿参数（每 token 激活 52.8B、50 倍稀疏）、原生 100 万 token 上下文；4 人团队约 60 天在 NVIDIA GB300 上完成，MFU 57%，约 138 万 GPU 小时、总成本约 750 万美元；权重已上 Hugging Face。",
+          "ctx": "12 月 31 日发布，开源权重许可要求下游模型名带「River」。",
+          "quote": "Today we are releasing River-1-Base, a 2.66-trillion-parameter open-weight foundation model that activates 52.8B parameters per token (50× sparsity) with a native 1M-token context.",
+          "quoteZh": "今天我们发布 River-1-Base：一个 2.66 万亿参数的开源权重基础模型，每个 token 激活 52.8B 参数（50 倍稀疏），原生支持 100 万 token 上下文。",
+          "gist": "4 人、60 天、750 万美元——这组数字如果站得住，意味着前沿级预训练的门槛正从「巨头专属」往下掉。再加上许可证里要求下游模型带「River」名字，是一场用开放换品牌的分发实验。",
+          "weight": 3,
+          "verification": "官方公告与第三方报道；架构与基准未独立复现"
+        }
+      ]
+    }
+  ],
+  "question": "4 个人 60 天就能训出 2.66T 开源模型——前沿预训练的门槛还剩多高？"
+}
